@@ -11998,7 +11998,10 @@
         "date": "1832-02-19",
         "place": "Peleas de Arriba",
         "transcription": "En diez y nueve de febrero de mil ochocientos treinta y dos yo el infrascrito párroco de este lugar de Peleas de Arriba di sepultura eclesiástica al cadáver de Catalina Matos, viuda de Juan Pérez, natural de Villanueva de Campeán y vecina de este de Peleas, la que murió en el día diez y siete de dho mes de edad de noventa años poco más o menos. [ilegible] no recibió el Viático por no poder y sí el sacramento de la Extrema Unción [ilegible]. Hizo testamento con anticipación en el que dispuso se dijesen [ilegible] dejó cinco hijos que son María, Teresa, Manuel, Isidro y Andrés Pérez y para que conste firmo en dho lugar dho día, mes y año. [ilegible]."
-      }
+      },
+      "observations": [
+        "Por la edad es ella la hija de 9 años, sin nombrar, que su padre, Juan Matos, declara para el Catastro de Ensenada en Villanueva de Campeán el 10 de julio de 1751, junto a sus hermanos Bartolomé (16) y Juan (4) y una hermana de 2 años: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL"
+      ]
     },
     {
       "id": "bernardo-hijo-de-juan-matos",
@@ -18847,7 +18850,15 @@
         "note": "Lugar que da el árbol «carlesfeo» de Geneanet; no consta la partida."
       },
       "observations": [
-        "El árbol «carlesfeo» de Geneanet lo da por nacido en El Cubo de Tierra del Vino y casado con Isabel Ruiz, con un hijo, Bernardo Matos Ruiz; no da sus padres: https://gw.geneanet.org/carlesfeo?lang=en&n=matos&p=juan"
+        "El árbol «carlesfeo» de Geneanet lo da por nacido en El Cubo de Tierra del Vino y casado con Isabel Ruiz, con un hijo, Bernardo Matos Ruiz; no da sus padres: https://gw.geneanet.org/carlesfeo?lang=en&n=matos&p=juan",
+        "El Catastro de Ensenada recoge su declaración del 10 de julio de 1751 como vecino de Villanueva de Campeán y cosechero de vino: dice tener 40 años y vivir con su mujer, Isabel Ruiz, de 37, sus hijos Bartolomé (16) y Juan (4) y dos hijas de 9 y 2 años cuyos nombres no da. Vive en la calle de la Iglesia y tiene otras dos casas y una bodega con dos cubas. Firma a su ruego Manuel Alonso González: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL"
+      ],
+      "occupations": [
+        {
+          "name": "Cosechero de vino",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -18879,7 +18890,8 @@
         "transcription": "Ysabel Ruiz.\n\nEn el lugar de Villanueva de Campeán, el día diez de octubre de mill setecientos diez y siete, el Br Barme [ilegible], vecino y morador [ilegible], con permiso de mí el infra escrito Cura propio, baptizó solemnemente y puso los santos óleos, con la solemnidad que manda Nra Sta Madre Yglesia, a una niña que se llamó Ysabel, hija lexítima de Sebastián Ruiz y Eufemia Rivero, naturales de Villanueva, sus lexítimos padres; fueron sus padrinos Bernardo Hernández e Ysabel de Huertas, vecinos de Villanueva, a quienes advertí la obligación y espiritual parentesco que de todos contrajo el padrino; fueron testigos Joseph Pachón, Franco de Huertas y Lorenzo Terrero, todos vecinos de este lugar. Nació la criatura el día dos de dicho mes. Fírmelo como Cura propio para que conste ut supra. Vez, entre renglones, vala. Alonso Méndez de Ferrera."
       },
       "observations": [
-        "El árbol «carlesfeo» de Geneanet la tiene casada con Juan Matos y madre de Bernardo Matos Ruiz: https://gw.geneanet.org/carlesfeo?lang=en&n=matos&p=juan"
+        "El árbol «carlesfeo» de Geneanet la tiene casada con Juan Matos y madre de Bernardo Matos Ruiz: https://gw.geneanet.org/carlesfeo?lang=en&n=matos&p=juan",
+        "Figura, con 37 años (por su bautismo tenía 33), en la declaración que su marido, Juan Matos, hizo para el Catastro de Ensenada en Villanueva de Campeán el 10 de julio de 1751, junto a sus hijos Bartolomé (16) y Juan (4) y dos hijas de 9 y 2 años cuyos nombres no se dan: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL"
       ]
     },
     {
@@ -26286,7 +26298,10 @@
         }
       ],
       "father": "diego-ruiz",
-      "mother": "catalina-roncero"
+      "mother": "catalina-roncero",
+      "observations": [
+        "Había muerto antes del 11 de julio de 1751: en el Catastro de Ensenada de Villanueva de Campeán, Ana Blanco, viuda, declara que su casa de la calle del Señor linda al levante con casa de «erederos de Sebastián Ruiz», y es Juan Matos, el marido de su hija Isabel, quien declara la casa que linda con la de Ana Blanco por ese lado: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-9Q85-T"
+      ]
     },
     {
       "id": "diego-ruiz",

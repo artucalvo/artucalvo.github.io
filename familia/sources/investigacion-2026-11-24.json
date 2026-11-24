@@ -99,6 +99,17 @@
       "reviewed": "Cuatro declaraciones borradas o dudosas se leyeron dos veces por lectores independientes. Uno de ellos localizó en el mismo rollo de Fadón el libro de asientos de seglares (Sig. 470), copia en limpio que sigue el orden de las declaraciones, y los asientos se releyeron sobre la imagen ampliada (imágenes 972 y 1019).",
       "finding": "Se identifican Bernardo Feltrero y las hermanas Bárbara y Susana Zurdo. María Bartolomé, viuda de Peleas de Arriba, se deja como pista por decisión de la familia.",
       "status": "Completo. Los libros de asientos sirven para leer los nombres que se han borrado en las declaraciones."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008127952",
+        "village": "Villanueva de Campeán",
+        "images": "1338-1590"
+      },
+      "reviewed": "Las relaciones de seglares de Villanueva de Campeán (Sig. 1671; tarjeta en la imagen 1334, índice de 75 relaciones en 1336-1337, vecinos 1-42, concejo 43-44, forasteros 45-75) se leyeron imagen a imagen; cada coincidencia con un antepasado la volvió a leer sobre la imagen un segundo lector, y los linderos de las casas (imágenes 1422 y 1480) se releyeron aparte.",
+      "finding": "Un hogar de antepasados directos, del 10 de julio de 1751, y la mención de los herederos de Sebastián Ruiz.",
+      "status": "Completo. La tarjeta de la imagen 1170, con el mismo título, corresponde en realidad a la Sig. 1670."
     }
   ],
   "applied": [
@@ -306,6 +317,29 @@
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V429",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V4CK",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VWD3"
+      ]
+    },
+    {
+      "people": [
+        "juan-matos",
+        "isabel-ruiz",
+        "catalina-matos"
+      ],
+      "finding": "Villanueva de Campeán, n.º 13 (imágenes 1418-1423, f. 74-78, 10-07-1751): Juan Matos, «cosechero de vino», 40 años; «mi mujer ysabel ruiz de ttreinta y siette años»; hijos «barttolome matos» de 16, Juan de 4, «una yja de nuebe años» y otra de dos. Coinciden la mujer, el lugar de la boda de 1735 y la edad de Catalina (n. 05-12-1741), que no se nombra.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TZ",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL"
+      ]
+    },
+    {
+      "people": [
+        "sebastian-ruiz"
+      ],
+      "finding": "Villanueva de Campeán, n.º 35 (Ana Blanco, 11-07-1751): su casa, en la calle del Señor, linda «al lebante con casa de erederos de sebastian ruis» y a poniente con la de Esteban Blanco. La tercera casa de Juan Matos linda al levante con Ana Rebollo, a poniente con Ana Blanco y al norte con la calle del Señor; Ana Rebollo (n.º 37) pone al poniente de la suya la de Juan Matos.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-9Q85-T",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-9QC2-R"
       ]
     }
   ],
