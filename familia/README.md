@@ -1578,3 +1578,44 @@ El registro de esta revisión está en [`sources/investigacion-myheritage-2026-1
 - **Pedro Nieto**. No se añade «Mellanes», como ya se había decidido.
 - **Siete fechas**. Seis salen de partidas transcritas: las de Teresa Ponce, Micaela Pérez, Apolonia Rodríguez, Pedro Ponce, Francisco González y Juan Méndez. La de Teresa Gaitán viene de los resúmenes, porque su partida se fecha por el asiento anterior, que no está fotografiado.
 - **Diez lugares**. Los de Carlos Santiago Garrote (Abelón), Manuel de las Heras Domínguez (Fadón), Isabel Alonso Zamora (Moraleja del Vino), Manuel Hernández Crespo y Micaela Pérez (Casaseca de las Chanas), Juan Martín Hernández (Sanzoles) y Manuel Martín Prada (Morales del Vino). También Roales, que es Roales del Pan y no Roales del Vino, para Margarita Girón y Francisco Santos Girón, y La Torre del Salinar para Dorotea de la Iglesia.
+
+### Continuación del 24-11-2026: declaraciones dudosas y segunda parte de Morales del Vino
+
+El registro está en [`sources/investigacion-2026-11-24.json`](sources/investigacion-2026-11-24.json).
+
+**Declaraciones dudosas, resueltas.** Siete declaraciones del Catastro de Ensenada de Casaseca de las Chanas y Morales del Vino quedaron el 17-11-2026 sin enlazar porque la transcripción automática no daba el nombre del declarante. Se han leído sobre la imagen dos veces, por lectores independientes que no sabían qué nombre se esperaba; las dos lecturas coinciden. La de Manuel Hernández Gaitán ya estaba incorporada, y se añaden seis:
+
+- **Antonia Ufano**, en Casaseca, 62 años, sola; el apellido se lee con dificultad, pero la edad es exacta y firma por ella Pedro Pérez, como se llamaba su yerno y albacea.
+- **María Martínez Martín**, en Casaseca, «cosechera de algún vino», 60 años, sola; pide que firme por ella Bernardo Rodríguez, como se llamaba su yerno. Los hijos Manuel y Alonso Martín, que hacían dudar de ella, son de la declaración siguiente, de Catalina Tobal.
+- **Inés Marqués Nieto**, viuda y labradora de Morales, 64 años; firma por ella su hijo Diego Cabrero.
+- **Catalina Marqués Portales**, labradora de Morales, 48 años, con sus hijos don Alonso Cabrero, presbítero, Francisco Antonio, estudiante en Valladolid, y Juan Antonio, y tres hijas.
+- **Josefa Casaseca**, labradora de Morales, 50 años, con cuatro hijos y cuatro hijas; los hijos, Francisco, Antonio, Diego y Agustín Marqués, están entre los diez que nombra su entierro de 1753.
+- **Alonso de Mena Sampedro**, vecino de Morales, 60 años, sin mujer, con Luis, de 15, y una hija de 18; con Alonso y Francisco, ya en el árbol, hacen los cuatro hijos que le da su entierro de 1752.
+
+Los hijos que solo aparecen en estas declaraciones se recogen en la ficha de sus padres.
+
+**Otras declaraciones abiertas.** Con el mismo método se han leído nueve declaraciones de Muga de Alba, Gáname, Piñuel, El Cubo del Vino y La Cernecina. Se añaden:
+
+- **José Fernández de Muga**, labrador de Muga de Alba, 34 años, con **María Peña**, de 28, y sus hijas **Josefa**, de 8, y Ana, de 5. Con el encabezamiento leído, queda resuelta la duda que se dejaba a la familia sobre quién declara; la edad de María no casa con su bautismo de 1714 (véase más abajo).
+- **Domingo Sastre Esteban**, labrador de Gáname, 24 años, con **Águeda Gonzalo**, de 20.
+- **Manuel Vega Antón**, labrador de Gáname, 33 años, con **Ana María Vega**, de 34, y su hijo **Casimiro**, de 6.
+- **María Antón Pozo**, viuda y labradora de Gáname, 56 años, con Francisco y Juan Vega, dos de los herederos de su marido. El apellido está muy borrado.
+- **Juan Tuda**, de Malillos, entre los forasteros de La Cernecina.
+
+No son de antepasados la de Piñuel, las dos de El Cubo ni la de José Vega, de Piñuel.
+
+**Morales del Vino, segunda parte** (rollo 008220591, imágenes 13-77): las 32 declaraciones son de forasteros y no tienen pasaje de familia. Declaran sus bienes de Morales **Antonia Ufano**, «viuda y vecina» de Casaseca, nacida en Morales, y **Alonso Martín González**, de Casaseca, cuya firma es la misma que la de su declaración de allí.
+
+**Sogo** (rollo 008187151, imágenes 2277-2513, agosto y septiembre de 1751): **Antonio Porras**, labrador de 30 años, con **Magdalena Gonzalo**, de 30, y sus hijos **Tomasa**, de 7, y Lucas, de 3; y **Antonio de las Heras**, labrador de 40, con **Magdalena Salvador**, de 35, y sus hijos Sebastiana, **Miguel**, de 7, Dorotea y Mateo. Antonio declara el mismo día sus bienes de Malillos, lo que resuelve la pista de aquel libro.
+
+**Fadón, declaraciones borradas.** El libro de asientos de seglares, copia en limpio que está en el mismo rollo, da los nombres que no se leen en las declaraciones. Así se identifican **Bernardo Feltrero Esteban**, labrador, casado con una Catalina de 26 años, sin hijos (la edad de él no se lee con seguridad), que declara también una tierra en Sogo, y **Bárbara Zurdo Mateo**, menor, vecina de Gáname, con los bienes a cargo de su curador, Alonso Rodrigo, lo mismo que su hermana Susana, a cargo de Miguel Zurdo, el testamentario de su padre.
+
+**Moralina** (rollo 008220591, imágenes 1174-1482): leídas las 121 relaciones, ningún antepasado cumple la regla de identificación, y no se añade nada.
+
+**Decisiones de la familia del 24-11-2026.**
+
+- **María Peña Domínguez** y **Catalina de la Iglesia Blanco**: se marcan como dudosas, sin cambiarlas, sus fechas de nacimiento de 1714 y 1725. María tiene 28 años en agosto de 1751 según la declaración de su marido, y el bautismo le daría 36. A Catalina el bautismo se le atribuye por el nombre, y con él tendría 48 años al nacer su hija Teresa, si esta murió en 1853 a los ochenta; en el libro de Moralina hay otra Catalina de la Iglesia, de diez años en 1751, hija de Manuel de la Iglesia, casado con Manuela Prieto, que se recoge en su ficha como posibilidad. Los padres de ambas no se tocan.
+- **Juan Fernández López**: se acepta como suya la declaración de Muga de Alba del 16 de agosto de 1751 de Juan Fernández, labrador de 60 años, con Catalina Montero, que sería su segunda mujer, y sus hijos Andrés y Bernabé. No hay un dato que lo pruebe del todo, y el nombre es corriente en el pueblo.
+- **María Bartolomé**, «viuda y labradora» de Peleas de Arriba, de 43 años, con hijos Pérez llamados Juan (21), Alonso, Bernardo y Antonio y dos hijas de 19 y 5: se deja como pista y no se toca la ficha de María Bartolomé, mujer de Alonso Pérez Hernández. La declaración no nombra al marido, y Alonso, bautizado en 1714, tendría 15 o 16 años al nacer Juan.
+
+**Geneanet, búsqueda por parejas.** Con la sesión de la familia se ha buscado a las 351 parejas de antepasados directos a las que falta algún progenitor, una búsqueda por pareja. No sale ningún progenitor nuevo: las coincidencias son parejas ya conocidas (Bragado–Esteban, Fuldain–Egurbide, Landaburu–Guinea). La cobertura es parcial: en 243 búsquedas hay más de 150 resultados y solo se vieron los primeros; buscar por cónyuge o por lugar es de pago, y las páginas de los árboles no se abren desde el navegador de trabajo. El árbol «agabiria» da a Antonia Egurbide Zigorondo un nacimiento de 1584 en Arrasate, que el índice sacramental vasco no confirma.

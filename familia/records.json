@@ -5850,7 +5850,8 @@
         "transcription": "Casimiro Vega. Adto. Cumplido.\n\nEn la Yglesia Parroquial de este Lugar de Gáname, a veinte y cinco de febrero de mil ochocientos y ocho, yo Dn Agustín Enríquez, Cura Párroco de este dho Lugar, di sepultura eccª en la 1ª del 2º tramo del cuerpo de Yglesia, al lado de la epístola, al cadáver de Casimiro Vega, marido de Águeda Fierro, natural y vecº de este Lugar, de edad como de sesenta y quatro años, qe socorrido de los Santos Sacramentos de Penitencia, Viático y extrema unción había fallecido el día anterior; hizo testamto ante Atilano Gonzalo, fiel de fechos de este Lugar, en el qe manda pr su alma doscientos rs vn, de los qe han de salir los dros Parroquiales; sus testamentarios, Manuel Piorno y Miguel Vega, de esta vecindad; deja los hijos sigtes: Teresa, Micaela, Manuel, Ángela y Josef Vega; y en fe de ello lo firmo. Dn Agustín Enríquez."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento ante Atilano Gonzalo, fiel de fechos, y que dejó cinco hijos: Teresa, Micaela, Manuel, Ángela y José."
+        "La partida de entierro dice que hizo testamento ante Atilano Gonzalo, fiel de fechos, y que dejó cinco hijos: Teresa, Micaela, Manuel, Ángela y José.",
+        "Figura, con 6 años, en la declaración que su padre, Manuel Vega, hizo para el Catastro de Ensenada en Gáname el 14 de agosto de 1751: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDKJ"
       ]
     },
     {
@@ -5980,7 +5981,8 @@
         "transcription": "Tomasa Porres. Edad 74 años. Cumplido.\n\nEn el día veinte y cuatro de Noviembre de este año de mil ochocientos quince, io el Ynfrascripto Cura Propio de este Lugar de Malillos y sus anejos di sepultura Eclesiástica en la Parroquial de Santa María Magdalena de dho Lugar, grada avajo, al cuerpo de Tomasa Porres, viuda que quedó de Domingo Tuda, vecinos que fueron de este Lugar, la que murió el día veinte y tres de dho mes y año; recibió los Santos Sacramentos de Penitencia, Viático y Extrema-Unción, e hizo testamto, en el que tomó por bien de su Alma seis mil rvn, y que de estos haia de salir el derecho Parroquial, y que la misa de su entierro, honras y cabo de año haia de ser de asistencia de tres Sacerdotes, y que a cada misa pongan ocho hachas, y que en el día de su entierro se den tres cargas de Pan con el vino correspondiente, y que se la ofrenden dos años a ofrenda doble; también mandó trescientos rvn al Párroco para Misas, ciento y cinquenta rs al teniente de Mogatar, e igual cantidad al de Sogo; también mandó trece Misas votivas a diferentes santuarios, y otras varias mandas particulares, y que lo sobrante hasta dha cantidad lo repartan en los conventos para Misas, quedando lo restante de sus bienes a sus tres hijos; y para que así conste lo firmo ut supra. Josef Altamirano."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento, dejó seis mil reales por su alma, con tres cargas de pan y vino de caridad el día de su entierro, y el resto de sus bienes a sus tres hijos."
+        "La partida de entierro dice que hizo testamento, dejó seis mil reales por su alma, con tres cargas de pan y vino de caridad el día de su entierro, y el resto de sus bienes a sus tres hijos.",
+        "Figura, con 7 años, en la declaración que su padre, Antonio Porras, hizo para el Catastro de Ensenada en Sogo el 23 de agosto de 1751, junto a su hermano Lucas (3): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9XN-K"
       ]
     },
     {
@@ -6008,7 +6010,9 @@
       "mother": "maria-esteban",
       "observations": [
         "La partida de matrimonio lo llama viudo de Catalina Zurdo, natural de Piñuel.",
-        "La partida de entierro dice que hizo testamento ante Carlos Zurdo, fiel de fechos, y dejó por herederos a sus hijos; fueron albaceas Carlos Zurdo y José Gonzalo."
+        "La partida de entierro dice que hizo testamento ante Carlos Zurdo, fiel de fechos, y dejó por herederos a sus hijos; fueron albaceas Carlos Zurdo y José Gonzalo.",
+        "El Catastro de Ensenada recoge su declaración de 1751 como vecino de Fadón y labrador: está casi borrada, y su nombre se lee en el libro de asientos. Tiene a su mujer, Catalina (el apellido no se lee), de 26 años, y ningún hijo; la edad de él se lee con reservas, diecinueve, veintinueve o treinta: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V7RQ",
+        "El 26 de abril de 1751 declara también para el Catastro de Ensenada, como vecino de Fadón, una tierra que posee en Sogo; firma a su ruego un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W987-T"
       ],
       "baptism": {
         "date": "1731-01-07",
@@ -6025,7 +6029,14 @@
         "date": "1777-02-27",
         "place": "Fadón",
         "note": "La partida solo expresa el entierro, el 28 de febrero."
-      }
+      },
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "catalina-gonzalo-barrocal",
@@ -6799,7 +6810,10 @@
         "date": "1781-12-03",
         "place": "Roales",
         "transcription": "Josepha Fernz.\n\nEn tres días del mes de diciembre del año de mil setecientos y ochenta y uno, yo el infraescripto cura propio de este lugar de Roales, di sepultura eclesiástica de grada abajo, a Josepha Fernz, conjunta de Franco Girón. Falleció el día dos del dho mes, recivió los sacramentos de penitencia, Eucharistía, y extrema unción, no hizo testamento, sino que dio poder a su marido, y suegro, para que le hicieren, y dejó a su arbitrio el bien por su alma, quienes le hicieron los oficios acostumbrados, y para que conste lo firmo en este de Roales, dho día, mes, y año. Juan Franco Merchán."
-      }
+      },
+      "observations": [
+        "Figura, con 8 años, en la declaración que su padre, José Fernández, hizo para el Catastro de Ensenada en Muga de Alba en agosto de 1751, junto a su hermana Ana (5): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQF-5"
+      ]
     },
     {
       "id": "manuel-sanchez-misol",
@@ -7784,7 +7798,9 @@
         "transcription": "Antonia Ufano. Recivió los Stos Sacramentos.\n\nEn diez y nueve de Junio de mil setezos cinqta y quatro as fue sepultada en la parrochial deste lugr de Casaseca de las Chans, con el hávito de la SSma Trinidad, Antonia Ufano, muger q fue de Manul Alonso, vzs deste lugr; otorgó su testamento ante Antonio Pérez, por estar ausente el secretario de dho lugr, en el que despuso se la hiziesen los oficios acostumbrados de entierro, onrras y cavo de año, con asistenzia de seis sacerdotes y el Sr Cura de la parrochia, y en ellos se pongan por ofrenda tres ochabas de trigo; se la diga un novenario cantado con Vegilia; se la ofrende año y día con vela blanca según costumbre; se la tomase Bula, y se diese a las obras pías lo acostumbrado; también mandó a las quatro Relegiones de mendicantes de la Ciudad de Zamora a ochenta rs a cada una por vien de su alma; nombró por sus Albazeas a su hijo Franco Alonso y a su ierno Pedro Pérez, donde para que conste lo firmo dho día, mes y año. El Barme Díez."
       },
       "observations": [
-        "La partida de entierro dice que otorgó testamento ante Antonio Pérez y nombró albaceas a su hijo Francisco Alonso y a su yerno Pedro Pérez."
+        "La partida de entierro dice que otorgó testamento ante Antonio Pérez y nombró albaceas a su hijo Francisco Alonso y a su yerno Pedro Pérez.",
+        "El Catastro de Ensenada recoge su declaración del 13 de julio de 1751 de los bienes que posee en Morales del Vino, donde había nacido, como viuda y vecina de Casaseca de las Chanas: tierras, viñas, una casa y dos fueros. No sabe firmar y lo hace a su ruego Diego Cabrero: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQX4-3",
+        "El Catastro de Ensenada recoge también su declaración del 30 de junio de 1751 como vecina de Casaseca de las Chanas (el apellido se lee con dificultad): dice tener 62 años y vivir sola, en una casa junto a la iglesia. Le paga renta, y firma a su ruego, Pedro Pérez, como se llamaba el yerno al que nombró albacea: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9FV-Q"
       ]
     },
     {
@@ -8129,7 +8145,8 @@
       },
       "observations": [
         "La partida de entierro dice que hizo testamento ante Juan Álvarez Jixón, fiel de fechos; dejó a su hija Inés una tierra «a do llaman la santa» para alumbrar al Santo Cristo del Amparo y pagar los misereres de Cuaresma, y nombró testamentarios a su hijo Manuel Martín y a su yerno Manuel Hernández.",
-        "El Catastro de Ensenada recoge su declaración del 30 de junio de 1751 como vecino de Casaseca de las Chanas: dice tener 41 años y vivir con su mujer, Jerónima Carrascal, de 46, sus hijos Juan (15), María (12), Inés (9) y Manuel (3) y un criado de labranza, Alonso Marqués, de 56: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9XD-M"
+        "El Catastro de Ensenada recoge su declaración del 30 de junio de 1751 como vecino de Casaseca de las Chanas: dice tener 41 años y vivir con su mujer, Jerónima Carrascal, de 46, sus hijos Juan (15), María (12), Inés (9) y Manuel (3) y un criado de labranza, Alonso Marqués, de 56: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9XD-M",
+        "El 11 de julio de 1751 declara también para el Catastro de Ensenada, como vecino de Casaseca de las Chanas, los bienes que posee en Morales del Vino, el pueblo de su mujer: viñas, una casa con bodega y un fuero. Firma de su mano, con la misma firma que su declaración de Casaseca: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQZZ-7"
       ]
     },
     {
@@ -9094,7 +9111,15 @@
         "transcription": "Manuel Vega.\n\nEn el lugar de Gáname, a veinte y siete días del mes de septiembre de mil setezientos y noventa, yo el infrascripto Párrocho enterré en esta Ygª, grada arriba, a Manuel Vega, viudo que fue de Ana María Vega, vecinos de este lugar, el que murió el día antezte, haviendo recivido los santos sacramtos de Penitencia, Eucharistía y Extrema Unción; no hizo testamento por ser pobre, y en fe de ello lo firmo. Dn Antonio Carrascal."
       },
       "observations": [
-        "La partida de entierro dice que no hizo testamento por ser pobre."
+        "La partida de entierro dice que no hizo testamento por ser pobre.",
+        "El Catastro de Ensenada recoge su declaración del 14 de agosto de 1751 como vecino de Gáname y labrador: dice tener 33 años y vivir con su mujer, Ana María Vega, de 34, y su hijo Casimiro, de 6. No sabe firmar y lo hace por él un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDKJ"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -9138,7 +9163,8 @@
         "transcription": "Ana María Vega.\n\nEn veinte días del mes de Abril, año de mil setezs setenta y dos, yo el infrascrito Presvítero y Cura propio en la Yglesia del Lugr de Gáname di sepultura eclesiástica en dha Yglesia (arriba) a Ana María Vega, muger y conjunta persona de Manuel de Vega, vº de este Lugr; recibió los Stos Sacramtos de Penitencia, Eucaristía y Extremaunción; otorgó testamto ante el fiel de fechos de este Lugr, y mandó por su alma los dros Parroquiales, con dos novenarios y siete misas votivas en los altares de esta Yglesia; dejó a sus hijos por herederos, y por testamentarios a Manl de Vega su marido y a Marcos Vega su hermº, y para que conste lo firmo en dho Lugr, dicho día, mes y año. Domingo de la Cagiga."
       },
       "observations": [
-        "La partida de entierro dice que otorgó testamento ante el fiel de fechos, dejó por herederos a sus hijos y nombró testamentarios a su marido y a su hermano Marcos Vega."
+        "La partida de entierro dice que otorgó testamento ante el fiel de fechos, dejó por herederos a sus hijos y nombró testamentarios a su marido y a su hermano Marcos Vega.",
+        "Figura, con 34 años, en la declaración que su marido, Manuel Vega, hizo para el Catastro de Ensenada en Gáname el 14 de agosto de 1751, junto a su hijo Casimiro, de 6: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDKJ"
       ]
     },
     {
@@ -9265,7 +9291,8 @@
       },
       "observations": [
         "La partida de fallecimiento dice que no hizo testamento.",
-        "El Catastro de Ensenada recoge su declaración del 22 de agosto de 1751 como vecino de Malillos y labrador: dice tener 43 años y vivir con su mujer, Margarita Pereruela, de 42, y sus hijos Manuel (22), Santiago (17) y Domingo (9). Firma a su ruego Matheo Hernández: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGK-391N-G"
+        "El Catastro de Ensenada recoge su declaración del 22 de agosto de 1751 como vecino de Malillos y labrador: dice tener 43 años y vivir con su mujer, Margarita Pereruela, de 42, y sus hijos Manuel (22), Santiago (17) y Domingo (9). Firma a su ruego Matheo Hernández: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGK-391N-G",
+        "El 21 de agosto de 1751 declara también para el Catastro de Ensenada, como vecino de Malillos, las tierras que lleva en La Cernecina; firma a su ruego Matheo Hernández, como en su declaración de Malillos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-2R5C"
       ],
       "occupations": [
         {
@@ -9326,7 +9353,17 @@
         }
       ],
       "father": "manuel-porras",
-      "mother": "manuela-prieto"
+      "mother": "manuela-prieto",
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 23 de agosto de 1751 como vecino de Sogo y labrador: dice tener 30 años y vivir con su mujer, Magdalena Gonzalo, de 30, sus hijos Tomasa (7) y Lucas (3) y un criado de 14 que guarda el ganado. Firma a su ruego un testigo, Casimiro Barrocal: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9XN-K"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "magdalena-gonzalo",
@@ -9357,7 +9394,8 @@
       "father": "manuel-gonzalo",
       "mother": "angela-calvo",
       "observations": [
-        "La partida de matrimonio la llama viuda de Manuel Antón, vecino que fue de Sogo."
+        "La partida de matrimonio la llama viuda de Manuel Antón, vecino que fue de Sogo.",
+        "Figura, con 30 años (escrito «gonzala»), en la declaración que su marido, Antonio Porras, hizo para el Catastro de Ensenada en Sogo el 23 de agosto de 1751, junto a sus hijos Tomasa (7) y Lucas (3): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9XN-K"
       ]
     },
     {
@@ -9890,7 +9928,15 @@
         "transcription": "Domingo Sastre.\n\nEn el lugar de Gáname, a diez y nuebe días del mes de Septiembre de mil setezientos noventa y dos, yo el infrascripto Párroco enterré en esta Ygª, grada abajo, a Domingo Sastre, viudo de Águeda Gonzalo, el que murió el día antezedte, haviendo recivido los santos sacramtos de Penitencia, Eucharistía y Extrema Unción; hizo testamto ante el fiel de fhos, y deducidos los dros Parroqs y una misa votiba, dejó por su alma ciento diez y seis rs, y en fe de ello lo firmo. Dn Antonio Carrascal."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento ante el fiel de fechos."
+        "La partida de entierro dice que hizo testamento ante el fiel de fechos.",
+        "El Catastro de Ensenada recoge su declaración del 18 de agosto de 1751 como vecino de Gáname y labrador: dice tener 24 años y vivir con su mujer, Águeda Gonzalo, de 20, todavía sin hijos. No sabe firmar y lo hace por él un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDDJ"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -9934,7 +9980,8 @@
         "transcription": "Águeda Gonzalo. Cumplido.\n\nEn veinti nuebe días del mes de octre, año de mil setezientos setenta y uno, yo el infrascrito Presvítero y Párrocho en la Yglesia del Lugar de Gáname di sepultura eclesiástica en dha Ygª, abaxo, a Águeda Gonzalo, muger de Domº Sastre, vecinos de este dho Lugr; recibió los Stos Sacramtos y otorgó testamto, dejando a sus hijos por herederos, y que se la ofrendase según costumbre, y por su alma se pagasen los dros Parroquiales, y testamentarios a su marido y a Blas Gonzalo, y para que conste lo firmo fecha ut supra. Domingo de la Cagiga."
       },
       "observations": [
-        "La partida de entierro dice que otorgó testamento y dejó por herederos a sus hijos; fueron testamentarios su marido y Blas Gonzalo."
+        "La partida de entierro dice que otorgó testamento y dejó por herederos a sus hijos; fueron testamentarios su marido y Blas Gonzalo.",
+        "Figura, con 20 años, en la declaración que su marido, Domingo Sastre, hizo para el Catastro de Ensenada en Gáname el 18 de agosto de 1751; no declaran hijos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDDJ"
       ]
     },
     {
@@ -10124,7 +10171,8 @@
         "transcription": "Bárbara Zurda. Cumplieron el testato. Asta aquí cobró la Redon de Zamora, Abril 17 de 1774. Domínguez.\n\nEn veinte y cinco de Marzo, año de mil setos y setenta y quatro, yo el ynfra escripto Cura thente en el Lugar de Fadón di sepultura eclesiástica, abajo, a Bárbara Zurda, muger de Miguel Vega, naturales de dho Lugar; recibió los sacramentos; dejó el testamento a voluntad de su marido, y por herederos a sus hijos; se hizo por su ánima, después de Missa de entierro y onrras, dos novenarios, el uno cantado con Vigilia y el otro cantado sin Vigilia, más cinco Missas cantadas a los cinco Altares, y para que conste lo firmo, fha ut supra. Dn Manl Martín."
       },
       "observations": [
-        "La partida de entierro dice que dejó el testamento a voluntad de su marido y por herederos a sus hijos."
+        "La partida de entierro dice que dejó el testamento a voluntad de su marido y por herederos a sus hijos.",
+        "El libro de asientos del Catastro de Ensenada de Fadón anota los bienes que declara Alonso Rodrigo como curador de Bárbara Zurdo, menor, vecina de Gáname: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V429"
       ]
     },
     {
@@ -10816,7 +10864,17 @@
         "date": "1717-02-01",
         "place": "Muga de Alba",
         "transcription": "Año de 1717.\n\nLunes primero de febrero de mill setezos y diez y siette, yo el Lizdo Joseph Ferz de Velasco, clérigo presbítero, de licencia Parrochl, Baptizé solemnemente y puse los Stos óleos a un niño q se llamó Joseph, hijo lexmo de Juº Fernz y Ana de Muga su muger; fue su Padrino Dn Manl Beltrán, cura deste lugr; advertile el parentesco espiritual y demás obligaziones, y lo firmé. Joseph Ferz de Velasco."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración de agosto de 1751 (el día se lee 20 o 22) como vecino de Muga de Alba y labrador: dice tener 34 años y vivir con su mujer, María Peña, de 28, y sus hijas Josefa (8) y Ana (5). No sabe firmar y lo hace por él un testigo, Bernabé Fernández: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQF-5"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "maria-de-la-pena",
@@ -10828,15 +10886,20 @@
       ],
       "birth": {
         "date": "1714-09-08",
-        "place": "Muga de Alba"
+        "place": "Muga de Alba",
+        "note": "Fecha dudosa: en el Catastro de Ensenada, en agosto de 1751, su marido declara que María tiene 28 años, lo que la haría nacida hacia 1723; por este bautismo tendría 36. Este bautismo de 1714, del que salen también los padres que se le dan, podría ser el de otra María Peña."
       },
       "father": "pedro-pena",
       "mother": "teresa-dominguez",
       "baptism": {
         "date": "1714-09-24",
         "place": "Muga de Alba",
-        "transcription": "Muga. María, hija de Pedro Peña.\n\nDomingo beinti cuatro de septiembre del año de mil setecientos y catorce Bapticé solebnemente y puse los santos olios a una niña; llamose María, hija lexítima de Pedro Peña y Theresa Domínguez su mujer, vecinos de este lugar de Muga; fueron sus Padrinos Pedro Bara y Ysabel María Peña; adbertiles el Parentesco espiritual; nació sábado ocho del mismo mes, y lo firmé. Dn Manuel Beltrán de Bedia."
-      }
+        "transcription": "Muga. María, hija de Pedro Peña.\n\nDomingo beinti cuatro de septiembre del año de mil setecientos y catorce Bapticé solebnemente y puse los santos olios a una niña; llamose María, hija lexítima de Pedro Peña y Theresa Domínguez su mujer, vecinos de este lugar de Muga; fueron sus Padrinos Pedro Bara y Ysabel María Peña; adbertiles el Parentesco espiritual; nació sábado ocho del mismo mes, y lo firmé. Dn Manuel Beltrán de Bedia.",
+        "note": "Podría ser la partida de otra María Peña (véase la nota del nacimiento)."
+      },
+      "observations": [
+        "Figura, con 28 años, en la declaración que su marido, José Fernández, hizo para el Catastro de Ensenada en Muga de Alba en agosto de 1751, junto a sus hijas Josefa (8) y Ana (5): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQF-5"
+      ]
     },
     {
       "id": "santiago-sanchez",
@@ -11198,7 +11261,8 @@
         "transcription": "Miguel de las Heras.\n\nEn el lugar de Fadón, a quince días del mes de Febrero de mil ochocientos y siete, yo el infrascripto Pbro Theniente de él di sepultura Eccª (grada abajo) a Miguel de las Heras, consorte de Magdalena Pozo, vos de este lugar; recibió el Santo Sacramto de la Estrema-unción solamte, por no haber dado lugar un accidente del qe murió; no hizo testamto por ser pobre; y en fe de ello lo firmo. Dn Manl Hernz."
       },
       "observations": [
-        "La partida de entierro dice que no hizo testamento por ser pobre."
+        "La partida de entierro dice que no hizo testamento por ser pobre.",
+        "Figura, con 7 años, en la declaración que su padre, Antonio de las Heras, hizo para el Catastro de Ensenada en Sogo el 26 de septiembre de 1751, junto a sus hermanos Sebastiana (10), Dorotea (5) y Mateo (2): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9WB-Q"
       ]
     },
     {
@@ -11448,15 +11512,20 @@
       ],
       "birth": {
         "date": "1725-04-05",
-        "place": "Moralina"
+        "place": "Moralina",
+        "note": "Fecha dudosa: las partidas de su hija Teresa y de su nieta solo dicen que Catalina era natural de Moralina, y este bautismo se le atribuye por el nombre. Teresa murió en 1853 a los ochenta años, lo que la haría nacida hacia 1773, cuando la Catalina de este bautismo tendría 48. Este bautismo de 1725, del que salen también los padres que se le dan, podría ser el de otra Catalina de la Iglesia."
       },
       "baptism": {
         "date": "1725-04-12",
         "place": "Moralina",
-        "transcription": "Cathalina de la Ygla.\n\nEn el lugar de Moralina, a cinco días del mes de abril del año de setecientos y veinte y cinco, nació una niña, hija legítima de Manuel de la Ygla y de su legítima muger María Blanca, naturales y vos de dho lugar de Moralina. Yo el infra escripto, como theniente cura, la baptizé solemnemte y puse los Stos óleos el día doze de dho mes y año; púsele por nombre Cathalina; fue su padrino Franco Morales y María Mathea, vos de dho lugar; advertiles la oblion y el parentesco espiritual q contraxeron, como lo manda el Ritual Romano, y pª q conste lo firmo en dho día ut supra. fr. Thomás Prieto, thete cura."
+        "transcription": "Cathalina de la Ygla.\n\nEn el lugar de Moralina, a cinco días del mes de abril del año de setecientos y veinte y cinco, nació una niña, hija legítima de Manuel de la Ygla y de su legítima muger María Blanca, naturales y vos de dho lugar de Moralina. Yo el infra escripto, como theniente cura, la baptizé solemnemte y puse los Stos óleos el día doze de dho mes y año; púsele por nombre Cathalina; fue su padrino Franco Morales y María Mathea, vos de dho lugar; advertiles la oblion y el parentesco espiritual q contraxeron, como lo manda el Ritual Romano, y pª q conste lo firmo en dho día ut supra. fr. Thomás Prieto, thete cura.",
+        "note": "Podría ser la partida de otra Catalina de la Iglesia (véase la nota del nacimiento)."
       },
       "father": "manuel-de-la-iglesia",
-      "mother": "maria-blanco"
+      "mother": "maria-blanco",
+      "observations": [
+        "En el Catastro de Ensenada de Moralina, el 16 de septiembre de 1751, Manuel de la Iglesia, de 40 años, casado con Manuela Prieto, de 30, declara una hija Catalina, de diez, que por la edad podría ser ella: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQZF-M"
+      ]
     },
     {
       "id": "matias-diez-rabanal",
@@ -14174,7 +14243,17 @@
         "place": "Casaseca de las Chanas",
         "note": "Con el hábito de San Francisco.",
         "transcription": "María Martínez.\n\nEn tres de Julio de mil setezos cinquenta y seis as fue sepultada en la parrochial de este lugr de Casaseca de las Chans con el ábito de N. P. Sn Franco María Martínez viuda de Alonso García. Otorgó su testamto ante Franco Estevan vº de este lugr, en el que dispuso se le hiziesen los tres oficios de intierro, onrras, y cabo de año con la asistenzia del Sr Cura de la parrochia, y dos Religiosos franciscos, a quienes por su asistenzia deja mandado en su testamto se le den cien rs de limosna. Recivió los Stos Sacramtos, mandó se le ofrendase año y día según costumbre, se le dijesen las tres missas de indulgencia, y se dé a las obras pías la limosna acostumbrada, con que las apartó de sus vienes, y por única heredera deja ha su hija Emerenziana Garzía, y así para que conste lo firmo dho día, mes y año. El Barme Díez."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 11 de julio de 1751 (el mes se lee con reservas) como vecina de Casaseca de las Chanas, pobre y cosechera de algún vino: dice tener 60 años y vivir sola. No sabe firmar y pide que lo haga Bernardo Rodríguez, como se llamaba su yerno; firma el alcalde: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9N4-D"
+      ],
+      "occupations": [
+        {
+          "name": "Cosechera de vino",
+          "date": "1751",
+          "note": "«Cosechera de algún vino», según su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "manuel-morales",
@@ -14647,7 +14726,17 @@
         "date": "1694-06-03",
         "place": "Gáname",
         "transcription": "María.\n\nEn tres días del mes de Junio de mill seiscientos y nobenta y quatro años baptizó el Ldo Andrés [Rodríguez] a María, hija de Miguel Antón y de Ángela Pozo, su muger; fue su padrino Alonso Gaspar, y lo firmé. Ldo Joseph Rodríguez."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 22 de julio de 1751 como viuda, vecina de Gáname y labradora (el apellido está muy borrado): dice tener 56 años y vivir con sus hijos Francisco Vega, de 20, y Juan, de 16. No sabe firmar y lo hace por ella un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VCMS"
+      ],
+      "occupations": [
+        {
+          "name": "Labradora",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "josefa-zurdo",
@@ -16463,7 +16552,15 @@
       },
       "observations": [
         "Ni su matrimonio ni su entierro nombran a sus padres. Se la identifica con la Inés bautizada en Morales del Vino el 07-11-1686, hija de Diego Marqués y de María Nieto, la única de ese nombre y edad que queda en el libro; el entierro le da ochenta y cuatro años, uno más de los que tendría.",
-        "La ejecutoria que copia el testamento de Antonio Cabrero nombra a sus hijos María, Manuel, Diego y Catalina; el entierro de María la identifica como hija de Francisco Cabrero e Inés Marqués: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5811624"
+        "La ejecutoria que copia el testamento de Antonio Cabrero nombra a sus hijos María, Manuel, Diego y Catalina; el entierro de María la identifica como hija de Francisco Cabrero e Inés Marqués: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5811624",
+        "El Catastro de Ensenada recoge su declaración del 4 de julio de 1751 como viuda, vecina y labradora de Morales del Vino: dice tener 64 años y vivir con tres criados. No sabe firmar y lo hace por ella su hijo Diego Cabrero: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3SX-H"
+      ],
+      "occupations": [
+        {
+          "name": "Labradora",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -16590,7 +16687,17 @@
       "burial": {
         "date": "1753-01-21",
         "transcription": "En veinte y uno de enero de mil setecientos y cinquenta y tres años se enterró en esta Yglesia Josepha Casaseca viuda de Manuel Marques Esteban. Murió de su muerte natural no pudo recibir más sacramento que el de la extremaunción. Dio poder para hacer su testamento a sus hijos Dn Joseph Marques, Dn Fran.co y Alonso Marques para que gastasen lo que les pareciere por su alma. Se le hizo entierro honras cabo de año y novenario. Dejó diez hijos Alonso, Fran.co, Ant.o, Diego, Agustín, Manuel, María, Alfonsa, Josepha y Fran.ca y para que conste lo firmé. Dn Ant.o Cabrera."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 6 de agosto de 1751 como vecina de Morales del Vino y labradora: dice tener 50 años y vivir con sus hijos Francisco Marqués (22), Antonio (13), Diego (10, con el nombre enmendado) y Agustín (8), cuatro hijas de 17, 13, 6 y 3 años cuyos nombres no se dan y seis criados. No sabe firmar y lo hace por ella su hijo Francisco: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3Q1-C"
+      ],
+      "occupations": [
+        {
+          "name": "Labradora",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "manuel-cabrero",
@@ -16702,13 +16809,21 @@
       },
       "mother": "luisa-portales",
       "observations": [
-        "El fallecimiento figura el 26 o el 27 de abril de 1775 en los datos conservados."
+        "El fallecimiento figura el 26 o el 27 de abril de 1775 en los datos conservados.",
+        "El Catastro de Ensenada recoge su declaración del 24 de junio de 1751 como vecina de Morales del Vino y labradora: dice tener 48 años y vivir con sus hijos don Alonso Cabrero, presbítero, de 28, Francisco Antonio, estudiante en Valladolid, de 19, y Juan Antonio, de 8, tres hijas de 30, 16 y 14 años cuyos nombres no se dan y cuatro criados. Firma por ella don Alonso Cabrero Marqués: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3M9-K"
       ],
       "baptism": {
         "date": "1703-09-07",
         "place": "Morales del Vino",
         "transcription": "Cathalina.\n\nEn siete días del mes de septiembre de mill setezientos y tres años, yo el Ldo Germo del Huelmo, Cura propio deste lugar de Morales, baptizé solemnemente una niña que se llamó Cathalina, y nació el día veinte y seis de Agosto próximo passado, hixa legítima de Juan Marqués y de Luysa Portales; fueron padrinos Diego Marqués el mozo e Ysabel Rodríguez, de los quales contraxo el parentesco spiritual dicho padrino, de que fue advertido; testigos Manuel del Huelmo, Franco del Huelmo y Diego Marqués el viejo, todos vecinos deste dicho lugar, y para que conste lo firmé. Ldo Germo del Huelmo."
-      }
+      },
+      "occupations": [
+        {
+          "name": "Labradora",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "pedro-delgado",
@@ -16908,7 +17023,10 @@
         "date": "1690-09-06",
         "place": "Morales del Vino",
         "transcription": "Alonso.\n\nEn seis días del mes de Septiembre de mill seiscientos y nobenta años, con licencia, el Ldo Diego de Mena, presvítero, vecino deste lugar de Morales, baptizó solemnemente un niño que se llamó Alonso, hixo legítimo de Manuel de Mena y de Ysabel de San Pedro, su muger; fueron sus padrinos Sebastián de Mena y Cathalina Martín, sus abuelos; fueron testigos Alonso de San Pedro, también su abuelo, Alonso Hernández y yo el Ldo Gerónimo de Luelmo, Cura deste lugar, que a todo lo dicho presente fui, y para que conste lo firmé. Ldo Gerónimo de Luelmo."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 24 de junio de 1751 como vecino de Morales del Vino: dice tener 60 años y vivir, sin mujer, con su hijo Luis de Mena, de 15, y una hija de 18 cuyo nombre no se da. No sabe firmar y lo hace por él un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3QC-V"
+      ]
     },
     {
       "id": "juana-miguel",
@@ -17455,7 +17573,17 @@
         }
       ],
       "father": "andres-fernandez-padre-de-juan-fernandez",
-      "mother": "francisca-lopez"
+      "mother": "francisca-lopez",
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 16 de agosto de 1751 como vecino de Muga de Alba y labrador: dice tener 60 años y vivir con su mujer, Catalina Montero, de 48, que sería la segunda, sus hijos Andrés (24) y Bernabé (20) y una criada. Firma de su mano: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQX-9"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "ana-de-muga",
@@ -17832,7 +17960,18 @@
         "date": "1711-01-22",
         "place": "Sogo",
         "transcription": "1711. Anttonio.\n\nEn veinte y dos de henero de mil setecientos y onze, yo el infraescripto Cura theniente del lugar de Sogo baptizé solemnemente a Anttonio, hijo legítimo de Miguel de las Heras y Juana de la Calle; fue su padrino Domingo Ronzero, y testigos Gabriel de la Calle y Bernardo Esteban; y le advertí el parentesco y obligación de la dotrina christiana, y lo firmé dicho día. Andrés Rodríguez."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 26 de septiembre de 1751 como vecino de Sogo y labrador: dice tener 40 años y vivir con su mujer, Magdalena Salvador, de 35, y sus hijos Sebastiana (10), Miguel (7), Dorotea (5) y Mateo (2), en una casa alquilada. Firma de su mano: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9WB-Q",
+        "El mismo día, 26 de septiembre de 1751, declara también para el Catastro de Ensenada las tierras y la casa que posee en Malillos, el pueblo de su mujer, y firma de su mano: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGK-3SMW-N"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "magdalena-salvador",
@@ -17853,7 +17992,10 @@
         "place": "Malillos",
         "note": "Iglesia de Santa María Magdalena.",
         "transcription": "Magdalena.\n\nEn el lugar de Malillos, a diez y seis de Junio del año de mill settezientos y diez y siete, yo Dn Félix López de Garnica, Cura propio deste lugar de Malillos y sus anejos, bauticé solegnemente y puse los Santos olios en esta Yglesia Parrochial de Santa María Magdalena a una niña que nació a seis de dicho mes y año, y se llamó Madalena, hija legítima y de legítimo matrimonio de Manuel Salvador, vecino deste lugar y natural de la Cabaña de Fontanillas, anejo al de [ilegible], y de su legítima muger Lucía Vicenta, vecina y natural deste dicho lugar; fueron sus padrinos Domingo Lorenzo y Lucía [ilegible], vecinos deste lugar, a quienes advertí su obligación y parentesco espiritual, que solo contraxo el dicho padrino, y en fe de ello lo firmé en dicho día, mes y año. Dn Félix López de Garnica."
-      }
+      },
+      "observations": [
+        "Figura, con 35 años (una letra del apellido es dudosa), en la declaración que su marido, Antonio de las Heras, hizo para el Catastro de Ensenada en Sogo el 26 de septiembre de 1751, junto a sus hijos Sebastiana (10), Miguel (7), Dorotea (5) y Mateo (2): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9WB-Q"
+      ]
     },
     {
       "id": "alonso-pozo",
@@ -35775,7 +35917,8 @@
       "mother": "ana-mateo",
       "observations": [
         "Nombrada heredera, con sus hermanos, en la partida de entierro de su padre, José Zurdo (1748), que los llama menores.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "En el Catastro de Ensenada de Fadón, Miguel Zurdo, vecino de Gáname, declara como curador los bienes de su menor Susana Zurdo; un Miguel Zurdo de Gáname fue testamentario de su padre: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V4CK"
       ]
     },
     {

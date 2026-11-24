@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "batch": "Continuación del 24-11-2026",
+  "searches": [
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008220591",
+        "village": "Morales del Vino",
+        "images": "13-77"
+      },
+      "reviewed": "Continuación del libro de declaraciones de seglares de Morales del Vino (Sig. 878; tarjeta «CONTINUACION» en la imagen 12, asientos desde la 78), leída imagen a imagen: 32 declaraciones, todas de forasteros o en nombre de dueños ausentes, sin pasaje de familia. Las dos coincidencias se releyeron sobre la imagen ampliada.",
+      "finding": "Dos antepasados directos de Casaseca de las Chanas declaran sus bienes de Morales.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada (declaraciones dudosas de la transcripción automática)",
+      "query": {
+        "films": [
+          "008219804",
+          "008220590"
+        ],
+        "villages": [
+          "Casaseca de las Chanas",
+          "Morales del Vino"
+        ]
+      },
+      "reviewed": "Siete declaraciones que el 17-11-2026 quedaron dudosas porque la transcripción no daba el nombre del declarante se leyeron sobre la imagen dos veces, por lectores independientes que no sabían qué nombre se esperaba, desde el encabezamiento hasta el cierre.",
+      "finding": "Las dos lecturas coinciden y confirman seis; la séptima (Manuel Hernández Gaitán, 23 años, con Inés García, de 44) ya estaba incorporada.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada (declaraciones sin encabezamiento o sin familia en la transcripción)",
+      "query": {
+        "films": [
+          "008034592",
+          "008220278",
+          "008034276",
+          "008034564",
+          "008220243"
+        ],
+        "villages": [
+          "Muga de Alba",
+          "Gáname",
+          "Piñuel",
+          "El Cubo del Vino",
+          "La Cernecina"
+        ]
+      },
+      "reviewed": "Nueve declaraciones que el 17-11-2026 quedaron abiertas se leyeron sobre la imagen dos veces, por lectores independientes que no sabían qué nombre se esperaba.",
+      "finding": "Se identifican cinco. Se descartan la de Piñuel (Alonso Cristóbal, 73, con Catalina Lorenzo, 80), las dos de El Cubo del 24-09-1751 (Blas Malillos y José Roque) y la de José Vega, vecino de Piñuel con tierras en Gáname, que no son de antepasados. La de Juan Fernández, de Muga de Alba, se acepta por decisión de la familia.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008220591",
+        "village": "Moralina",
+        "images": "1174-1482"
+      },
+      "reviewed": "Las relaciones de seglares de Moralina (Sig. 884; tarjeta en la imagen 1169, índice de 121 relaciones en 1171-1173) se leyeron imagen a imagen y se cotejaron todas con los antepasados directos.",
+      "finding": "Ningún antepasado cumple la regla del nombre y dos datos más, y no se añade nada. Los que constan de Moralina habían muerto o vivían fuera (Domingo Villar en Abelón).",
+      "status": "Completo."
+    },
+    {
+      "service": "Geneanet, buscador de personas (sesión de la familia)",
+      "query": {
+        "couples": 351
+      },
+      "reviewed": "Una búsqueda por pareja (nombre y primer apellido del cónyuge de apellido menos corriente) para los antepasados directos a los que falta al menos un progenitor; los criterios de cónyuge y lugar son de pago. Se miraron hasta 150 resultados por búsqueda y se compararon cónyuge, año y provincia en las fichas de árboles.",
+      "finding": "Ningún progenitor nuevo. Coinciden parejas ya conocidas: Alonso Bragado Prieto y Manuela Esteban Martín («carlospf», que no se ha podido abrir), Juan Fuldain-Amezqueta y Antonia Egurbide Zigorondo (nueve árboles; «sbengoa» ya estaba enlazado) y Joan Landaburu y Anna Guinea (varios árboles, algunos con el «Guridi» que la familia ya descartó). «agabiria» da a Antonia Egurbide un nacimiento de 1584 en Arrasate; Dokuklik no tiene ningún bautismo Egurbide allí entre 1570 y 1595. Los demás resultados puntuados son homónimos (Villamayor, Salamanca; Chinchilla, Albacete).",
+      "status": "Parcial: 24 búsquedas sin resultados y 243 con más de 150, de las que solo se vieron los primeros. Las páginas de los árboles (gw.geneanet.org) responden con un error 403 en el navegador de trabajo y no se han abierto."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008187151",
+        "village": "Sogo",
+        "images": "2277-2513"
+      },
+      "reviewed": "Las relaciones de seglares de Sogo (Sig. 1452; tarjeta «SOGO Declaraciones de Seglares Sig. 1452 ITEM 18» en la imagen 2273, índice de 87 relaciones en 2275-2276, vecinos 1-48 y forasteros 49-87) se leyeron imagen a imagen; cada coincidencia con un antepasado la volvió a leer sobre la imagen un segundo lector.",
+      "finding": "Dos hogares de antepasados directos, de agosto y septiembre de 1751.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada (declaraciones borradas)",
+      "query": {
+        "films": [
+          "008220257",
+          "008187151",
+          "008034271"
+        ],
+        "villages": [
+          "Fadón",
+          "Sogo",
+          "Peleas de Arriba"
+        ]
+      },
+      "reviewed": "Cuatro declaraciones borradas o dudosas se leyeron dos veces por lectores independientes. Uno de ellos localizó en el mismo rollo de Fadón el libro de asientos de seglares (Sig. 470), copia en limpio que sigue el orden de las declaraciones, y los asientos se releyeron sobre la imagen ampliada (imágenes 972 y 1019).",
+      "finding": "Se identifican Bernardo Feltrero y las hermanas Bárbara y Susana Zurdo. María Bartolomé, viuda de Peleas de Arriba, se deja como pista por decisión de la familia.",
+      "status": "Completo. Los libros de asientos sirven para leer los nombres que se han borrado en las declaraciones."
+    }
+  ],
+  "applied": [
+    {
+      "people": [
+        "antonia-ufano"
+      ],
+      "finding": "«Relazion que hago yo Ant.a Vfano Viuda y Vezina del Lug.r de Casaseca de las chanas», de los bienes que posee en Morales (folios 418-421; «Morales y Julio 13 de 1751»; firma a su ruego Diego Cabrero). Nacida en Morales en 1689, viuda de Manuel Alonso Pérez desde 1718 y muerta en Casaseca en 1754.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQX4-3"
+      ]
+    },
+    {
+      "people": [
+        "alonso-martin"
+      ],
+      "finding": "Alonso Martín, vecino de Casaseca de las Chanas, declara viñas, una casa con bodega y un fuero en Morales, el pueblo de su mujer, Jerónima Carrascal (folios 413-414; 11-07-1751). La letra, la firma y la rúbrica son las de su declaración de Casaseca del 30-06-1751 (rollo 008219804, imagen 252).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQZZ-7"
+      ]
+    },
+    {
+      "people": [
+        "antonia-ufano"
+      ],
+      "finding": "Casaseca, 30-06-1751 (folios 267-270): «Antonia [Ufano] Vecina de Casaseca», 62 años, sola. El apellido, que solo sale en el encabezamiento, se lee «Ufano[?]» o «E[f]ano». La edad coincide exactamente con su bautismo de 1689; le paga renta y firma a su ruego Pedro Pérez, nombre del yerno y albacea de su entierro de 1754, y linda con Francisco Alonso, como su hijo.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9FV-Q",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9FV-2"
+      ]
+    },
+    {
+      "people": [
+        "maria-martinez"
+      ],
+      "finding": "Casaseca, 11-07-1751 (folios 254-255): «Maria martinez Vecina … Pobre [?] y cosechera de algun vino», 60 años, sola; pide que firme por ella Bernardo Rodríguez, nombre de su yerno, marido de su única hija, Emerenciana García, y firma el alcalde. Los hijos Manuel y Alonso Martín que hacían dudar son de la declaración siguiente, de Catalina Tobal.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9N4-D",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z98D-G"
+      ]
+    },
+    {
+      "people": [
+        "ines-marques"
+      ],
+      "finding": "Morales del Vino, 4-07-1751 (n.º 28, folios 143-147): «Ines Marq.s Viuda, Vezina y Labradora», 64 años, con tres criados; firma por ella «Diego Cabrero mi hijo». La edad coincide con su bautismo de 1686, y Diego es hijo suyo en el árbol.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3SX-H",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3QY-M"
+      ]
+    },
+    {
+      "people": [
+        "catalina-marques"
+      ],
+      "finding": "Morales del Vino, 24-06-1751 (folios 148-153): «Cathalina Marq.s vecina … Labradora», 48 años, con sus hijos don Alonso Cabrero, presbítero (28), Francisco Antonio, cursante en Valladolid (19), Juan Antonio (8) y tres hijas de 30, 16 y 14; firma «D.n Alonso Cabrero Marques». Viuda de Manuel Cabrero desde 1749; su hija Catalina (1727) se había casado en 1747.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3M9-K",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3MB-5"
+      ]
+    },
+    {
+      "people": [
+        "josefa-casaseca"
+      ],
+      "finding": "Morales del Vino, 6-08-1751 (folios 156-163): «Jpha Casaseca vezina … Labradora», 50 años, con sus hijos Francisco (22), Antonio (13), Diego (10) y Agustín (8) Marqués, cuatro hijas de 17, 13, 6 y 3 y seis criados; firma «Por mi Madre Francisco Marques». Los cuatro hijos están entre los diez que nombra su entierro de 1753, que la llama viuda de Manuel Marqués Esteban.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3Q1-C",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3QY-K"
+      ]
+    },
+    {
+      "people": [
+        "alonso-de-mena"
+      ],
+      "finding": "Morales del Vino, 24-06-1751 (n.º 62, folios 44-45): «Alonso de Mena Vezino», 60 años, sin mujer, con su hijo Luis (15) y una hija de 18. La edad coincide con su bautismo de 1690; su entierro de 1752 lo llama viudo de Juana Miguel y dice que dejó cuatro hijos, que son estos dos y los dos del árbol, Alonso y Francisco.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3QC-V",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3QC-6"
+      ]
+    },
+    {
+      "people": [
+        "jose-fernandez",
+        "maria-de-la-pena",
+        "josefa-fernandez-de-la-pena"
+      ],
+      "finding": "Muga de Alba, 20 o 22-08-1751: «Joseph Fernandez vezino de este Lugar de Muga … Labrador», 34 años, con María Peña, 28, y sus hijas Josefa (8) y Ana (5); firma a su ruego Bernabé Fernández. La edad de él coincide exactamente con su bautismo de 1717. La de ella queda ocho años por debajo del bautismo de 1714 que le da el árbol, lo que se pregunta a la familia.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQF-5",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQX-D"
+      ]
+    },
+    {
+      "people": [
+        "domingo-sastre",
+        "agueda-gonzalo"
+      ],
+      "finding": "Gáname, 18-08-1751 (n.º 43, f. 186-187): Domingo Sastre, labrador, 24 años, con Águeda Gonzalo, 20, sin hijos. Casados en febrero de 1750; las edades encajan con los bautismos de 1728 y 1731.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDDJ",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VHLD"
+      ]
+    },
+    {
+      "people": [
+        "manuel-vega",
+        "ana-ma-vega",
+        "casimiro-vega-vega"
+      ],
+      "finding": "Gáname, 14-08-1751 (f. 191-194): Manuel Vega, labrador, 33 años, con Ana María Vega, 34, y su hijo Casimiro, de 6 (bautizado en 1744).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VDKJ",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VD27"
+      ]
+    },
+    {
+      "people": [
+        "maria-anton"
+      ],
+      "finding": "Gáname, 22-07-1751 (f. 244): «Maria Anton[?] Viuda», labradora, 56 años, con sus hijos Francisco Vega (20) y Juan (16). El apellido está muy borrado (un lector lee «Simon[?]»), pero la edad encaja con su bautismo de 1694 y los dos hijos están entre los herederos de su marido, Juan Vega Rodrigo (1742).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VCMS",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VHR7"
+      ]
+    },
+    {
+      "people": [
+        "juan-tuda"
+      ],
+      "finding": "La Cernecina, entre los forasteros (21-08-1751): Juan Tuda, vecino de Malillos, declara dos tierras; firma a su ruego Matheo Hernández, como en su declaración de Malillos del día siguiente.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-2R5C"
+      ]
+    },
+    {
+      "people": [
+        "juan-fernandez"
+      ],
+      "finding": "Aceptada por decisión familiar (24-11-2026): Muga de Alba, 16-08-1751, Juan Fernández, labrador, 60 años, que firma de su mano, con Catalina Montero, 48, sus hijos Andrés (24) y Bernabé (20) y una criada, Jerónima Montero, de 20. Se había casado en 1714 con Ana de Muga, su padre se llamaba Andrés y un Bernabé Fernández firma por José; ningún dato lo prueba del todo, y el nombre es corriente en el pueblo.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQX-9"
+      ]
+    },
+    {
+      "people": [
+        "maria-de-la-pena"
+      ],
+      "finding": "Decisión familiar del 24-11-2026: se marca como dudosa, sin cambiarla, la fecha de nacimiento de 1714. En agosto de 1751 tiene 28 años según la declaración de su marido (leído así por los dos lectores), y el bautismo le daría 36.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RSQF-5"
+      ]
+    },
+    {
+      "people": [
+        "catalina-de-la-iglesia"
+      ],
+      "finding": "Decisión familiar del 24-11-2026: se marca como dudosa, sin cambiarla, la fecha de nacimiento de 1725, atribuida por el nombre. Su hija Teresa murió en 1853 a los ochenta años, lo que la haría nacida hacia 1773, cuando la Catalina de 1725 tendría 48. En el Catastro de Moralina (n.º 14, 16-09-1751, releído sobre la imagen ampliada), Manuel de la Iglesia, 40, y Manuela Prieto, 30, declaran una hija Catalina, de diez años; se recoge en su ficha como posibilidad.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQZF-M",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-GQHV-5"
+      ]
+    },
+    {
+      "people": [
+        "antonio-porras",
+        "magdalena-gonzalo",
+        "tomasa-porras-gonzalez"
+      ],
+      "finding": "Relación n.º 16 (folios 64-66; 23-08-1751; firma a su ruego Casimiro Barrocal): Antonio Porras, labrador, 30 años, con «Madalena gonzala», 30, y sus hijos Tomasa (7) y Lucas (3), que no está en el árbol. Casados en Sogo en 1743; Tomasa nació allí en 1744.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9XN-K"
+      ]
+    },
+    {
+      "people": [
+        "antonio-de-las-heras",
+        "magdalena-salvador",
+        "miguel-de-las-heras"
+      ],
+      "finding": "Relación n.º 37 (folios 113-114; 26-09-1751; firma de su mano): Antonio de las Heras, labrador, 40 años, con «Madalena sal[v/g]ador», 35, y sus hijos Miguel (7), Mateo (2), Sebastiana (10) y Dorotea (5). La edad de él es exacta; la de Miguel queda un año por debajo de su bautismo de 1743. Es el único Antonio de las Heras de Sogo, y la declaración de forastero de Malillos, del mismo día y también firmada de su mano, es suya.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9WB-Q",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGK-3SMW-N"
+      ]
+    },
+    {
+      "people": [
+        "bernardo-feltrero-esteban"
+      ],
+      "finding": "Fadón, declaración n.º 24 (imágenes 751-754, muy borrada): el asiento correspondiente dice «Bernardo Feltrero labrador», con las mismas tierras, casa y ganados. Mujer Catalina, de «beinte y seis» años, y «Yjos no tengo»; la edad de él se ha leído 19, 29 y 30. Su boda de 1763 lo llama viudo de Catalina Zurdo, era huérfano desde 1738, es el único de ese nombre en el libro y linda con Antonio Feltrero, como su tío. En Sogo (n.º 71, 26-04-1751) «Vernardo feltrero V.o de fadon» declara una tierra.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V7RQ",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V42N",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W987-T"
+      ]
+    },
+    {
+      "people": [
+        "barbara-zurdo",
+        "susana-hijo-de-jose-zurdo-herrero"
+      ],
+      "finding": "Fadón, n.º 61 y 62: «Alonzo Rodrigo, como curador que es de los vienes de Barbara Zur[do] menora Vezina del Lugar de Ganame» (asiento, imagen 1019) y «Mig.l Zurdo V.o del lug.r de Ganame y Curador … de Susana Zurdo mi menor[a]» (imagen 830; asiento 1020). El entierro de su padre, José Zurdo (1748), nombra herederos a sus hijos menores Lorenzo, Bárbara, Sebastiana y Susana y testamentario a Miguel Zurdo, vecino de Gáname. Una Sebastiana Zurdo, menor, es pupila de Manuel Vega en el mismo libro (imagen 809; asientos 1010-1012).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V429",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V4CK",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-VWD3"
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "people": [
+        "antonia-egurbide-zigorondo"
+      ],
+      "finding": "El árbol «agabiria» de Geneanet le da un nacimiento de 1584 en Arrasate; sin abrir (403) y sin confirmar en Dokuklik. Podría nombrar a sus padres.",
+      "urls": [
+        "https://gw.geneanet.org/agabiria?lang=en&n=egurbide+zigorondo&p=antonia"
+      ]
+    },
+    {
+      "people": [
+        "maria-bartolome",
+        "baltasara-perez"
+      ],
+      "finding": "La familia decide dejarla como pista (24-11-2026). Peleas de Arriba, n.º 6 (10-[mes sin leer]-1751): María Bartolomé, «Viuda y labradora», 43 años, con sus hijos Juan Pérez (21), Alonso (17), Bernardo (15), Antonio (13) y dos hijas de 19 y 5; las dos lecturas coinciden y no se nombra al marido. El marido del árbol, Alonso Pérez Hernández, era hijo de un Bernardo, y nació en 1714, así que tendría 15 o 16 años al nacer Juan. El otro Alonso Pérez del lugar (n.º 13, 48 años) está casado con Susana Treviño.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7H2-3"
+      ]
+    }
+  ]
+}
