@@ -110,6 +110,50 @@
       "reviewed": "Las relaciones de seglares de Villanueva de Campeán (Sig. 1671; tarjeta en la imagen 1334, índice de 75 relaciones en 1336-1337, vecinos 1-42, concejo 43-44, forasteros 45-75) se leyeron imagen a imagen; cada coincidencia con un antepasado la volvió a leer sobre la imagen un segundo lector, y los linderos de las casas (imágenes 1422 y 1480) se releyeron aparte.",
       "finding": "Un hogar de antepasados directos, del 10 de julio de 1751, y la mención de los herederos de Sebastián Ruiz.",
       "status": "Completo. La tarjeta de la imagen 1170, con el mismo título, corresponde en realidad a la Sig. 1670."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008220589",
+        "village": "Moraleja del Vino",
+        "images": "1782-2675"
+      },
+      "reviewed": "La Sig. 868 es en realidad el libro de relaciones de eclesiásticos (cubierta e índice en 1783-1784). En la Sig. 869 (asientos de seglares, índice en 1878-1879 y lista de declarantes en 2668-2671) dos lectores independientes leyeron los asientos de ocho posibles antepasados y buscaron homónimos en el índice y en la lista.",
+      "finding": "Ocho antepasados directos, sin edades ni familia.",
+      "status": "Completo. Faltan en el rollo las declaraciones de los vecinos."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008127952",
+        "village": "Villamor de la Ladre",
+        "images": "113-438"
+      },
+      "reviewed": "Las relaciones de seglares de Villamor de la Ladre (Sig. 1663; índice de 96 relaciones en la imagen 111, vecinos 1-84, concejo 85-86, forasteros 87-96) se leyeron imagen a imagen; la coincidencia con antepasados la volvieron a leer sobre la imagen otros dos lectores.",
+      "finding": "Un hogar de antepasados directos, del 11 de septiembre de 1751.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008034279",
+        "village": "Roales",
+        "images": "957-1194"
+      },
+      "reviewed": "Las relaciones de seglares de Roales (Sig. 1178; índice de 41 relaciones en la imagen 956, vecinos 1-16, forasteros 17-41) se leyeron imagen a imagen; cada coincidencia con un antepasado la volvió a leer sobre la imagen otro lector.",
+      "finding": "Un hogar de antepasados directos, del 16 de abril de 1752.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008034636",
+        "village": "Villalazán",
+        "images": "2559-2830"
+      },
+      "reviewed": "Las relaciones de seglares de Villalazán (Sig. 1640; índice de 90 relaciones en 2557-2558, vecinos 1-70, forasteros 71-90) se leyeron imagen a imagen; cada coincidencia con un antepasado la volvieron a leer sobre la imagen otros dos lectores.",
+      "finding": "Un hogar de antepasados directos y la declaración de una hermana.",
+      "status": "Completo."
     }
   ],
   "applied": [
@@ -341,6 +385,91 @@
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-9QC2-R"
       ]
+    },
+    {
+      "people": [
+        "luisa-montalvo",
+        "josefa-ramos"
+      ],
+      "finding": "Asiento «Luisa Montalbo como Curadora de Josepha Ramos menor» (2575-2577): Josefa, nacida en 1734, era huérfana de padre desde 1738; una de sus tierras linda con don Luis Ramos y otra con Luisa Montalvo. Asiento propio de Luisa, labradora (2071-2082).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LGK8",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LPWR"
+      ]
+    },
+    {
+      "people": [
+        "nicolas-alonso",
+        "francisco-alonso-ufano"
+      ],
+      "finding": "Asientos 1928-1940 y 1991-2002: labradores, con casas contiguas en la calle de Toro; censo a medias con Gerónima Alonso; renta a doña Ángela Alonso, religiosa de las Dueñas (2001-2002).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L5RL",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LPS1"
+      ]
+    },
+    {
+      "people": [
+        "pedro-delgado",
+        "luis-delgado",
+        "maria-bragado",
+        "diego-martin"
+      ],
+      "finding": "Asientos 1900-1917, 2255, 2085-2091 y 2151-2156. Únicos de su nombre en el índice y en la lista completa de declarantes del 4-10-1751. Diego Martín, alcalde, firma (2672).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L5MR",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LRSQ",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L51Q",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L51M",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L5DX"
+      ]
+    },
+    {
+      "people": [
+        "roque-esteban",
+        "catalina-prieto"
+      ],
+      "finding": "Villamor de la Ladre, n.º 45 (imágenes 286-288, f. 159-160v, 11-09-1751): «Roque Estevan, labrador», 40 años; «Cathalina Prieto, mi muger de edad de treinta años»; hijos Sebastiana (14), Pedro (12), Francisco (6) y Alonso (1). Coinciden la pareja, el lugar (bautismo de Lucas, 1757) y la edad de Catalina (n. 10-05-1720).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-9QCM-Y",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S939"
+      ]
+    },
+    {
+      "people": [
+        "jose-giron",
+        "ines-martin",
+        "francisco-giron-martin"
+      ],
+      "finding": "Roales, n.º 5 (imágenes 1012-1023): «Joseph Jiron vez.no y labrador», 34 años; «mi muger Ynes Martin de edad de treinta años»; hijos Francisco (6) y María (2); criado Antonio Pérez (33). Suplemento del 28-04-1752 (1022-1023) y mención entre los asociados del concejo (1059). Coinciden la pareja, el lugar y la edad de Francisco (n. 02-11-1745).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G3LX-Q",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G3XN-S",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G36Z-5"
+      ]
+    },
+    {
+      "people": [
+        "pedro-calvo-perez",
+        "maria-salvador-terron"
+      ],
+      "finding": "Villalazán, n.º 1 (imágenes 2559-2565): «Pedro Calbo labrador», 34 años; «mi muger María Salbador de edad de treinta años» (primeras letras retocadas); Bernardo (12), José (5) y una hija de un año; diez criados. Cierre del 20 de julio, con el año escrito al parecer «mil setecientos y cinquenta». Coinciden la pareja, el lugar, la edad y los linderos con Jacinta Calvo.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9L9-Z",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9LR-X",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9L9-X",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9GV-Q"
+      ]
+    },
+    {
+      "people": [
+        "jacinta-hijo-de-bernardo-calvo"
+      ],
+      "finding": "Villalazán, n.º 78 (imágenes 2801-2802, 28-06-1751): «Jacinta Calbo Viñatera Becina de la villa de Venialbo»; linda con Pedro Calvo, que firma por ella, y pagan el mismo censo de 56 reales de principal a don José Zuazo.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9GF-B",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9G6-9"
+      ]
     }
   ],
   "leads": [
@@ -362,6 +491,32 @@
       "urls": [
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7H2-3"
       ]
+    },
+    {
+      "people": [
+        "isabel-montalvo-madre-de-miguel-avedillo",
+        "isabel-montalvo"
+      ],
+      "finding": "Isabel Montalvo, cosechera de vino de Moraleja (imagen 2408), con tres casas y tres bodegas: no se dice si es viuda ni hay con qué identificarla.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LR3L"
+      ]
+    },
+    {
+      "people": [
+        "angela-hijo-de-bernardo-alonso"
+      ],
+      "finding": "Podría ser la doña Ángela Alonso, religiosa de las Dueñas de Zamora, a la que Francisco Alonso Ufano, su cuñado, da una renta en 1751; no se dice el parentesco.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LPS1"
+      ]
+    },
+    {
+      "people": [
+        "jose-giron"
+      ],
+      "finding": "Basilisa Girón (31, mujer de Martín de la Torre, Roales n.º 3) y Teresa Girón (37, mujer de Carlos Chillón, n.º 9) podrían ser hermanas de José: Basilisa Girón fue madrina de su hijo Francisco en 1745 y Martín de la Torre, testigo de su boda. No se dice el parentesco.",
+      "urls": []
     }
   ]
 }

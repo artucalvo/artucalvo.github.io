@@ -5057,13 +5057,21 @@
       },
       "observations": [
         "La partida de entierro dice que había hecho testamento ante Diego Rodríguez Hospedal, notario de Zamora, el 6 de agosto de 1773, y que nombró testamentarios a don José Boza, dignidad de la catedral de Zamora, y a su hijo Bernardo Calvo.",
-        "Probablemente es él el Pedro Calvo, labrador y vecino de Villalazán, que siguió un pleito ante la Real Chancillería de Valladolid contra Juan y Manuel Chico, vecinos de Zamora; en 1753 se pidió que el escribano de cámara devolviese el rollo de ese pleito: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12733707"
+        "Probablemente es él el Pedro Calvo, labrador y vecino de Villalazán, que siguió un pleito ante la Real Chancillería de Valladolid contra Juan y Manuel Chico, vecinos de Zamora; en 1753 se pidió que el escribano de cámara devolviese el rollo de ese pleito: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12733707",
+        "El Catastro de Ensenada recoge su declaración del 20 de julio de 1751 (el año parece escrito 1750) como vecino de Villalazán y labrador: dice tener 34 años y vivir con su mujer, María Salvador, de 30, sus hijos Bernardo (12), José (5) y una hija de un año cuyo nombre no da, con ocho criados de labranza y pastoreo y dos criadas. Tiene casa en la calle de la Iglesia, bodega, panera y palomar. Firma de su mano: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9LR-X"
       ],
       "baptism": {
         "date": "1716-11-28",
         "place": "Villalazán",
         "transcription": "Pedro Calbo.\n\nEn este lugar de Villalazán, en el día Doze del mes de Nobiembre de mil setezientos y Diez y seis, Nazió un niño, hijo lejítimo de lejítimo Matrimonio de Bernardo Calbo y de su Mujer María Pérez, vos de dho lugar de Villalazán, y en el día Veinte y ocho de dho mes y año, yo Dn Félix Sánchez Del Villar, Cura Propio de dho lugar de Villalazán, lo Baptizé solemnemente y puse los santos óleos según el Ritual Romano; llamose Pedro; fueron sus Padrinos Dn Pedro Alonso y María Calbo, sus tíos del Baptizado y vos de la Villa de Vinialbo, y solo le tocó el Padrino, a quien advertí el Parentesco spiritual y demás obligazión; fueron testigos Sebastián Sánchez, Juº González y Carlos de [ilegible], todos vos de este dho lugar de Villalazán, y para que conste lo firmé ut supra. Dn Félix Sánchez Del Villar."
-      }
+      },
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "maria-salvador-terron",
@@ -5092,7 +5100,10 @@
         "date": "1720-05-27",
         "place": "Sanzoles",
         "transcription": "María.\n\nEn veinte y siete de Mayo de mil setecientos y veinte, yo el infrascripto Cura ppº de esta Ygª baptizé solemnemte a una niña q se llamó María, hija legítima de Pº Salvador y de su muger María Terón; fueron sus Padrinos Dn Barthe [ilegible] Gallego, Cura ppº de la Vª de Venialbo, y Ynés Martín, vezª asimesmo della, a quienes advertí su obligazn; consta por declaración de sus Padres aver nacido doze días ha; siendo testigos Pº Alonso, Alonso Esteban, Domingo [ilegible], vezs de esta de Sanzoles, en ella dicho día, mes y año ut supª. Dn Antº Crespo."
-      }
+      },
+      "observations": [
+        "Figura, con 30 años, en la declaración que su marido, Pedro Calvo, hizo para el Catastro de Ensenada en Villalazán el 20 de julio de 1751 (el año parece escrito 1750), junto a sus hijos Bernardo (12), José (5) y una hija de un año cuyo nombre no se da: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9LR-X"
+      ]
     },
     {
       "id": "catalina-hijo-de-pedro-salvador",
@@ -5200,7 +5211,15 @@
         "transcription": "Franco Alonso.\n\nEn el lugar de Moraleja, a catorce días del mes de Diciembre del año de mil setecientos ochenta y dos, io el infrascripto teniente Cura de dho lugar di sepultura eclesiástica en la yglesia parroquial de este lugar, de arco arriba, al cuerpo de Francisco Alonso, consorte de Isabel Alonso, vecinos de este lugar; recivió los santos sacramentos de Penitencia, Eucaristía y Extrema unción; izo testamto, y en él mandó se le enterrase con el ábito de Sn Franco, se cantasen el día de su entierro tres misas con vigilias, inclusa la del entierro, con asistencia de cinco sacerdotes, un nobenario de misas cantadas, tres misas de indulgencia, se ofrende sobre su sepultura un año con vela blanca y rodete a dos pabilos, pan, vino y cera, según costumbre; dexa por testamentarios a su muger y sus iernos, Bernardo y Diego Calbo y Tomás Sta María, y que den en los quatro Combentos de Zamora, de Sn Franco, Sto Domingo, SSma Trinidad y Descalzos, a doscientos rs cada uno, con el cargo que agan quatro oficios por él cada comunidad; y por erederos dexa a su ija Luisa, a sus nietos Franco, Andrea Calbo, ijos de su ija Micaela, y a Tomasa Sta María, ija de Tomasa Alonso, y para que conste lo firmo ut supra. D. Juan Antonio Fernz."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento; fueron testamentarios su mujer y sus yernos Bernardo y Diego Calvo y Tomás Santa María, y herederos su hija Luisa, sus nietos Francisco y Andrea Calvo, hijos de su hija Micaela, y Tomasa Santa María, hija de Tomasa Alonso. Mandó doscientos reales a cada uno de los cuatro conventos de Zamora: San Francisco, Santo Domingo, la Santísima Trinidad y los Descalzos."
+        "La partida de entierro dice que hizo testamento; fueron testamentarios su mujer y sus yernos Bernardo y Diego Calvo y Tomás Santa María, y herederos su hija Luisa, sus nietos Francisco y Andrea Calvo, hijos de su hija Micaela, y Tomasa Santa María, hija de Tomasa Alonso. Mandó doscientos reales a cada uno de los cuatro conventos de Zamora: San Francisco, Santo Domingo, la Santísima Trinidad y los Descalzos.",
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) lo anota como labrador: once tierras y siete viñas, casa en la calle de Toro, que linda con la de Nicolás Alonso, otras dos casas, tres bodegas, los instrumentos de una fragua que tiene arrendados, seis bueyes, una yegua, un caballo, dos burros y catorce cerdos. Sobre toda su hacienda da cada año 330 reales y un cerdo de cuatro arrobas a doña Ángela Alonso, religiosa de las Dueñas de Zamora: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LPS1"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -6785,7 +6804,8 @@
       "father": "jose-giron",
       "mother": "ines-martin",
       "observations": [
-        "La fecha de bautismo previamente registrada era el 10-02-1745; la partida dice 10-11-1745, después de su nacimiento el 2 de noviembre."
+        "La fecha de bautismo previamente registrada era el 10-02-1745; la partida dice 10-11-1745, después de su nacimiento el 2 de noviembre.",
+        "Figura, con 6 años, en la declaración que su padre, José Girón, hizo para el Catastro de Ensenada en Roales el 16 de abril de 1752, junto a su hermana María (2): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G3XN-S"
       ]
     },
     {
@@ -7934,7 +7954,21 @@
         "transcription": "Diego Martín.\n\nEn el lugar de Moraleja, a veinte y seis días del mes Junio del año de mil setecientos ochenta y nuebe, io el infrascripto tente Cura de dho lugar di sepultura eclesiástica en la parroquial de este lugar, de arco arriba, al cuerpo de Diego Martín, viudo de María Abedillo, vecinos de este lugar, que murió el veinte y quatro; recivió los santos Sacramentos de Penitencia, Eucaristía y Extremaunción; izo testamento, y en él mandó se distribuiesen en acer bien por su alma dos mil reales; dexó por testamentarios al Sor Dn Rudesindo Domínguez, Cura ppº de este lugar, y a Bernardino Sta María, vecino de este lugar; por erederos a sus ijos fr. Alonso, Monge de Sn Gerónimo, a Juan, Miguel y Lorenzo, todos legítimos, y a otro llamado Venancio Lorenzo Martín, y para que conste lo firmo ut supra. D. Juan Antonio Fernz."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento; fueron testamentarios don Rudesindo Domínguez, cura de Moraleja, y Bernardino Santa María, y herederos sus hijos fray Alonso, monje de San Jerónimo, Juan, Miguel y Lorenzo, «todos legítimos», y otro llamado Venancio Lorenzo Martín."
+        "La partida de entierro dice que hizo testamento; fueron testamentarios don Rudesindo Domínguez, cura de Moraleja, y Bernardino Santa María, y herederos sus hijos fray Alonso, monje de San Jerónimo, Juan, Miguel y Lorenzo, «todos legítimos», y otro llamado Venancio Lorenzo Martín.",
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) lo anota como cosechero de vino: cinco tierras y cinco viñas, casa en la calle de la Majada con una bodega de dos cubas, y una burra: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L51M",
+        "Era uno de los dos alcaldes cuando el 4 de octubre de 1751 se leyeron en público las relaciones del Catastro de Ensenada, y firma la diligencia: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L5DX"
+      ],
+      "occupations": [
+        {
+          "name": "Cosechero de vino",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        },
+        {
+          "name": "Alcalde",
+          "date": "1751",
+          "note": "Alcalde de Moraleja del Vino, según el Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -10081,7 +10115,17 @@
         "Villamor de la Ladre"
       ],
       "father": "alonso-esteban",
-      "mother": "ana-melado"
+      "mother": "ana-melado",
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 11 de septiembre de 1751 como vecino de Villamor de la Ladre y labrador: dice tener 40 años y vivir con su mujer, Catalina Prieto, de 30, y sus hijos Sebastiana (14), Pedro (12), Francisco (6) y Alonso (1). Tiene una casa en el barrio de Arriba, un colmenar, treinta ovejas y tres vacas. No sabe firmar y lo hace a su ruego un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S939"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "catalina-prieto",
@@ -10099,7 +10143,10 @@
         "place": "Tudera"
       },
       "father": "atanasio-prieto",
-      "mother": "sabina-santiago"
+      "mother": "sabina-santiago",
+      "observations": [
+        "Figura, con 30 años, en la declaración que su marido, Roque Esteban, hizo para el Catastro de Ensenada en Villamor de la Ladre el 11 de septiembre de 1751, junto a sus hijos Sebastiana (14), Pedro (12), Francisco (6) y Alonso (1): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S939"
+      ]
     },
     {
       "id": "miguel-vega",
@@ -10342,7 +10389,15 @@
         "La partida de entierro dice que hizo testamento; fueron testamentarios Francisco Alonso y su mujer, Catalina Cabrero, y herederos esta y sus hijos Gabriel, Bernardo, Blas, Juan y María; a María le dejó una tierra junto a la ermita de la Cruz, con cargo de una misa cantada cada año el día de San Nicolás de Tolentino.",
         "La partida de bautismo dice que fue su padrino su tío, el licenciado don Custodio Alonso, cura de Morales de Toro.",
         "La partida de matrimonio dice que sus padres ya habían muerto en 1747; fueron testigos tres canónigos de la catedral de Zamora, entre ellos don Alonso Marqués.",
-        "Probablemente es él el Nicolás Alonso, vecino de Moraleja del Vino, que en enero de 1774 obtuvo la ejecutoria del pleito que siguió con Alonso Bragado, de la misma vecindad, sobre la pertenencia de una cortina: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5816102"
+        "Probablemente es él el Nicolás Alonso, vecino de Moraleja del Vino, que en enero de 1774 obtuvo la ejecutoria del pleito que siguió con Alonso Bragado, de la misma vecindad, sobre la pertenencia de una cortina: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5816102",
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) lo anota como labrador: veintitrés tierras y cinco viñas, casa en la calle de Toro, que linda con la de Francisco Alonso, una bodega con cinco cubas, un lagar, bueyes, dos vacas con sus crías y cerdos. Cobra la mitad de un censo cuya otra mitad se paga a Gerónima Alonso, y paga cada año doce misas cantadas al cura: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L5RL"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -10381,14 +10436,22 @@
         "transcription": "Luis Delgado.\n\nEn el lugar de Moraleja, a ocho días del mes de Nobiembre del año de mil setecientos nobenta y nuebe, io el infrascripto Cura tente de él di sepultura eclesiástica en la Parroquial de él al cuerpo de Luis Delgado, viudo de Josefa Ramos, vecinos de este lugar; recivió los santos de Penitencia, Eucaristía y Extremaunción; izo testamento, y en él mandó se le enterrase con el ábito de Sn Francisco, y en lo demás para acer bien por su alma lo dexa a la disposición de sus dos ijos Dn Fernando y Dn Luis, a los que dexa por testamentarios y erederos, juntos con sus ermanos Josef, Isabel y Ana María, y para que conste lo firmo ut supra. D. Juan Antonio Fernz."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento y dejó lo demás a disposición de sus dos hijos don Fernando y don Luis, testamentarios y herederos junto con sus hermanos José, Isabel y Ana María."
+        "La partida de entierro dice que hizo testamento y dejó lo demás a disposición de sus dos hijos don Fernando y don Luis, testamentarios y herederos junto con sus hermanos José, Isabel y Ana María.",
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) lo anota, aún soltero, como cosechero de vino, sin tierras ni casa: «dos novillos» y dos cerdos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LRSQ"
       ],
       "baptism": {
         "date": "1729-09-14",
         "place": "Moraleja del Vino",
         "note": "Iglesia de Santa María Magdalena. La partida se asentó en 1759 por mandato del provisor, a instancia del propio Luis Delgado.",
         "transcription": "Nos el Lizenciado Dn Blas Manuel Sobrino y Minayo, Abogado de los Reales Consejos, Provisor y Vicario general desta Ciudad y obispado de Zamora, etc. Al Cura Theniente del Lugar de Moraleja, y a las demás personas a quien toque o tocar pueda y que se expresará: hazemos saver que, con vista de zierta informazión rezibida a instanzia de Luis Delgado, vezino del Lugar de Moraleja, proveímos el auto del tenor siguiente.\n\nAutto. En la Ciudad de Zamora, a veinte y nueve de Henero de mil setezientos cinquenta y nueve, Su merced el señor Lizenciado Dn Blas Manuel Sobrino y Minayo, Abogado de los Reales Consejos, Provisor y Vicario general de dicha Ciudad y su obispado, por ante mí el Notario, con vista de los autos y diligencias que anteceden, dixo que, declarando, como declaraba, dichas diligencias por bastantes para la extensión de la partida de baptismo de Luis Delgado, de estado al presente casado, vezino del lugar de Moraleja, devía de mandar y mandó que, para que siempre conste su baptismo, se anote y ponga la fee y partida de él en la forma siguiente: Luis Delgado, hijo legítimo de Pedro e Ysabel Montalbo, vezinos deste lugar de Moraleja, fue baptizado solemnemente en la Yglesia Parrochial de Santa María Magdalena de él el día catorze de septiembre del año de mill setezientos y veinte y nueve por Dn Franco Morais, presvítero, theniente de cura que a la sazón hera en este dicho lugar; nació el [...] Franco Montalbo y Ana María Bezerro, tíos del baptizado, y testigos presenciales Pedro Martín, Thomás Montalbo y Manuel de Santa María, y otros muchos; y para que conste firmará la partida, según va expresada, Dn Vizente Gómez de Rojas, actual Theniente de Cura del referido lugar, con expresión de hazerlo por orden de Su merced dicho Señor Provisor, y la pondrá a continuazión de la última del libro corriente de Baptizados, con una nota al margen en las de dicho año de cinquenta y nueve, explicando la referenzia al folio donde aora se anote, y una breve nota del motibo de dicha referenzia, librándose para que así se execute el correspondiente despacho. Así lo probeyó, mandó y firmó Su merced, de que doy fee. Lizdo Sobrino. Ante mí, Alonso Sánchez de Balboa, Notario.\n\nCuyo auto suso inserto, por virtud del presente se lo hazemos saver al dicho Theniente de Cura, y le mandamos le vea, guarde, cumpla y execute según su tenor y forma. Dado en Zamora, a veinte y nueve de Henero de mil setezientos cinquenta y nueve. Enmendado: referido, valga. Ldo Sobrino. Por mandado de Su merced, Phelipe [ilegible]."
-      }
+      },
+      "occupations": [
+        {
+          "name": "Cosechero de vino",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "josefa-ramos",
@@ -10429,7 +10492,10 @@
         "place": "Moraleja del Vino",
         "note": "En la parroquial, de arco arriba.",
         "transcription": "Josefa Ramos.\n\nEn el lugar de Moraleja, a veinte y dos días del mes de Diciembre del año de mil setecientos y nobenta, io el infrascripto tente Cura de dho lugar di sepultura eclesiástica en la parroquial de él, de arco arriba, al cuerpo de Josefa Ramos, consorte de Luis Delgado, vecinos de este lugar; recivió los santos Sacramentos de Penitencia y Extremaunción; no izo testamento; se le izo por disposición de su marido todo el derecho parroquial, y para que conste lo firmo ut supra. D. Juan Antonio Fernz."
-      }
+      },
+      "observations": [
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) anota como suyas, siendo menor, cinco tierras que declara por ella Luisa Montalvo, su curadora: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LGK8"
+      ]
     },
     {
       "id": "francisco-de-mena",
@@ -10805,7 +10871,19 @@
         "date": "1785-09-19",
         "place": "Roales",
         "transcription": "Josef Girón. Está cumplido el testamto. Dueñas.\n\nEn el día diez y nuebe del mes de septiembre de mill setecientos ochenta y cinco, yo el infrascripto cura proprio de este lugar de Roales di sepultura ecclesiástica de grada abajo a Josef Girón conjunto de Ynés Martín. Falleció el día diez y ocho de dho mes, recivió los Stos Sacramentos de penitencia, eucharistía y extremaunción, hizo testamento, y se le hizieron los oficios acostumbrados, y para que conste lo firmo, dho día mes y año. Dn Cayetano Dueñas."
-      }
+      },
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 16 de abril de 1752 como vecino de Roales y labrador: dice tener 34 años (por su bautismo tenía 38) y vivir con su mujer, Inés Martín, de 30, sus hijos Francisco (6) y María (2) y un criado para la labranza, Antonio Pérez, de 33. No sabe firmar y lo hace a su ruego José Casado del Castillo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G3XN-S",
+        "El 28 de abril de 1752 añade a su declaración un prado y una cortina que lleva en renta en Roales: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G36Z-5",
+        "El concejo de Roales lo nombra entre sus asociados en su declaración para el Catastro de Ensenada, el 22 de junio de 1752: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G3L2-4"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1752",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "ines-martin",
@@ -10843,7 +10921,10 @@
         "date": "1791-12-06",
         "place": "Roales",
         "transcription": "Ynés Martín. Adulta. Se cumplió su testamento, y para que conste lo firmo. Dn Thomás de Berra.\n\nEn seis días del mes de Diciembre del año de mil septs noventa y uno, yo el infrascto Cura propio de esta Parroquial de Roales di sepultura eclesiástica en el cuerpo de dha Yglesia al cadáver de Ynés Martín viuda de Josef Jirón, vecinos que fueron de este lugar. Recivió los Stos Sacrametos de Penitencia, Viático y Extrema Unción. Hizo testamto, bajo el qual mandó se dijesen doscientas misas, su limosna de tres rs, y los derechos acostumbrados de entierro, honrras y cabo de año con asistencia de quatro religiosos descalzos. Dejó por heredero a su hijo Franco Jirón y por testamentarios a Dn Bernº Roncero y a dho su hijo, y para que conste lo firmo a siete de dho mes y año. Dn Thomás de Berra."
-      }
+      },
+      "observations": [
+        "Figura, con 30 años (por su bautismo tenía 28), en la declaración que su marido, José Girón, hizo para el Catastro de Ensenada en Roales el 16 de abril de 1752, junto a sus hijos Francisco (6) y María (2): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-G3XN-S"
+      ]
     },
     {
       "id": "jose-fernandez",
@@ -12985,7 +13066,15 @@
       ],
       "observations": [
         "Su perfil en el Árbol Familiar de FamilySearch, que no cita fuentes, la llama María Bragado Esteban y la da por nacida en noviembre de 1685 y bautizada el 5 de diciembre en Nuestra Señora de la Asunción de Villaralbo, casada el 26 de mayo de 1715 en Santa María Magdalena de Moraleja del Vino con Miguel Avedillo Montalvo, e hija de Alonso Bragado Prieto y Manuela Esteban Martín. Coincide con este árbol en el marido, los hijos Alonso y Antonio y el entierro del 20 de septiembre de 1755: https://www.familysearch.org/ark:/61903/4:1:G9CV-DT7",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) la anota como labradora: siete tierras y seis viñas, casa en la calle de Bamba con una bodega de dos cubas, cuatro bueyes, seis cerdos y una burra con su cría: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L51Q"
+      ],
+      "occupations": [
+        {
+          "name": "Labradora",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -16215,7 +16304,10 @@
       ],
       "birth": {
         "place": "Bermillo de Sayago"
-      }
+      },
+      "observations": [
+        "La partida de bautismo de su nieto Lucas Esteban (25-10-1757) la llama Ana Melada, ya difunta, y la hace natural de Villamor de la Ladre, no de Bermillo de Sayago."
+      ]
     },
     {
       "id": "atanasio-prieto",
@@ -16254,6 +16346,9 @@
           "date": "1715-09-25",
           "place": "Tudera"
         }
+      ],
+      "observations": [
+        "La partida de bautismo de su nieto Lucas Esteban (25-10-1757) la llama Sabina de las Eras, natural de Tudera y ya difunta."
       ]
     },
     {
@@ -16861,13 +16956,21 @@
         "transcription": "Pedro Delgado.\n\nEn el Lugar de Moraleja a tres días de el mes de Julio de mil setecientos sesenta, y seis yo el infrascripto Thente di sepultura en la Iglesia Parrochial de él al cadáver de Pedro Delgado vezº que fue de este Lugar. Recivió los Santos Sacramentos de Penitencia, Eucharistía, y Extremaunción; llevó hábito de N. P. S. Franco, se le hizieron los tres oficios de Entierro, Honrras, y Cavo de Año, se le celebró un Novenº de Misas cantadas con sus vigilias. Asistieron a su entierro diez y ocho sacerdotes seculares, y Regulares, todo en conformidad de lo dispuesto en su testamento que otorgó ante Antonio Amigo fiel de fhos en el que entre otras cosas dispuso se le ofrendase dos años sobre su sepultura con Pan, Vino y cera, que es costumbre. Nombró por testamentarios a su Muger Isavel Montalvo, a su hijo Luis y Antonio Amigo y por universal heredero a su citado hijo Luis Delgado y porque conste lo firmé dicho día, Mes, y Año. Dn Pedro de la Aldea."
       },
       "observations": [
-        "La partida de fallecimiento nombra heredero universal a su hijo Luis Delgado."
+        "La partida de fallecimiento nombra heredero universal a su hijo Luis Delgado.",
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) lo anota como labrador: treinta tierras y once viñas, casa en la calle de Toro, una bodega con seis cubas, un lagar, seis bueyes, una burra y tres cerdos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-L5MR"
       ],
       "baptism": {
         "date": "1701-02-23",
         "place": "Moraleja del Vino",
         "transcription": "Pedro.\n\nEn beinte y tres días del mes de febrero del año de mil setecientos y uno, D. Manuel de Villarruel, cura de la villa de Bamba, en presencia de mí el cura de Moraleja, baptizó solemnemente un niño que abía nacido el día catorce de dicho mes, hijo legítimo de Luis Delgado y Ana González; llamose Pedro; fueron sus padrinos Pedro Almoncaro y Manuela Delgado, a quienes advirtió dicho cura el parentesco espiritual; fue baptizado en la yglesia de dicho lugar de Moraleja, y lo firmo. Antº Machargo de Casso."
-      }
+      },
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "isabel-montalvo",
@@ -16987,7 +17090,18 @@
         "date": "1693-05-22",
         "place": "Moraleja del Vino",
         "transcription": "Luisa Montalbo Rodríguez.\n\nEn beinte y dos de mayo del año de mil seiscientos y nobenta y tres, yo el infraescripto cura de Moraleja baptizé solemnemente una niña, hija legítima de Manuel Montalbo y de Josepha Rodríguez; llamose Luisa; fueron sus padrinos Esteban Almanzor y su muger Ana Albarrán, a quienes adbertí el parentesco espiritual, y lo firmé. Antto Machargo de Casso."
-      }
+      },
+      "observations": [
+        "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) la anota como labradora: dieciséis tierras y diez viñas, casa en la plaza, una bodega con nueve cubas, un lagar, una panera, bueyes y vacas, una mula, dos burros y veintidós cerdos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LPWR",
+        "En el mismo libro declara también, «como curadora de Josefa Ramos menor», las cinco tierras de su hija: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LGK8"
+      ],
+      "occupations": [
+        {
+          "name": "Labradora",
+          "date": "1751",
+          "note": "Así consta en los asientos del Catastro de Ensenada."
+        }
+      ]
     },
     {
       "id": "alonso-de-mena",
@@ -34392,7 +34506,15 @@
       "observations": [
         "Nombrada heredera en las partidas de entierro de su padre, Bernardo Calvo (1736), y de su madre, María Pérez (1738).",
         "Casó con Juan de Alcántara; eran vecinos de Venialbo en 1738.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "El 28 de junio de 1751 declara para el Catastro de Ensenada, como viñatera y vecina de Venialbo, las viñas que posee en Villalazán, lindantes con las de Pedro Calvo, que firma a su ruego y paga el mismo censo que ella a don José Zuazo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9GF-B"
+      ],
+      "occupations": [
+        {
+          "name": "Viñatera",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
       ]
     },
     {
