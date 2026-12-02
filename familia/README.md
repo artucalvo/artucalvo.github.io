@@ -1622,6 +1622,8 @@ No son de antepasados la de Piñuel, las dos de El Cubo ni la de José Vega, de 
 
 **Torrefrades** (mismo rollo, imágenes 759-1071, agosto y septiembre de 1751): leídas las 117 relaciones. **Pedro Prada**, labrador de 60 años (nacido hacia 1691; el árbol solo dice que nació antes de 1696), con **Inés Delgado**, de 60, su hijo **Diego**, de 23 (por su bautismo, 21), y una hija de 26 sin nombrar. La Micaela Esteban de 40 años que declara sola en Torrefrades es otra.
 
+**Villadepera** (rollo 008034642, imágenes 918-1573, 1751): libro de 204 relaciones, del que se han leído las primeras y la n.º 95. **Manuel Sebastián Lorenzo**, labrador y herrero de 50 años (nacido hacia 1701), sin mujer, con sus hijas María, de 21, Catalina, de 11, e **Isabel**, de 5. Viudo de María Rodero cuando casó en 1743 y de Teresa Martín desde 1746, las dos mayores serían de su primera mujer. El final del libro (viudas, menores y forasteros, imágenes 1411-1573) no se ha leído.
+
 **Fadón, declaraciones borradas.** El libro de asientos de seglares, copia en limpio que está en el mismo rollo, da los nombres que no se leen en las declaraciones. Así se identifican **Bernardo Feltrero Esteban**, labrador, casado con una Catalina de 26 años, sin hijos (la edad de él no se lee con seguridad), que declara también una tierra en Sogo, y **Bárbara Zurdo Mateo**, menor, vecina de Gáname, con los bienes a cargo de su curador, Alonso Rodrigo, lo mismo que su hermana Susana, a cargo de Miguel Zurdo, el testamentario de su padre.
 
 **Moralina** (rollo 008220591, imágenes 1174-1482): leídas las 121 relaciones, ningún antepasado cumple la regla de identificación, y no se añade nada.

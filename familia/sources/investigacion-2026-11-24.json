@@ -176,6 +176,17 @@
       "reviewed": "Las relaciones de seglares de Torrefrades (Sig. 1491; índice de 117 relaciones en 757-759) se leyeron imagen a imagen; la coincidencia la volvieron a leer sobre la imagen otros dos lectores.",
       "finding": "Un hogar de antepasados directos, del 26 de agosto de 1751.",
       "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008034642",
+        "village": "Villadepera",
+        "images": "918-1410 en parte, n.º 95"
+      },
+      "reviewed": "Relaciones de seglares de Villadepera (Sig. 1623; índice de unas 204 relaciones en 916-917). Leídas las n.º 1-32 y 37-75 aproximadamente, y la n.º 95 por dos lectores independientes.",
+      "finding": "El hogar de Manuel Sebastián (n.º 95).",
+      "status": "Incompleto: faltan las relaciones de las imágenes 1056-1080 y 1246-1573, salvo la n.º 95."
     }
   ],
   "applied": [
@@ -515,6 +526,17 @@
       "urls": [
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6Y-M",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6T-8"
+      ]
+    },
+    {
+      "people": [
+        "manuel-sebastian",
+        "isabel-sebastian-martin"
+      ],
+      "finding": "Villadepera, n.º 95 (imágenes 1310-1314, f. 352-356): «Relazion que yo Manuel Sebastian [Herrero, entre líneas] vecino y labrador que soy de este lugar y herrero»; «Se compone mi familia de mi persona de hedad de cinquenta años. Hijos: María de veinte y un años, Cathalina de onze años, Ysabel de cinco años». Fecha «Sep.re 31[?] de 1751». Firma por él Pedro de Zamora.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-XC6J",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X426"
       ]
     }
   ],

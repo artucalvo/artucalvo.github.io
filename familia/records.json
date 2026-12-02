@@ -7345,7 +7345,10 @@
         "transcription": "Ysabel.\n\nEn primero de octe de mil setts y quarenta y seis, yo el infra escrito Cura propio de este lugar de Villadepera bautizé solemnemente a Ysabel, hija legítima de Manuel Sebastián y Theresa Martín; sus Abuelos Pats son Manl Sebastián y Ysabel Lorenza, vos de Villardiegua de la Ribera; Maternos Manuel Martín y Catha Jorge, vs de este de Villadepera, como también los Padres de dha niña, que nació en veinte y uno de Septe próximo; fue su Padrino Pedro Nieto de la Plaza, a quien adbertí su Parentesco espiritual y obligación, en cuia fee lo firmé. Juan Hernz."
       },
       "father": "manuel-sebastian",
-      "mother": "teresa-martin"
+      "mother": "teresa-martin",
+      "observations": [
+        "Figura, con 5 años, en la declaración que su padre, Manuel Sebastián, viudo, hizo para el Catastro de Ensenada en Villadepera en septiembre de 1751, junto a sus hermanas María (21) y Catalina (11): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X426"
+      ]
     },
     {
       "id": "fernando-giron-fernandez",
@@ -11859,7 +11862,15 @@
         "place": "Villadepera"
       },
       "observations": [
-        "La partida de matrimonio lo llama viudo de María Rodero."
+        "La partida de matrimonio lo llama viudo de María Rodero.",
+        "El Catastro de Ensenada recoge su declaración de septiembre de 1751 (el día se lee 31) como vecino de Villadepera, labrador y herrero, con una fragua: dice tener 50 años y vivir, sin mujer, con sus hijas María (21), Catalina (11) e Isabel (5); las dos mayores serían de su primera mujer, María Rodero. No sabe firmar y lo hace a su ruego Pedro de Zamora: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X426"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador y herrero",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada, con una fragua."
+        }
       ]
     },
     {
