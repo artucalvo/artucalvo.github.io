@@ -154,6 +154,28 @@
       "reviewed": "Las relaciones de seglares de Villalazán (Sig. 1640; índice de 90 relaciones en 2557-2558, vecinos 1-70, forasteros 71-90) se leyeron imagen a imagen; cada coincidencia con un antepasado la volvieron a leer sobre la imagen otros dos lectores.",
       "finding": "Un hogar de antepasados directos y la declaración de una hermana.",
       "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008034647",
+        "village": "Torregamones",
+        "images": "1312-1694"
+      },
+      "reviewed": "Las relaciones de seglares de Torregamones (Sig. 1496; índice de 145 relaciones en 1310-1311) se leyeron imagen a imagen; la coincidencia la volvieron a leer sobre la imagen otros dos lectores el 01-12-2026.",
+      "finding": "Un hogar de antepasados directos, del 20 de agosto de 1751.",
+      "status": "Completo."
+    },
+    {
+      "service": "FamilySearch, imágenes del Catastro de Ensenada sin transcribir",
+      "query": {
+        "film": "008034647",
+        "village": "Torrefrades",
+        "images": "759-1071"
+      },
+      "reviewed": "Las relaciones de seglares de Torrefrades (Sig. 1491; índice de 117 relaciones en 757-759) se leyeron imagen a imagen; la coincidencia la volvieron a leer sobre la imagen otros dos lectores.",
+      "finding": "Un hogar de antepasados directos, del 26 de agosto de 1751.",
+      "status": "Completo."
     }
   ],
   "applied": [
@@ -469,6 +491,30 @@
       "urls": [
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9GF-B",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9G6-9"
+      ]
+    },
+    {
+      "people": [
+        "micaela-esteban",
+        "manuel-pascual",
+        "alonso-pascual"
+      ],
+      "finding": "Torregamones, n.º 93 (imágenes 1576-1577, f. 222, 20-08-1751): «Micaela Esteban vezina del lugar de Torregamones, Viuda … Pobre de Solemnidad»; «Consiste mi familia en mi persona de edad de Quarenta y tres años. Hijos: Esteban pasqual de edad de treze, Manuel pasqual de edad de diez años». No nombra al marido.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NSHM-T",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6J-C"
+      ]
+    },
+    {
+      "people": [
+        "pedro-de-prada-torrefrades",
+        "ines-delgado",
+        "diego-de-prada-delgado"
+      ],
+      "finding": "Torrefrades, n.º 27 (imágenes 847-848, f. 81-82, 26-08-1751): «Pedro de Prada vecino del lugar de Torre de Frades labrador», 60 años; «mi Muger que se llama Ynés de sesenta años»; hijos «Diego de veinte y tres años» y «una hija de edad de veinte y seis».",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6Y-M",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6T-8"
       ]
     }
   ],

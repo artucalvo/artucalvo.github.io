@@ -7322,7 +7322,10 @@
         "transcription": "372. Diego de Prada.\n\nEn el lugar de Torre de Frades a catorce días del mes de nobiembre de mil setecientos y veinte y nuebe, yo Juan de Remesal y Prada, Cura theniente de él, Bautizé solemnemente y puse los santos óleos a un niño que según ynforme nació el día ocho de dicho mes, y se llamó Diego, hijo de lexítimo Matrimonio de Pedro de Prada, natural de dicho lugar, y Ynés Delgada, natural del lugar de Villamor de Cadozos; fue su padrino Jazinto Sogo, vecinos de dicho lugar, al qual adbertí el parentesco spiritual y demás obligaciones, y lo firmé. Juan de Remesal y Prada."
       },
       "mother": "ines-delgado",
-      "father": "pedro-de-prada-torrefrades"
+      "father": "pedro-de-prada-torrefrades",
+      "observations": [
+        "Figura, con 23 años (por su bautismo tenía 21), en la declaración que su padre, Pedro de Prada, hizo para el Catastro de Ensenada en Torrefrades el 26 de agosto de 1751, junto a una hermana de 26 años cuyo nombre no se da: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6T-8"
+      ]
     },
     {
       "id": "isabel-sebastian-martin",
@@ -11522,7 +11525,8 @@
         "transcription": "Manuel Pasqual. Adto. Cumplido.\n\nEn el lugar de Abelón, a un día del mes de Diciembre del año de mil ochocientos y quatro, yo el infra scripto Cura propio Rector de su Yglesia Parroquial enterré y di sepultura Eclesiástica al cadáber de Manuel Pasqual, qe murió el día anterior. Fue socorrido con los Sacramentos de la Penitencia y Extrema-Unción. No se le administró el Viático, por haber perdido el juicio. Dexó por su alma trecientos rs, y por testamentarios a Atilano Pasqual y Mateo García. Tubo su ofrenda correspondiente, como se acostumª en esta Parroquia. Y pª qe conste lo firmo. Dn Antº Molina."
       },
       "observations": [
-        "La partida de entierro dice que no se le administró el viático por haber perdido el juicio, y que fueron testamentarios Atilano Pascual y Mateo García."
+        "La partida de entierro dice que no se le administró el viático por haber perdido el juicio, y que fueron testamentarios Atilano Pascual y Mateo García.",
+        "Figura, con 10 años, en la declaración que su madre, Micaela Esteban, viuda, hizo para el Catastro de Ensenada en Torregamones el 20 de agosto de 1751, junto a su hermano Esteban Pascual (13): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6J-C"
       ]
     },
     {
@@ -11815,7 +11819,8 @@
         "note": "Fecha de nacimiento desconocida."
       },
       "observations": [
-        "El árbol «gsanfru» de Geneanet da a Pedro Prada, nacido en Torrefrades, casado con Inés Delgado y padre de Diego Prada Delgado, nacido en 1729, como este árbol; no da los padres de ninguno de los dos: https://gw.geneanet.org/gsanfru?lang=en&n=prada&p=pedro"
+        "El árbol «gsanfru» de Geneanet da a Pedro Prada, nacido en Torrefrades, casado con Inés Delgado y padre de Diego Prada Delgado, nacido en 1729, como este árbol; no da los padres de ninguno de los dos: https://gw.geneanet.org/gsanfru?lang=en&n=prada&p=pedro",
+        "Figura como Inés, con 60 años, en la declaración que su marido, Pedro de Prada, hizo para el Catastro de Ensenada en Torrefrades el 26 de agosto de 1751, junto a su hijo Diego (23) y una hija de 26 cuyo nombre no se da: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6T-8"
       ]
     },
     {
@@ -12434,7 +12439,15 @@
         "note": "Nació antes de 1696."
       },
       "observations": [
-        "El árbol «gsanfru» de Geneanet da a Pedro Prada, nacido en Torrefrades, casado con Inés Delgado y padre de Diego Prada Delgado, nacido en 1729, como este árbol; no da los padres de ninguno de los dos: https://gw.geneanet.org/gsanfru?lang=en&n=prada&p=pedro"
+        "El árbol «gsanfru» de Geneanet da a Pedro Prada, nacido en Torrefrades, casado con Inés Delgado y padre de Diego Prada Delgado, nacido en 1729, como este árbol; no da los padres de ninguno de los dos: https://gw.geneanet.org/gsanfru?lang=en&n=prada&p=pedro",
+        "El Catastro de Ensenada recoge su declaración del 26 de agosto de 1751 como vecino de Torrefrades y labrador: dice tener 60 años y vivir con su mujer, Inés, de 60, su hijo Diego (23) y una hija de 26 cuyo nombre no da. Un Pedro de Prada firma como testigo muchas otras declaraciones del lugar: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6T-8"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Así consta en su declaración para el Catastro de Ensenada."
+        }
       ]
     },
     {
@@ -18359,7 +18372,8 @@
       "father": "juan-pascual",
       "mother": "catalina-macias",
       "observations": [
-        "La partida de matrimonio de su hijo Manuel (22-03-1762) lo da por difunto."
+        "La partida de matrimonio de su hijo Manuel (22-03-1762) lo da por difunto.",
+        "Había muerto antes del 20 de agosto de 1751: ese día su mujer, Micaela Esteban, declara para el Catastro de Ensenada en Torregamones como viuda, con sus hijos Esteban (13) y Manuel Pascual (10): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6J-C"
       ],
       "baptism": {
         "date": "1713-02-02",
@@ -18379,7 +18393,10 @@
         "Torregamones"
       ],
       "father": "miguel-esteban",
-      "mother": "ana-melado-madre-de-micaela-esteban"
+      "mother": "ana-melado-madre-de-micaela-esteban",
+      "observations": [
+        "El Catastro de Ensenada recoge su declaración del 20 de agosto de 1751 como viuda, vecina de Torregamones y «pobre de solemnidad»: dice tener 43 años y vivir con sus hijos Esteban Pascual (13) y Manuel Pascual (10), en una casa en la plaza. No sabe firmar y lo hace a su ruego un testigo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-NS6J-C"
+      ]
     },
     {
       "id": "domingo-villar",
