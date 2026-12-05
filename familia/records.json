@@ -29914,6 +29914,13 @@
       "origins": [
         "Villardeciervos"
       ],
+      "occupations": [
+        {
+          "name": "Sangrador",
+          "date": "1752-09-12",
+          "note": "Ejercía en Villardeciervos."
+        }
+      ],
       "observations": [
         "Pasó de Arrasate a Villardeciervos."
       ],
@@ -30011,6 +30018,13 @@
         "place": "Arrasate",
         "note": "Parroquia de San Juan Bautista."
       },
+      "occupations": [
+        {
+          "name": "Cirujano",
+          "date": "1752-09-12",
+          "note": "Ejercía en Villardeciervos."
+        }
+      ],
       "observations": [
         "Sus hermanos María Bautista (1673), Andrés (1675), Úrsula (1678), María Magdalena (1681), Juan (1684) y Teresa (1696) fueron bautizados en Arrasate.",
         "En 1723 vivía en Villardeciervos, donde fue bautizada su hija Pascuala."

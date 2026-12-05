@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "batch": "Catastro de Ensenada de Villardeciervos",
+  "reviewedOn": "2026-12-05",
+  "source": {
+    "name": "Respuestas Generales del Catastro de Ensenada de Villardeciervos",
+    "holder": "Archivo General de Simancas",
+    "series": "Catastro de Ensenada, Respuestas Generales",
+    "book": 654,
+    "url": "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=7352&pageNum=1",
+    "place": "Villardeciervos",
+    "placeInRecord": "Villar de Zierbos",
+    "date": "1752-09-12",
+    "dateImage": "AGS_CE_RG_L654_1456",
+    "question": 32,
+    "questionImage": "AGS_CE_RG_L654_1462"
+  },
+  "method": "Se cotejaron la fecha del encabezamiento y los dos apellidos de la respuesta a la pregunta 32 directamente en las imágenes de PARES. La transcripción aportada proponía «[Inciarte?]» en ambos pasajes. Se identificaron las dos menciones de Unzueta por su coincidencia con los bautismos y la cronología de la rama. Las cantidades son estimaciones catastrales de la utilidad anual de los oficios.",
+  "records": [
+    {
+      "personId": "christobal-unzueta-zabarte",
+      "nameInRecord": "Christóbal de Unzueta",
+      "occupation": "Cirujano",
+      "annualUtilityReales": 770,
+      "identification": "Christobal Unzueta Zabarte fue bautizado en Arrasate el 02-02-1688 y figura como padre de Francisco Antonio en el bautismo de este en 1721. El índice de Villardeciervos registra allí el bautismo de su hija Pascuala en 1723. Tenía unos 64 años en septiembre de 1752. Su nieto Cristóbal Unzueta Romero, bautizado en Villardeciervos en 1746, tenía seis años. El nieto figura como flebotomiano en la demanda de 1794 recogida en la ejecutoria de 1799.",
+      "appliedTo": [
+        "christobal-unzueta-zabarte.occupations"
+      ]
+    },
+    {
+      "personId": "francisco-antonio-unzueta-ormacho",
+      "nameInRecord": "Francisco Antonio de Unzueta",
+      "occupation": "Sangrador",
+      "annualUtilityReales": 440,
+      "identification": "Francisco Antonio Unzueta Ormacho fue bautizado en Arrasate el 20-01-1721, hijo de Christobal Unzueta Zabarte y Landaburu e Ysabela Ormacho Rodríguez. El índice de Villardeciervos lo sitúa allí por el bautismo de su hijo Cristóbal Unzueta Romero en 1746, en el que figura como Francisco. Tenía unos 31 años en septiembre de 1752.",
+      "appliedTo": [
+        "francisco-antonio-unzueta-ormacho.occupations"
+      ]
+    }
+  ],
+  "corroboratingSources": [
+    {
+      "file": "unzueta-registros-vascos.json",
+      "records": "Bautismos de Arrasate de 1688 y 1721, IDs 3311458 y 3312781 del índice de Dokuklik."
+    },
+    {
+      "file": "unzueta-bautismos-villardeciervos.json",
+      "records": "Bautismos de Pascuala Unzueta Macho el 07-04-1723 (tomo 1, folio 62) y Cristóbal Unzueta Romero el 01-06-1746 (tomo 2, folio 6)."
+    },
+    {
+      "holder": "Archivo de la Real Chancillería de Valladolid",
+      "reference": "Registro de Ejecutorias, caja 3710, 14",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5805546",
+      "records": "Ejecutoria de diciembre de 1799 que recoge la demanda de 1794, en la que Cristóbal Unzueta Romero se presenta como flebotomiano."
+    }
+  ]
+}

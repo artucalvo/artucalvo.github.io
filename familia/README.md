@@ -70,7 +70,7 @@ Al añadir un lugar nuevo, la lista sigue funcionando aunque todavía no tenga c
 
 `occupations` es una lista, también cuando solo hay un oficio. Cada entrada tiene `name`, el oficio con la palabra del original, y puede llevar `date`, el año o la fecha en que consta, con el mismo formato que en los eventos, y `note`. La ficha los muestra en la sección «Profesión», justo debajo del nombre y antes de «Sus padres», para que se vean sin recorrer una ficha larga. `build-data.mjs` valida la lista y rechaza `occupation` en singular, porque la ficha no lo mostraría.
 
-El 11 de noviembre de 2026 se revisaron todas las observaciones, notas y transcripciones del archivo. Solo tres personas tienen un oficio expreso: Miguel Calvo Méndez, labrador en su matrimonio de 1898; Bernardo Brioso Pérez, jornalero en el suyo de 1903, y Cristóbal Unzueta, flebotomiano, es decir, sangrador, en la demanda de 1794. Las partidas transcritas anteriores a 1800 no indican el oficio de su titular; como mucho, un cargo o una condición. Los documentos DOCX no recogen ningún oficio.
+En la revisión del 11 de noviembre de 2026 se identificaron tres oficios expresos. Miguel Calvo Méndez figura como labrador en su matrimonio de 1898, Bernardo Brioso Pérez como jornalero en el suyo de 1903 y Cristóbal Unzueta Romero como flebotomiano, es decir, sangrador, en la demanda de 1794. Las partidas transcritas anteriores a 1800 no indican el oficio de su titular, aunque algunas mencionan cargos o condiciones. Los documentos DOCX no recogen ningún oficio.
 
 Ese mismo día la familia decidió registrar también como soldado a Salvador Piorno Tuda. Su matrimonio de 1879 lo llama «licenciado del Ejército con licencia absoluta», que indica su situación militar: ya había dejado el servicio. Por eso su entrada no lleva `date` y el año queda en `note`. Se conserva la observación que ya recogía el dato.
 
@@ -87,6 +87,8 @@ No se han registrado como profesión, a falta de una decisión de la familia:
 - Los cargos y condiciones: José Zurdo, alcalde al morir en 1748; Andrés Delgado, «capitán»; Francisco Zamora, «el hidalgo», y seis personas cuyas partidas de fallecimiento o entierro las llaman pobres.
 - La fórmula «dedicada a las ocupaciones propias de su sexo» de Lucía Piorno Santiago y Ángela de las Heras Prada en sus matrimonios.
 - Los escribanos, fieles de fechos, familiares del Santo Oficio y presbíteros que aparecen en partidas ajenas con el nombre de alguien del árbol, mientras no se confirme que son la misma persona.
+
+Las Respuestas Generales del Catastro de Ensenada de Villardeciervos, fechadas el 12 de septiembre de 1752, citan en la pregunta 32 a **Christobal Unzueta Zabarte**, cirujano, y a su hijo **Francisco Antonio Unzueta Ormacho**, sangrador. Los bautismos de Arrasate y Villardeciervos permiten identificar a ambos. El cotejo y la referencia a la imagen de Simancas constan en el [registro de la fuente](sources/catastro-villardeciervos-1752.json).
 
 Por ahora no hay un índice de profesiones junto a los de personas, apellidos y lugares. Se añadirá cuando haya suficientes fichas con oficio.
 
