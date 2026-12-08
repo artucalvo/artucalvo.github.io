@@ -1639,3 +1639,22 @@ No son de antepasados la de Piñuel, las dos de El Cubo ni la de José Vega, de 
 **Decisión de la familia del 25-11-2026.** Se anotan, sin cambiar el árbol, dos diferencias del bautismo de Lucas Esteban (1757): llama a su abuela materna Sabina de las Eras (en el árbol, Sabina Santiago) y hace a la paterna, Ana Melado, natural de Villamor (en el árbol, de Bermillo de Sayago).
 
 **Geneanet, búsqueda por parejas.** Con la sesión de la familia se ha buscado a las 351 parejas de antepasados directos a las que falta algún progenitor, una búsqueda por pareja. No sale ningún progenitor nuevo: las coincidencias son parejas ya conocidas (Bragado–Esteban, Fuldain–Egurbide, Landaburu–Guinea). La cobertura es parcial: en 243 búsquedas hay más de 150 resultados y solo se vieron los primeros; buscar por cónyuge o por lugar es de pago, y las páginas de los árboles no se abren desde el navegador de trabajo. El árbol «agabiria» da a Antonia Egurbide Zigorondo un nacimiento de 1584 en Arrasate, que el índice sacramental vasco no confirma.
+
+### Continuación del 08-12-2026: respuestas generales del Catastro (PARES)
+
+El registro está en [`sources/investigacion-2026-12-08.json`](sources/investigacion-2026-12-08.json).
+
+La familia hizo transcribir las respuestas generales del Catastro de Ensenada de los 69 lugares del árbol con antepasados vivos hacia 1751, que están en PARES. Nombran a los alcaldes, regidores y peritos, y a los dueños de molinos, palomares, colmenas y ganado. De 97 nombres que coinciden con un antepasado del mismo lugar, se han descartado los demasiado comunes y se han revisado 66; se añaden los que tienen un dato más que el nombre y el lugar y se han comprobado en la imagen:
+
+- **Pedro Calvo Pérez**, asociado de la justicia de Villalazán, con un palomar y 610 ovejas y 200 corderos.
+- **Roque Esteban Melado**, en Villamor de la Ladre, con las mismas 30 ovejas, 10 corderos y cuatro colmenas que en su declaración.
+- **Santiago Valladolid**, en Casaseca de las Chanas, con 80 ovejas, 120 borregos y 50 corderos.
+- **María Antón Pozo** y **María Vega Salvador**, viudas de Gáname, cada una con un molino.
+- **Manuel Pérez Roncero**, en Tardobispo, uno de los siete tratantes en ganado de cerda, con 300 reales al año. Con ello se corrige la lectura «trato de cera» de su declaración.
+
+Otros siete casos con un dato más (Luis Martín Nieto, Josefa Casaseca, Isabel Fernández, Catalina Morales, Antonio Porras, Antonio de las Heras y Diego Martín, alcalde de Moraleja) se añaden por decisión de la familia con la advertencia «transcripción sin comprobar en la imagen». Veinte quedan como pistas porque solo coinciden el nombre y el lugar.
+
+En las declaraciones de El Perdigón, la n.º 11 es de un Bernardo Hernández, labrador de 60 años, que vive con una nieta de nueve y un criado. Podría ser Bernardo Hernández Bragado, nacido allí en 1686, pero él aparece casado y con hijos en Tardobispo; queda como pista hasta comprobar la imagen.
+
+**Declaraciones de seglares transcritas por la familia.** Con el método del índice primero: en **Vegalatrave** (rollo 008127954, Sig. 1589) no declaran Lorenzo Ampudia ni Sebastiana Vicente, que ya habían muerto en 1747; sí Cayetano Ampudia, labrador de 33 años, casado con María Vicente, de 35, con sus hijos Gregorio y Cayetano, que podría ser hermano de Feliciana, aunque nada lo dice. En **Argujillo** (rollo 008034553, Sig. 98) el índice no tiene a Bernardo Pérez, Luisa Hernández ni Alonso Pérez. En **Tudera** el índice tiene una «Sabina de las Heras», como llama el bautismo de Lucas Esteban a Sabina Santiago, y en **Venialbo** a un Juan Martín y, entre los forasteros, a una María Terrón y a Pedro Calvo; sus declaraciones están pendientes de transcribir.
+

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "batch": "Continuación del 08-12-2026: respuestas generales del Catastro (PARES)",
+  "searches": [
+    {
+      "service": "PARES, Catastro de Ensenada, respuestas generales",
+      "query": {
+        "localities": 69
+      },
+      "reviewed": "Transcripción completa de los nombres de las respuestas generales de 69 lugares, hecha por un agente de la familia. Se cotejaron con los antepasados vivos hacia 1751 en su lugar: 97 coincidencias de nombre, 66 revisadas tras quitar los nombres demasiado comunes; las aceptadas se comprobaron en la imagen.",
+      "finding": "Seis antepasados con un dato concordante comprobado; siete pendientes de comprobar en la imagen; veinte pistas.",
+      "status": "Completo salvo las siete comprobaciones pendientes."
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada, El Perdigón, declaraciones de seglares",
+      "query": {
+        "film": "008034273"
+      },
+      "reviewed": "Índice y declaraciones 1-90 de 206, transcritos por un agente de la familia.",
+      "finding": "N.º 11, Bernardo Hernández, 60 años, con una nieta de nueve y un criado (10-07-1751).",
+      "status": "Detenido: solo un antepasado posible en el lugar."
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada, declaraciones de seglares (transcripción de la familia, índice primero)",
+      "query": {
+        "films": [
+          "008127954",
+          "008034553",
+          "008187162"
+        ],
+        "villages": [
+          "Vegalatrave",
+          "Argujillo",
+          "Tudera",
+          "Venialbo"
+        ]
+      },
+      "reviewed": "Índices completos de Vegalatrave (74 relaciones), Argujillo (155), Tudera (43) y Venialbo (231); en Vegalatrave, además, las relaciones n.º 7, 22 y 40 y los encabezamientos de las tutelas 46-56.",
+      "finding": "Ningún antepasado en Vegalatrave ni Argujillo. Candidatos en Tudera (n.º 28, Sabina de las Heras) y Venialbo (n.º 24 Juan Martín, 214 María Terrón, 220 Pedro Calvo).",
+      "status": "Pendiente la transcripción de los candidatos de Tudera y Venialbo."
+    }
+  ],
+  "applied": [
+    {
+      "people": [
+        "pedro-calvo-perez"
+      ],
+      "finding": "Villalazán, respuestas 17, 18 y 34: asociado; palomar de 60 reales; 610 ovejas y 200 corderos en San Martín de las Olivas.",
+      "urls": [
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=3007&pageNum=1"
+      ]
+    },
+    {
+      "people": [
+        "roque-esteban"
+      ],
+      "finding": "Villamor de la Ladre, respuestas 18 y 19: «A Roque Estevan treinta obejas y diez Corderos, ciento y veinte Reales»; cuatro colmenas, 16 reales.",
+      "urls": [
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=3012&pageNum=1"
+      ]
+    },
+    {
+      "people": [
+        "santiago-valladolid"
+      ],
+      "finding": "Casaseca de las Chanas, respuesta 18: 80 ovejas, 120 borregos y 50 corderos.",
+      "urls": [
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6790&pageNum=1"
+      ]
+    },
+    {
+      "people": [
+        "maria-anton",
+        "maria-vega"
+      ],
+      "finding": "Gáname, respuestas 17, 18 y 22: «Maria Anton, Viuda, vezina de dicho Lugar», molino de una molienda; «Maria Vega, Viuda», molino de dos moliendas y 130 cabezas de ganado lanar.",
+      "urls": [
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6864&pageNum=1"
+      ]
+    },
+    {
+      "people": [
+        "manuel-perez"
+      ],
+      "finding": "Tardobispo, respuesta 34: «siete Tratantes en Ganado de Zerda, que son Manuel Perez…», 300 reales al año, contados entre los labradores. Corrige «trato de cera» en la lectura de su declaración.",
+      "urls": [
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=2958&pageNum=1"
+      ]
+    },
+    {
+      "people": [
+        "luis-martin",
+        "josefa-casaseca",
+        "isabel-fernandez",
+        "catalina-morales",
+        "antonio-porras",
+        "antonio-de-las-heras",
+        "diego-martin"
+      ],
+      "finding": "Aceptados por la revisión (rebaños o cargos que concuerdan con sus declaraciones) y añadidos por decisión de la familia (08-12-2026) con la advertencia de que la transcripción no se ha comprobado en la imagen.",
+      "urls": [
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6968&pageNum=1",
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6899&pageNum=1",
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6716&pageNum=1",
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=2951&pageNum=1",
+        "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6965&pageNum=1"
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "people": [
+        "juan-tuda",
+        "domingo-santiago",
+        "juan-gonzalo",
+        "josefa-almaraz",
+        "juan-perez-de-la-iglesia",
+        "manuel-de-la-iglesia",
+        "juan-pascual",
+        "juan-fernandez",
+        "maria-bartolome",
+        "maria-garrote",
+        "matias-diez-rabanal",
+        "miguel-vega",
+        "pedro-pena",
+        "agustin-prieto",
+        "alonso-esteban",
+        "alonso-martin",
+        "alonso-martin-brioso",
+        "antonio-de-paz",
+        "bartolome-fernandez",
+        "juan-martin-padre-de-maria-martin-hernandez"
+      ],
+      "finding": "Solo coinciden el nombre y el lugar en las respuestas generales; sin otro dato no se añaden.",
+      "urls": []
+    },
+    {
+      "people": [
+        "bernardo-hernandez"
+      ],
+      "finding": "El Perdigón, declaración n.º 11: «Bernardo Hern.z, vez.o deste lug.r del Perdig.n, labrador», 60 años, «una nieta de edad de nuebe años», criado Manuel Blanco de 50; 10-07-1751. Sin comprobar en la imagen.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RXF9",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-R85S"
+      ]
+    },
+    {
+      "people": [
+        "feliciana-ampudia"
+      ],
+      "finding": "Vegalatrave, n.º 22 (29-08-1751): Cayetano Ampudia, labrador y ganadero, 33 años, con su mujer María Vicente, de 35, y sus hijos Gregorio (7) y Cayetano (3). Podría ser hermano de Feliciana; nada lo dice.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1XRB",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1H1C"
+      ]
+    }
+  ]
+}
