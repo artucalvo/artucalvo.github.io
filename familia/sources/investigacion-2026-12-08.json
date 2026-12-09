@@ -36,8 +36,42 @@
         ]
       },
       "reviewed": "Índices completos de Vegalatrave (74 relaciones), Argujillo (155), Tudera (43) y Venialbo (231); en Vegalatrave, además, las relaciones n.º 7, 22 y 40 y los encabezamientos de las tutelas 46-56.",
-      "finding": "Ningún antepasado en Vegalatrave ni Argujillo. Candidatos en Tudera (n.º 28, Sabina de las Heras) y Venialbo (n.º 24 Juan Martín, 214 María Terrón, 220 Pedro Calvo).",
-      "status": "Pendiente la transcripción de los candidatos de Tudera y Venialbo."
+      "finding": "Ningún antepasado en Vegalatrave ni Argujillo. Candidatos en Tudera (n.º 28, Sabina de las Heras) y Venialbo (n.º 24 Juan Martín, 214 María Terrón, 220 Pedro Calvo). Transcritos: Tudera n.º 28 y Venialbo n.º 24, 214 y 220.",
+      "status": "Completo para Vegalatrave, Argujillo, Tudera y Venialbo."
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada, declaraciones de seglares (transcripción de la familia, índice primero)",
+      "query": {
+        "films": [
+          "008034639",
+          "008187143",
+          "008034292",
+          "008219803"
+        ],
+        "villages": [
+          "Villardeciervos",
+          "Villardiegua de la Ribera",
+          "Muga de Sayago",
+          "Carrascal"
+        ]
+      },
+      "reviewed": "Índices completos de Villardiegua de la Ribera (162 relaciones, Sig. 1712), Muga de Sayago (111, Sig. 925) y Carrascal (27, Sig. 274). De Villardeciervos, los rollos 008034639 y 008187143 completos: solo hay asientos de seglares (Sig. 1705-1707) y de eclesiásticos (Sig. 1704), no las declaraciones. Transcrita además la relación n.º 78 de Muga de Sayago (imágenes 757-759, 5 de septiembre de 1751). En Villardeciervos, los abecedarios de los tres libros de asientos y los asientos de Antonio Bobillo (libro 1, f. 166), Cristóbal de Unzueta (libro 1, f. 726v) y Francisco Antonio de Unzueta (libro 2, f. 905v).",
+      "finding": "Villardiegua: no figuran Pedro Garrido ni Ana María Magarzo (difuntos en 1739), los padres de Manuel Sebastián, María Magarzo ni Juan Lorenzo. Carrascal: José Santiago y Mariana Rodríguez habían muerto antes de 1723; declaran Francisco y Matías Santiago, que podrían ser parientes. Muga de Sayago: el Agustín Prieto de la relación n.º 78 es un labrador, herrero y tejedor de sayal de 40 años, casado con Elena Moro, de 42, con seis hijos; no es el padre de Atanasio Prieto, casado en 1715 e hijo de Isabel Vicente. Villardeciervos: se piden los asientos de los Unzueta, Ormacho, Antonio Bobillo y Catalina Devesa. Villardeciervos: un Antonio Bobillo, jornalero, en el libro 1 de asientos; queda como pista porque solo coinciden nombre y lugar. Cristóbal de Unzueta, cirujano, y Francisco Antonio de Unzueta, sangrador, figuran ambos «del estado noble»; ningún Ormacho ni Catalina Devesa en los abecedarios. Revisados de nuevo los tres abecedarios con la grafía «Macho» (09-12-2026): ninguna Ysabel Macho ni Ormacho; la entrada parecida del libro 3 es «Ysabel Mozo», forastera (f. 2348v, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-M32N-H).",
+      "status": "Completo para Villardiegua, Carrascal, Muga de Sayago y Villardeciervos; pendiente el índice de Pontejos."
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada, declaraciones de seglares (transcripción de la familia, índice primero)",
+      "query": {
+        "films": [
+          "008128939"
+        ],
+        "villages": [
+          "Pontejos"
+        ]
+      },
+      "reviewed": "Pontejos (Sig. 1067, ítem 6, imágenes 398-732): sin índice original; inventario de los 170 encabezados en orden físico, vecinos y forasteros de Zamora, Arcenillas, Moraleja, Casaseca de las Chanas, Cazurra y Morales.",
+      "finding": "Declara Gerónima Martín, viuda y vecina de Pontejos, labradora (f. 34r), y también como curadora de los menores Juana, Vicente y María Martín (f. 81r-84r): por nombres y lugar, la viuda de Juan Martín Bambón con sus hijos Vicente (1744) y María (1746), y una hija Juana que el árbol no tiene. No figuran Juan Martín Bambón ni sus padres. Forasteros de Morales con el nombre de antepasados: Luis Martín, labrador (f. 172r), Juan Brioso (f. 237r) y Manuel Pérez (f. 241r). Transcritas las siete: Gerónima, de 30 años, viuda, con Vicente (7) y dos niñas (4 y 2 y medio); Luis Martín firma «Luis Martín Nieto»; Juan Brioso y Manuel Pérez sin más datos.",
+      "status": "Completo para Pontejos."
     }
   ],
   "applied": [
@@ -105,6 +139,84 @@
         "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=2951&pageNum=1",
         "https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6965&pageNum=1"
       ]
+    },
+    {
+      "people": [
+        "pedro-calvo-perez",
+        "maria-terron"
+      ],
+      "finding": "Venialbo, forasteros: n.º 220 «Pedro Calbo vecino del Lugar de Villalazan» (2658, f. 691r) y n.º 214 «Maria Teron vecina de esta villa de Sanzoles» (2648, f. 684r), sin familia. Transcripción de la familia, sin comprobar en la imagen; la de María Terrón, como probable.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JCB",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JHG"
+      ]
+    },
+    {
+      "people": [
+        "christobal-unzueta-zabarte"
+      ],
+      "finding": "Villardeciervos, asientos de seglares, libro 1 (Sig. 1705), f. 726v: «Christobal de Unzueta. Zirujano»; utilidad de su oficio 770 reales de vellón al año; «es del estado Noble y del referido ofizio de Zirujano». Transcripción de la familia sin comprobar en la imagen.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6STH-X"
+      ]
+    },
+    {
+      "people": [
+        "francisco-antonio-unzueta-ormacho"
+      ],
+      "finding": "Villardeciervos, asientos de seglares, libro 2 (Sig. 1706), f. 905v-914v: «Franz.co Antonio de Unzueta»; utilidad de su oficio de sangrador 440 reales de vellón al año; «es de el estado noble y del zitado ofizio». No nombra a su padre. Transcripción de la familia sin comprobar en la imagen.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-M3KB-T",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-M3P4-5"
+      ]
+    },
+    {
+      "people": [
+        "jeronima-martin-rodriguez",
+        "juan-martin-bambon",
+        "vicente-martin",
+        "maria-martin",
+        "juana-hijo-de-juan-martin-bambon"
+      ],
+      "finding": "Pontejos, n.º 7 (22-05-1751): «Geronima Martin, viuda vezina de este Lugar de Pontejos, labradora»; «mi persona de hedad de treinta años. Hijos: Bizente Martin de hedad de siete años: vna hija de hedad de quatro años. Otra de dos y medio», y cuatro criados. N.º 4, 9 y 10 (13 y 14-05-1751): curadora de Juana, Vicente y María Martín, menores. Coinciden lugar, viudez, Vicente (1744) y María (1746); se añade Juana como hija. Transcripción de la familia sin comprobar en la imagen.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-KSY4-D",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39W-V",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3D6-R",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39T-J",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3DJ-N"
+      ]
+    },
+    {
+      "people": [
+        "luis-martin"
+      ],
+      "finding": "Pontejos, n.º 86 (Morales, 19-05-1751): «Luis Mar.n, vezino de el Lugar de Morales, labrador», bienes en Pontejos; firma «Luis martin nieto». Transcripción de la familia sin comprobar en la imagen.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3SC-H"
+      ]
+    },
+    {
+      "people": [
+        "jeronima-martin-rodriguez",
+        "santiago-valladolid",
+        "francisca-hijo-de-santiago-valladolid"
+      ],
+      "finding": "Decisión de la familia (09-12-2026): la Gerónima Martín, viuda con tres hijos Martín (Vicente, María, Juana), segunda mujer de Santiago Valladolid según la ejecutoria de 1778, es Jerónima Martín Rodríguez, viuda de Juan Martín Bambón y curadora de esos tres hijos en el Catastro de Pontejos (1751). Se enlaza el segundo matrimonio y se le da por madre de Francisca Valladolid Martín.",
+      "urls": [
+        "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-KSY4-D"
+      ]
+    },
+    {
+      "people": [
+        "bernardo-hernandez"
+      ],
+      "finding": "El Perdigón, declaración n.º 11 (10-07-1751), comprobada en la imagen el 09-12-2026: «Bernardo Hern.z», vecino del Perdigón, labrador, 60 años, «una nieta de edad de nueve años», criado de labranza Manuel Blanco, de 50; no declara mujer. Se añade como «probablemente es él»: nacido en el Perdigón en 1686 y viudo desde 1728.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RXF9",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-R85S"
+      ]
     }
   ],
   "leads": [
@@ -136,22 +248,43 @@
     },
     {
       "people": [
-        "bernardo-hernandez"
-      ],
-      "finding": "El Perdigón, declaración n.º 11: «Bernardo Hern.z, vez.o deste lug.r del Perdig.n, labrador», 60 años, «una nieta de edad de nuebe años», criado Manuel Blanco de 50; 10-07-1751. Sin comprobar en la imagen.",
-      "urls": [
-        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RXF9",
-        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-R85S"
-      ]
-    },
-    {
-      "people": [
         "feliciana-ampudia"
       ],
       "finding": "Vegalatrave, n.º 22 (29-08-1751): Cayetano Ampudia, labrador y ganadero, 33 años, con su mujer María Vicente, de 35, y sus hijos Gregorio (7) y Cayetano (3). Podría ser hermano de Feliciana; nada lo dice.",
       "urls": [
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1XRB",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1H1C"
+      ]
+    },
+    {
+      "people": [
+        "sabina-santiago"
+      ],
+      "finding": "Tudera, n.º 28 (23-10-1751): «Sabina de las Heras viuda, vez.ª de este lugar de Tudera»; «mi persona de edad de setenta años. Hijo. Joseph Manzano de edad de treinta años». La familia decide dejarla como pista (08-12-2026); anotada en su ficha.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-7SLL-B",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-7SLV-N"
+      ]
+    },
+    {
+      "people": [
+        "antonio-bobillo-padre-de-tomasa-bobillo"
+      ],
+      "finding": "Villardeciervos, asientos de seglares, libro 1 (Sig. 1705), fol. 166 (abecedario: «Ant.º Vobillo»): «Antonio Bouillo»; «El espresado Antonio Bouillo es de el estado llano de ofizio Jornalero». Solo coinciden nombre y lugar: el asiento no da edad ni nombra a Catalina Devesa. Transcripción de la familia sin comprobar en la imagen; no se anota en la ficha.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6STY-C",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6SGP-D"
+      ]
+    },
+    {
+      "people": [
+        "juan-brioso",
+        "manuel-perez-carrascal"
+      ],
+      "finding": "Pontejos, forasteros vecinos de Morales: n.º 133, «Juan Brioso» (21-05-1751), y n.º 136, «Manuel Perez» (22-05-1751), con bienes en Pontejos; solo coinciden nombre y lugar, sin oficio ni parientes. No se anotan en las fichas.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-KSYT-R",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3SL-G"
       ]
     }
   ]
