@@ -3607,7 +3607,10 @@
         "place": "Tardobispo",
         "note": "En el cementerio de Tardobispo.",
         "transcription": "N. 345. Edwigis Sánchez, adulta, de sesenta y nueve años.\n\nEn el día once de Febrero del año mil ochocientos setenta y ocho, yo el infrascripto Cura párroco de Tardobispo y sus anejos di sepultura eclesiástica en el cementerio de este pueblo al cadáver de Edwiges Sánchez, conjunta de Esteban Pérez; no recibió los Stos Sacramentos por ser la muerte repentina; era de edad de sesenta y nueve años poco más o menos. Y para que conste lo firmo fecha ut supra. Manuel Temprano."
-      }
+      },
+      "observations": [
+        "El encabezamiento de su partida de bautismo la llama hija de Francisco Sánchez, pero el cuerpo la da por hija de Manuel Sánchez y Rosa Izquierdo, nieta de Manuel y Catalina Durán, como el matrimonio de sus padres (1801) y el suyo (1829). La partida de entierro de su madre (1832) llama también Francisco al primer marido. Se sigue el cuerpo de la partida."
+      ]
     },
     {
       "id": "francisco-de-las-heras-pascual",
@@ -4097,7 +4100,7 @@
       "burial": {
         "date": "1865-03-14",
         "place": "Casaseca de las Chanas",
-        "note": "En el cementerio de Casaseca de las Chanas, el mismo día del fallecimiento.",
+        "note": "En el cementerio de Casaseca de las Chanas, el mismo día del fallecimiento. La partida le atribuye 80 años; según el nacimiento registrado tenía 73.",
         "transcription": "María Morales Valladolid, esposa de Aniceto Sevillano. Hizo testamento.\n\nEn Casaseca de las Chanas, Provincia y Diócesis de Zamora, a catorce de Marzo de mil ochocientos sesenta y cinco, yo el infrascripto párroco de la Yglesia de San Juan Bautista, única en este pueblo, mandé dar sepultura eclesiástica en el Cementerio del mismo al Cadáver de María Morales Valladolid, que falleció en el mismo día como a la una de la mañana de una Hidrotoras, según facultativo que certificó, a los ochenta años de edad; recibió los Santos Sacramentos de Penitencia, Viático, Extrema Unción y demás auxilios pro artículo mortis; era vecina de este pueblo, ligada en segundo Matrimonio con Aniceto Sevillano, de esta vecindad y oficio labrador, del que dejó un hijo casado llamado Bernardo Sevillano; del primer Matrimonio con el difunto marido Fernando Mayllo dejó tres hijos, Feliciana, Nicasio y Sebastiana, también casados; hizo testamento ante D. Vicente Castañeda, Escribano residente en Moraleja del Vino, su fecha el doce del último Febrero, en el que designó de su caudal seiscientos reales para funeral y bien de su alma, ofrenda, por parte, un año con dos luces diarias, y a la Casa Santa lo establecido por las leyes, y de testamentarios a su marido e hijos; y para que conste lo firmo. Teodoro Sánchez."
       },
       "observations": [
@@ -4727,6 +4730,9 @@
           "place": "El Cubo del Vino",
           "note": "Velados en la misma ceremonia.",
           "transcription": "Manuel Sánchez con Rosa Yzquierdo.\n\nEn la villa del Cubo a treynta y un días de Enero del año de mil ochocientos y uno, yo Dn Manuel del Castillo, párroco de su Yglesia, habiendo precedido el debido examen de doctrina Cristiana y las tres continuas canónicas moniciones en tres días continuos festibos al ofertorio de la misa conventual, y no habiendo resultado impedimento alguno, pasados ya algunos días después de la última monición tanto en esta villa como en el Lugar de Casaseca de Campeán, donde fueron también proclamados, como me constó por certificación de Dn Vicente González, párroco de dho lugar, y constándome asimismo los respectivos consentimientos según las Reales órdenes, desposé, casé y velé in facie eclesię por palabras de presente qe hicieron verdadero matrimonio y según Rito de nra Madre Yglesia a Manuel Sánchez, mozo soltero, hijo lejítimo de Manuel Sánchez, ya difunto, y de Catalina Durán, vecina de esta villa, con Rosa Yzquierdo, también soltera, hija lejítima de Juan Alonso Yzquierdo, ya difunto, y de Teresa Terrón, vecina de esta villa; todos son y fueron naturales de esta villa, excepto Catalina Durán, qe lo es de Fuente el Saúco; fueron testigos Manuel Gamboa Dorado, Miguel Hernández, Manuel García y otros vecinos, todos de esta villa, y lo firmo. Manuel del Castillo."
+        },
+        {
+          "note": "Segundo matrimonio, después de enviudar en 1814, con Bernardo Martín, del que dejó dos hijas, Sebastiana y Prudencia, según su partida de entierro; no constan fecha ni lugar."
         }
       ],
       "death": {
@@ -4741,7 +4747,7 @@
       "burial": {
         "date": "1832-12-01",
         "place": "El Cubo del Vino",
-        "note": "Pobre.",
+        "note": "Pobre. La partida le atribuye unos sesenta años; según el nacimiento registrado tenía 52.",
         "transcription": "Rosa Yzquierdo. Pobre.\n\nEn la Villa del Cubo a primero de Diciembre de mil ochocientos treinta y dos, yo el Infrascripto Cura párroco de la misma di sepultura Ecca al cadáber de Rosa Yzquierdo, que murió el día anterior como a los sesenta años de edad, habiendo recibido los Sacramtos de Penitencia, Viático y Extremaunción; le apliqué las Yndulgencias de la Bula y Benedicto catorce; no testó, y dejó de su marido en segundas nupcias Bernardo Martín dos hijos, Sebastiana y Prudencia, y del primer marido Franco Sánchez a Franco, Eudobijis y Petrona. Y pª qe conste lo firmo en la expresada villa dho día, mes y año ut supra. Dn Juan Prieto."
       },
       "observations": [
@@ -4855,7 +4861,10 @@
         "place": "Zamora",
         "note": "Parroquia de San Torcuato.",
         "transcription": "Josef, Luis, Franco Rabanal.\n\nEl día siete de Octubre de este año mil setezientos nobenta y cinco, yo el infraescrito Cura Rector de la Yglesia Parroquial de Sn Torquato de esta Ciudad de Zamora, Bautizé solemnemente a un niño que nazió el día quatro del sobredho mes; llamose Josef, Luis, Franco, hijo legítimo de Bernardo Rabanal y Vizenta Martínez, mis Feligreses, naturales, aquel, de la Villa de Villalpando, y su Muger, de esta Ciudad; Abuelos Paternos, Matías Rabanal y Manuela Fernández, naturales de Villalobos, obispado de León. Maternos, Silbestre Martínez y Andrea Juárez, naturales de esta dha Ciudad. Fue su Madrina Dª María del Pilar Azedo y Sarria, hija de la Señora Condesa de Chauz, Residente en esta Ciudad, a quien advertí la obligazión y espiritual Parentesco que contrajo, de que certifico. Juan Franco Gallego."
-      }
+      },
+      "observations": [
+        "Su madrina, «Dª María del Pilar Azedo y Sarria, hija de la Señora Condesa de Chauz, residente en esta ciudad», es María del Pilar Acedo y Sarriá (Tolosa, 1784-1869), que tenía entonces once años, después III condesa de Echauz y, por su matrimonio, marquesa de Montehermoso. Desde 1808 formó parte del círculo de José Bonaparte, al que retrató en miniatura. El Archivo Histórico de la Nobleza conserva un libramiento de 1812 por el trigo de su casa de Zamora. El madrinazgo no supone parentesco: https://www.vitoria-gasteiz.org/docs/wb021/contenidosEstaticos/adjuntos/es/71/22/97122.pdf#page=10 https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13467843 https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12958164 https://www.academiacolecciones.com/pinturas/inventario.php?id=0826"
+      ]
     },
     {
       "id": "manuela-ibanez-martin",
@@ -5685,7 +5694,10 @@
         "place": "Casaseca de las Chanas",
         "note": "En la parroquial de San Juan Bautista, de arco arriba.",
         "transcription": "Josef Maíllo. No testó.\n\nEn catorze de Enero de mil ochoztos y seis, yo Dn Franco de Valdecañas, Presvro, vezº de este Lugar de Casaseca las Chanas, con la lizª necesaria, di sepultura eclesiástica, de arco arriba, en la Ygª Parroql de Sn Juan Bautista de él, al cadáver de Josef Maíllo, viudo que hera de Sebastiana Rodríguez y vezº de este Lugar; falleció en treze de dho mes y año, haviendo recivido los Santos Sacramtos; no hizo testamto, y para que conste lo firmo. Dn Franco de Valdecañas Duque de Estrada."
-      }
+      },
+      "observations": [
+        "Él y su mujer descendían de Juan Rodríguez Pérez, tatarabuelo de José (por Teodora Hernández, Teresa Gaitán e Isabel Rodríguez) y bisabuelo de Sebastiana (por Bernardo y Alonso Rodríguez), lo que concuerda con el parentesco de tercero con cuarto grado de consanguinidad que dispensaron, para su matrimonio de 1774, unas letras de Clemente XIV del 13 de julio de ese año."
+      ]
     },
     {
       "id": "sebastiana-rodriguez-garcia",
@@ -5725,7 +5737,10 @@
         "date": "1754-01-26",
         "place": "Casaseca de las Chanas",
         "transcription": "En veinte y seis de Enero de dho mes y año, yo el Infrascripto cura ppio de la Iglesia de Sn Juan Baptista, parrochial deste lugr de Casaseca de las Chans, vaptizé solemte y puse los Santos óleos a una Niña q nació el día veinte, hija lexma de Bernardo Rs y Emerenciana García, vs y naturales de él; Nieta por la línea paterna de Alonso Rs y Manla Jambrina, ya difuntos, vs y naturales q fueron deste, y por la materna de Alonso García, también difunto y natural q lo fue, y María Martínz, vª y natural q lo es de dho lugr; llamase Sebastiana; fueron padrinos Agustín de Llamas y su mujer Jopha Casaseca, vs deste, a quienes previne sus obligaciones y parentesco Spiritual, de que fueron testigos Basilio Gonz, Ubaldo Silba y otros vs, donde para q conste lo firmo dho día, mes y año. Barme Díez Berde."
-      }
+      },
+      "observations": [
+        "Él y su mujer descendían de Juan Rodríguez Pérez, tatarabuelo de José (por Teodora Hernández, Teresa Gaitán e Isabel Rodríguez) y bisabuelo de Sebastiana (por Bernardo y Alonso Rodríguez), lo que concuerda con el parentesco de tercero con cuarto grado de consanguinidad que dispensaron, para su matrimonio de 1774, unas letras de Clemente XIV del 13 de julio de ese año."
+      ]
     },
     {
       "id": "bernardo-morales-calvo",
@@ -31100,7 +31115,49 @@
       "birth": {
         "date": "1887-01-19",
         "place": "Tardobispo"
-      }
+      },
+      "marriages": [
+        {
+          "spouse": "juana-lafuente-casbas"
+        }
+      ],
+      "observations": [
+        "El Boletín Oficial del Estado del 3 de diciembre de 1939 concede una pensión a «D. Julio Brioso Pérez y doña Juana Lafuente Casbac», padres del soldado de Infantería Juan Manuel Brioso Lafuente, y los da por residentes en Tardobispo: https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7",
+        "El Boletín Oficial del Estado del 24 de septiembre de 1944 los vuelve a nombrar como padres del soldado Juan Manuel Brioso Lafuente, del regimiento de Infantería n.º 18, y los da por residentes en Huesca; escribe el segundo apellido de ella «Casbas» o «Cabas», con una letra borrosa: https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
+        "En 1959, vecino de Huesca, pidió que los restos de su hijo Juan Manuel, enterrado en Teruel, se trasladaran al Valle de los Caídos; consta la solicitud, no que se hiciera el traslado (Archivo Histórico Provincial de Teruel, ES/AHPTE - GC/000335/0091): https://dara.aragon.es/opac/app/item?i=1158463"
+      ]
+    },
+    {
+      "id": "juana-lafuente-casbas",
+      "name": "Juana Lafuente Casbas",
+      "givenNames": "Juana",
+      "surnames": [
+        "Lafuente",
+        "Casbas"
+      ],
+      "marriages": [
+        {
+          "spouse": "julio-brioso-perez"
+        }
+      ],
+      "observations": [
+        "Mujer de Julio Brioso Pérez y madre de Juan Manuel Brioso Lafuente. El Boletín Oficial del Estado escribe su segundo apellido «Casbac» (1939) y «Casbas» o «Cabas» (1944): https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7 https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4"
+      ]
+    },
+    {
+      "id": "juan-manuel-brioso-lafuente",
+      "name": "Juan Manuel Brioso Lafuente",
+      "givenNames": "Juan Manuel",
+      "surnames": [
+        "Brioso",
+        "Lafuente"
+      ],
+      "father": "julio-brioso-perez",
+      "mother": "juana-lafuente-casbas",
+      "observations": [
+        "Hijo de Julio Brioso Pérez y de Juana Lafuente Casbas. Soldado de Infantería, del regimiento n.º 18, en la Guerra Civil. Desde el 1 de enero de 1939 sus padres cobraban una pensión como padres suyos: https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7 https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
+        "En 1959 estaba enterrado en Teruel, cuando su padre pidió que sus restos se trasladaran al Valle de los Caídos: https://dara.aragon.es/opac/app/item?i=1158463"
+      ]
     },
     {
       "id": "juana-bellina",

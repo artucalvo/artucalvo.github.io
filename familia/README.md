@@ -1682,3 +1682,15 @@ La familia envió una lista de hallazgos y unas historias para la cena de Navida
 - **José y Blas Valladolid Martín**, ya citados en las observaciones de su hermana Francisca, tienen ficha propia.
 
 El registro está en [`sources/investigacion-2026-12-09-hallazgos.json`](sources/investigacion-2026-12-09-hallazgos.json).
+
+### Continuación del 09-12-2026 (II): últimas historias y addendum
+
+Las siete historias de la segunda entrega concuerdan con las transcripciones del árbol. Del addendum de la revisión se comprobó cada punto antes de aplicarlo:
+
+- **José Maíllo Hernández** y **Sebastiana Rodríguez García** descendían de Juan Rodríguez Pérez (tatarabuelo de él, bisabuelo de ella), lo que concuerda con el tercero con cuarto grado dispensado por Clemente XIV en 1774. Se anota en ambas fichas.
+- **Eduviges Sánchez Izquierdo**: el encabezamiento de su bautismo dice «hija de Franco Sánchez» y el cuerpo, de Manuel Sánchez y Rosa Izquierdo. Se sigue el cuerpo, que coincide con el matrimonio de 1801, y se anota la contradicción.
+- **Rosa Izquierdo Terrón**: se añade su segundo matrimonio con Bernardo Martín, sin fecha ni enlace, conforme a su entierro de 1832. Las edades de los entierros de Rosa (unos sesenta, por 52) y de **María Morales Valladolid** (80, por 73) se anotan sin cambiar los nacimientos, como ya se hacía con Antonia Feltrero.
+- **José Luis Francisco Rabanal Martínez**: su madrina de 1795 es María del Pilar Acedo y Sarriá, futura condesa de Echauz y marquesa de Montehermoso.
+- **Julio Brioso Pérez**: el BOE de 1939 y de 1944 lo nombra con Juana Lafuente como padres del soldado **Juan Manuel Brioso Lafuente**, en Tardobispo y después en Huesca; en 1959 pidió trasladar los restos de su hijo desde Teruel. Juan Manuel tiene ficha. Juana se guarda en `records.json`, pero la construcción no la muestra, como a los demás cónyuges de parientes colaterales; su nombre figura en las observaciones de su marido y de su hijo. No se aplica lo que solo procede del testimonio del nieto en *El Diario de Huesca* (boda en San Jerónimo el Real, padres de Juana), porque la página no se pudo consultar.
+
+El registro está en [`sources/investigacion-2026-12-09-ultimas-historias.json`](sources/investigacion-2026-12-09-ultimas-historias.json).

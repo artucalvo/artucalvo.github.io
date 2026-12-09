@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "batch": "Continuación del 09-12-2026 (II): últimas historias y addendum de la revisión, comprobados",
+  "searches": [
+    {
+      "service": "Transcripciones del árbol",
+      "reviewed": "Las siete historias de «Últimas historias de familia» y las correcciones del addendum.",
+      "finding": "Todas concuerdan con las partidas. Se añaden la ascendencia común de José Maíllo y Sebastiana Rodríguez, la contradicción del bautismo de Eduviges Sánchez, el segundo matrimonio de Rosa Izquierdo y las edades de entierro de Rosa Izquierdo y María Morales. «Senarero» ya figuraba como oficio de Julián Piorno.",
+      "status": "Aplicado."
+    },
+    {
+      "service": "Ayuntamiento de Vitoria-Gasteiz (biografía, p. 10); PARES 13467843 y 12958164; Real Academia de San Fernando, inventario 0826",
+      "reviewed": "Leídos.",
+      "finding": "La madrina de José Luis Francisco Rabanal Martínez (1795) es María del Pilar Acedo y Sarriá (1784-1869), condesa de Echauz y marquesa de Montehermoso, con casa en Zamora en 1812, que retrató en miniatura a José Bonaparte.",
+      "people": [
+        "jose-rabanal-martinez"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "BOE de 3-12-1939 (p. 7 del PDF) y de 24-09-1944 (pp. 4-5); DARA, AHPTE GC/000335/0091",
+      "reviewed": "Leídos; la residencia de 1944 en la página contigua.",
+      "finding": "Julio Brioso Pérez y Juana Lafuente Casbac/Casbas, padres del soldado Juan Manuel Brioso Lafuente, en Tardobispo (1939) y Huesca (1944); petición de traslado de sus restos desde Teruel (1959).",
+      "people": [
+        "julio-brioso-perez",
+        "juan-manuel-brioso-lafuente",
+        "juana-lafuente-casbas"
+      ],
+      "status": "Aplicado. Juana queda en records.json; la construcción excluye a los cónyuges de colaterales."
+    },
+    {
+      "service": "studylib.es, «El Diario de Huesca. 125 años después» (2000)",
+      "reviewed": "No disponible: control antirrobots.",
+      "finding": "Sin comprobar el testimonio del nieto (boda en San Jerónimo el Real, padres de Juana). No se aplica.",
+      "status": "No disponible."
+    }
+  ]
+}
