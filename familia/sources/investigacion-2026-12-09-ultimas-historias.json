@@ -29,10 +29,15 @@
       "status": "Aplicado. Juana queda en records.json; la construcción excluye a los cónyuges de colaterales."
     },
     {
-      "service": "studylib.es, «El Diario de Huesca. 125 años después» (2000)",
-      "reviewed": "No disponible: control antirrobots.",
-      "finding": "Sin comprobar el testimonio del nieto (boda en San Jerónimo el Real, padres de Juana). No se aplica.",
-      "status": "No disponible."
+      "service": "«El Diario de Huesca. 125 años después» (2000), páginas pegadas por la familia (studylib.es bloqueado por control antirrobots)",
+      "reviewed": "Leídas en las imágenes que pegó la familia; Gaceta de Madrid de 19-06-1908, escalafón del Cuerpo de Vigilancia, fila 119.",
+      "finding": "Boda de Julio Brioso Pérez, natural de Tardobispo, y Juana Lafuente Casbas, natural de Huesca, en San Jerónimo el Real de Madrid, sin fecha; padres y hermanos de Juana según su nieto. Manuel Lafuente Tresaco, nacido el 22-02-1855 en la provincia de Huesca, destinado en Huesca en 1908.",
+      "people": [
+        "julio-brioso-perez",
+        "juana-lafuente-casbas",
+        "juan-manuel-brioso-lafuente"
+      ],
+      "status": "Aplicado como relato del nieto. Juana sigue sin mostrarse en la web."
     }
   ]
 }

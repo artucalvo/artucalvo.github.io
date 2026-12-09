@@ -31118,13 +31118,16 @@
       },
       "marriages": [
         {
-          "spouse": "juana-lafuente-casbas"
+          "spouse": "juana-lafuente-casbas",
+          "place": "Madrid",
+          "note": "En la iglesia de San Jerónimo el Real, según su nieto; no se conoce la fecha."
         }
       ],
       "observations": [
         "El Boletín Oficial del Estado del 3 de diciembre de 1939 concede una pensión a «D. Julio Brioso Pérez y doña Juana Lafuente Casbac», padres del soldado de Infantería Juan Manuel Brioso Lafuente, y los da por residentes en Tardobispo: https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7",
         "El Boletín Oficial del Estado del 24 de septiembre de 1944 los vuelve a nombrar como padres del soldado Juan Manuel Brioso Lafuente, del regimiento de Infantería n.º 18, y los da por residentes en Huesca; escribe el segundo apellido de ella «Casbas» o «Cabas», con una letra borrosa: https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
-        "En 1959, vecino de Huesca, pidió que los restos de su hijo Juan Manuel, enterrado en Teruel, se trasladaran al Valle de los Caídos; consta la solicitud, no que se hiciera el traslado (Archivo Histórico Provincial de Teruel, ES/AHPTE - GC/000335/0091): https://dara.aragon.es/opac/app/item?i=1158463"
+        "En 1959, vecino de Huesca, pidió que los restos de su hijo Juan Manuel, enterrado en Teruel, se trasladaran al Valle de los Caídos; consta la solicitud, no que se hiciera el traslado (Archivo Histórico Provincial de Teruel, ES/AHPTE - GC/000335/0091): https://dara.aragon.es/opac/app/item?i=1158463",
+        "Su nieto escribe en «El Diario de Huesca. 125 años después» (2000) que se casó en la iglesia de San Jerónimo el Real de Madrid, sin dar la fecha, con Juana Lafuente Casbas, natural de Huesca, y que después volvieron a Huesca: https://studylib.es/doc/8491656/el-diario-de-huesca.-125-a%C3%B1os-despu%C3%A9s"
       ]
     },
     {
@@ -31141,8 +31144,13 @@
         }
       ],
       "observations": [
-        "Mujer de Julio Brioso Pérez y madre de Juan Manuel Brioso Lafuente. El Boletín Oficial del Estado escribe su segundo apellido «Casbac» (1939) y «Casbas» o «Cabas» (1944): https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7 https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4"
-      ]
+        "Mujer de Julio Brioso Pérez y madre de Juan Manuel Brioso Lafuente. El Boletín Oficial del Estado escribe su segundo apellido «Casbac» (1939) y «Casbas» o «Cabas» (1944): https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7 https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
+        "Según su nieto, en «El Diario de Huesca. 125 años después» (2000), era hija de Manuel Lafuente y Tresaco, de Bolea, escribiente del Gobierno Civil de Huesca, policía, músico e instructor de la banda del Batallón Infantil, y de María Casbas y Aquilué, hermana del sacerdote Bienvenido Casbas y Aquilué; sus hermanos fueron Hilaria, casada en Logroño con Salvador Perales, y Martín, sastre, casado en Madrid con Fermina Moreno. Es su relato, no una partida de filiación: https://studylib.es/doc/8491656/el-diario-de-huesca.-125-a%C3%B1os-despu%C3%A9s",
+        "El escalafón del Cuerpo de Vigilancia de 1908 recoge a Manuel Lafuente Tresaco, nacido el 22 de febrero de 1855 en la provincia de Huesca y destinado en Huesca: https://www.boe.es/gazeta/dias/1908/06/19/pdfs/GMD-1908-171.pdf#page=6"
+      ],
+      "birth": {
+        "place": "Huesca"
+      }
     },
     {
       "id": "juan-manuel-brioso-lafuente",
@@ -31155,7 +31163,7 @@
       "father": "julio-brioso-perez",
       "mother": "juana-lafuente-casbas",
       "observations": [
-        "Hijo de Julio Brioso Pérez y de Juana Lafuente Casbas. Soldado de Infantería, del regimiento n.º 18, en la Guerra Civil. Desde el 1 de enero de 1939 sus padres cobraban una pensión como padres suyos: https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7 https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
+        "Hijo de Julio Brioso Pérez y de Juana Lafuente Casbas, natural de Huesca, que se casaron en San Jerónimo el Real de Madrid. Soldado de Infantería, del regimiento n.º 18, en la Guerra Civil. Desde el 1 de enero de 1939 sus padres cobraban una pensión como padres suyos: https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7 https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
         "En 1959 estaba enterrado en Teruel, cuando su padre pidió que sus restos se trasladaran al Valle de los Caídos: https://dara.aragon.es/opac/app/item?i=1158463"
       ]
     },
