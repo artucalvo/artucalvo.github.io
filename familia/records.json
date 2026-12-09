@@ -2723,6 +2723,49 @@
       ]
     },
     {
+      "id": "petra-hijo-de-julian-piorno-vega",
+      "name": "Petra Piorno Tuda",
+      "givenNames": "Petra",
+      "surnames": [
+        "Piorno",
+        "Tuda"
+      ],
+      "father": "julian-piorno-vega",
+      "mother": "tomasa-tuda-feltrero",
+      "observations": [
+        "Su perfil en el Árbol Familiar de FamilySearch la da por hija de Julián Piorno y Tomasa Tuda y casada con Santos Alonso: https://www.familysearch.org/ark:/61903/4:1:P4YB-HYV"
+      ]
+    },
+    {
+      "id": "vicente-hijo-de-julian-piorno-vega",
+      "name": "Vicente Piorno Tuda",
+      "givenNames": "Vicente",
+      "surnames": [
+        "Piorno",
+        "Tuda"
+      ],
+      "father": "julian-piorno-vega",
+      "mother": "tomasa-tuda-feltrero",
+      "birth": {
+        "date": "1834",
+        "place": "Malillos"
+      },
+      "death": {
+        "date": "1897-01-08",
+        "place": "Lorca"
+      },
+      "marriages": [
+        {
+          "date": "1864-07-30",
+          "place": "Murcia",
+          "note": "Con Josefa Herrera Oliva."
+        }
+      ],
+      "observations": [
+        "El Árbol Familiar de FamilySearch lo da por hijo de Julián Piorno y Tomasa Tuda, nacido en Malillos en 1834, casado en Murcia el 30 de julio de 1864 con Josefa Herrera Oliva y muerto en Lorca el 8 de enero de 1897; no se han consultado las partidas: https://www.familysearch.org/ark:/61903/4:1:GF2G-M4R"
+      ]
+    },
+    {
       "id": "vicenta-santiago-sastre",
       "name": "Vicenta Santiago Sastre",
       "givenNames": "Vicenta",
@@ -5060,7 +5103,7 @@
         "Probablemente es él el Pedro Calvo, labrador y vecino de Villalazán, que siguió un pleito ante la Real Chancillería de Valladolid contra Juan y Manuel Chico, vecinos de Zamora; en 1753 se pidió que el escribano de cámara devolviese el rollo de ese pleito: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12733707",
         "El Catastro de Ensenada recoge su declaración del 20 de julio de 1751 (el año parece escrito 1750) como vecino de Villalazán y labrador: dice tener 34 años y vivir con su mujer, María Salvador, de 30, sus hijos Bernardo (12), José (5) y una hija de un año cuyo nombre no da, con ocho criados de labranza y pastoreo y dos criadas. Tiene casa en la calle de la Iglesia, bodega, panera y palomar. Firma de su mano: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-X9LR-X",
         "Las respuestas generales del Catastro de Ensenada de Villalazán (21 de septiembre de 1751) lo nombran entre los asociados que responden al interrogatorio, como dueño de uno de los dos palomares del lugar, con 60 reales de utilidad al año, y de 610 ovejas y 200 corderos que pastan y se esquilman en la dehesa de San Martín de las Olivas: https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=3007&pageNum=1",
-        "En 1751 declara también para el Catastro de Ensenada, como vecino de Villalazán, las posesiones que tiene en Venialbo (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JCB"
+        "En 1751 declara también para el Catastro de Ensenada, como vecino de Villalazán, las posesiones que tiene en Venialbo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JCB"
       ],
       "baptism": {
         "date": "1716-11-28",
@@ -6782,7 +6825,8 @@
         "transcription": "Joaquina Ronzero.\n\nEn el día nueve del mes de febrero del año de mil ochocientos y catorce, yo el Infrascripto Cura Párroco del lugar de Tardobispo y sus anejos enterré en su Yglesia a Joaquina Ronzero, muger y conjunta de Juan Pérez, la que murió en el día antecedente; recivió los Santos Sacramentos de Penitencia y Extrema unción, y no el de la Eucharistía pr no haverlo permitido la enfermedad; no hizo testamento; dejó pr sus herederos a sus hijos Francisco, Manuel, Josefa, María y Lorenzo Pérez, y a los hijos de Miguel Pérez; se hizieron por su alma los tres officios de intierro, honrras y cabo de año, y para que conste lo firmo ut supra. Dn Manuel Sebillano Calbo."
       },
       "observations": [
-        "La partida de entierro dice que no hizo testamento y nombra herederos a sus hijos Francisco, Manuel, Josefa, María y Lorenzo Pérez y a los hijos de Miguel Pérez."
+        "La partida de entierro dice que no hizo testamento y nombra herederos a sus hijos Francisco, Manuel, Josefa, María y Lorenzo Pérez y a los hijos de Miguel Pérez.",
+        "Es probablemente la hija de 3 años, sin nombre, de la declaración que su padre, Lorenzo Roncero, hizo para el Catastro de Ensenada en Tardobispo el 26 de junio de 1751: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-6972-7"
       ]
     },
     {
@@ -7739,7 +7783,7 @@
         "La partida de entierro dice que hizo testamento.",
         "En 1754, ya viuda de Pedro Salvador y vecina de Sanzoles, pleiteó ante la Real Chancillería de Valladolid con Juan Álvarez Macías de Olmedo, regidor perpetuo de Zamora y dueño del despoblado de Santa María del Valle, porque se había apropiado de una tierra suya en ese despoblado, en el pago de Cascajares; en octubre de 1755 la Chancillería le expidió una ejecutoria, probablemente la de ese pleito: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12715366 https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5823223",
         "El árbol «delafuma» de Geneanet, cuya persona de referencia desciende de Pedro Salvador, lo da por nacido en Sanzoles y casado hacia 1720 con María Terrón, con cuatro hijas: Isabel (1716), Antonia (1716), Isabel (1718) y Catalina. No incluye a María, la antepasada nacida en 1720, ni da los padres de ninguno de los dos: https://gw.geneanet.org/delafuma?lang=en&n=salvador&p=pedro",
-        "Probablemente es ella la María Terrón, vecina de Sanzoles, que declara para el Catastro de Ensenada (1751) los bienes que posee en Venialbo; la declaración no dice si es viuda ni nombra parientes (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JHG"
+        "Probablemente es ella la María Terrón, vecina de Sanzoles, que declara para el Catastro de Ensenada (1751) los bienes que posee en Venialbo; la declaración no dice si es viuda ni nombra parientes: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JHG"
       ]
     },
     {
@@ -10616,7 +10660,7 @@
       "observations": [
         "La partida de matrimonio de su hija Francisca (01-12-1787) lo da por difunto.",
         "La partida de confirmación dice que lo confirmó el obispo de Zamora, don Isidro Alfonso Cavanillas, el 26 de agosto de 1759, en la parroquia de San Vicente de Zamora; lo llama hijo de Juan Martín y de Jerónima Martín, vecinos de Pontejos.",
-        "Figura, con 7 años, en la declaración que su madre, Jerónima Martín, viuda, hizo para el Catastro de Ensenada en Pontejos el 22 de mayo de 1751, junto a dos hermanas de 4 años y de dos y medio; su madre declara también, como su curadora, los bienes que él poseía (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39T-J"
+        "Figura, con 7 años, en la declaración que su madre, Jerónima Martín, viuda, hizo para el Catastro de Ensenada en Pontejos el 22 de mayo de 1751, junto a dos hermanas de 4 años y de dos y medio; su madre declara también, como su curadora, los bienes que él poseía: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39T-J"
       ]
     },
     {
@@ -10746,7 +10790,7 @@
       "father": "juan-martin-bambon",
       "mother": "jeronima-martin-rodriguez",
       "observations": [
-        "Es probablemente la hija de 4 años, sin nombre, de la declaración que su madre, Jerónima Martín, viuda, hizo para el Catastro de Ensenada en Pontejos el 22 de mayo de 1751; el 13 de mayo su madre había declarado, como su curadora, los bienes de «María Martín, menor de edad» (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3DJ-N"
+        "Es probablemente la hija de 4 años, sin nombre, de la declaración que su madre, Jerónima Martín, viuda, hizo para el Catastro de Ensenada en Pontejos el 22 de mayo de 1751; el 13 de mayo su madre había declarado, como su curadora, los bienes de «María Martín, menor de edad»: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3DJ-N"
       ]
     },
     {
@@ -10763,7 +10807,7 @@
       "father": "juan-martin-bambon",
       "mother": "jeronima-martin-rodriguez",
       "observations": [
-        "El 14 de mayo de 1751 su madre, Jerónima Martín, declara para el Catastro de Ensenada en Pontejos, como su curadora, los bienes de «Juana Martín, menor de edad». En su propia declaración, del 22 de mayo, Jerónima cuenta entre sus hijos dos niñas sin nombre, de 4 años y de dos y medio (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3D6-R"
+        "El 14 de mayo de 1751 su madre, Jerónima Martín, declara para el Catastro de Ensenada en Pontejos, como su curadora, los bienes de «Juana Martín, menor de edad». En su propia declaración, del 22 de mayo, Jerónima cuenta entre sus hijos dos niñas sin nombre, de 4 años y de dos y medio: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3D6-R"
       ]
     },
     {
@@ -11973,7 +12017,8 @@
         "transcription": "Michaela Pérez. Cumplido.\n\nEn el día diez y siete del mes de febrero del año de mil ochocientos y quince, yo el Infrascripto Cura Párroco del lugar de Tardobispo y sus anejos enterré en su Yglesia a Michaela Pérez, muger y conjunta de Lorenzo Ronzero, la que murió en el día antecedente; recivió los Santos Sacramentos de Penitencia, Eucharistía y Extremaunción; hizo testamento ante Manuel Pérez, fiel de fechos de este lugar, en el que dexa por su alma un novenario de Misas cantadas con officio, y para esto y su Intierro y otras cosas dexó mil reales; dexó por sus herederos a sus hijos Juan y Josef Ronzero y a Theresa Ronzero y a los hijos de sus hijas Gerónima y Francisca Ronzero; y su edad setenta y siete años, y para que conste lo firmo ut supra. Dn Manuel Sebillano Calbo."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento ante Manuel Pérez, fiel de fechos, y dejó por herederos a sus hijos Juan, José y Teresa Roncero y a los hijos de sus hijas Jerónima y Francisca Roncero."
+        "La partida de entierro dice que hizo testamento ante Manuel Pérez, fiel de fechos, y dejó por herederos a sus hijos Juan, José y Teresa Roncero y a los hijos de sus hijas Jerónima y Francisca Roncero.",
+        "Es probablemente la hija de 13 años, sin nombre, de la declaración que su padre, Juan Pérez, hizo para el Catastro de Ensenada en Tardobispo el 20 de junio de 1751: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-6998-Q"
       ]
     },
     {
@@ -16407,7 +16452,7 @@
       ],
       "observations": [
         "La partida de bautismo de su nieto Lucas Esteban (25-10-1757) la llama Sabina de las Eras, natural de Tudera y ya difunta.",
-        "Podría ser ella la Sabina de las Heras, viuda de 70 años, que declara para el Catastro de Ensenada en Tudera el 23 de octubre de 1751, con un hijo, José Manzano, de 30. El apellido del hijo obligaría a suponer un segundo matrimonio después de nacer Catalina en 1720; también puede ser otra mujer del mismo nombre (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-7SLV-N"
+        "Podría ser ella la Sabina de las Heras, viuda de 70 años, que declara para el Catastro de Ensenada en Tudera el 23 de octubre de 1751, con un hijo, José Manzano, de 30. El apellido del hijo obligaría a suponer un segundo matrimonio después de nacer Catalina en 1720; también puede ser otra mujer del mismo nombre: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-7SLV-N"
       ]
     },
     {
@@ -18208,7 +18253,15 @@
         "transcription": "Alonso Pozo.\n\nEl día treinta de Abril del año de mil setecientos y sesenta y ocho, yo el infraescrito Dn Antonio Montesinos, Theniente Cura en el lugar de Fadón, di sepultura eclesiástica en la yglesia de dicho lugar a Alonso Pozo, conjunta persona de María Pérez, vecinos de dicho lugar; recivió los Santos Sacramentos, hizo testamento y dejó su nobenario, y la Misa de Ánima, y otra al Ángel de la Guarda, y por ofrendadera a su muger, y por testamentarios a Francisco Frosco y su muger, y por herederos de sus vienes a su muger e hijos, y para que conste lo firmo ut supra. Antonio Montesinos."
       },
       "observations": [
-        "La partida de entierro dice que hizo testamento; dejó por ofrendadera a su mujer, María Pérez, por testamentarios a Francisco Frosco y a su mujer, y por herederos a su mujer e hijos."
+        "La partida de entierro dice que hizo testamento; dejó por ofrendadera a su mujer, María Pérez, por testamentarios a Francisco Frosco y a su mujer, y por herederos a su mujer e hijos.",
+        "Probablemente es él el «Alonso Pozo», labrador, que figura en los asientos de seglares del Catastro de Ensenada de Fadón (libro de 1751-1752, f. 16v-18): una casa en que vive, tres tierras cercadas, una vaca de labranza y dos marranas, y paga un censo de cuatro reales al año a un cabildo de Zamora. Es el único Alonso Pozo del lugar y no figura ninguna viuda de ese nombre, por lo que podría ser también su padre, si aún vivía; su declaración original, la sexta del libro (f. 13-14), está tan desvaída en el microfilme que no se lee el nombre ni la familia (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V75H). El asiento: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V9PQ"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1751",
+          "note": "Catastro de Ensenada de Fadón, asientos de seglares."
+        }
       ]
     },
     {
@@ -23101,7 +23154,8 @@
         }
       ],
       "observations": [
-        "Su perfil en el Árbol Familiar de FamilySearch la da por casada con Martín Andrés y madre de Mariana, Ana e Inés Andrés Luengo: https://www.familysearch.org/ark:/61903/4:1:L5LK-R3L"
+        "Su perfil en el Árbol Familiar de FamilySearch la da por casada con Martín Andrés y madre de Mariana, Ana e Inés Andrés Luengo: https://www.familysearch.org/ark:/61903/4:1:L5LK-R3L",
+        "Podría ser la misma mujer que Catalina Luengo, mujer de Juan Ortizo, madre de Martín Ortizo (1670) y muerta en Abelón en 1707, si enviudó de Martín Andrés y volvió a casarse; no hay en línea una partida de matrimonio que lo resuelva, y por eso se mantienen como dos personas."
       ]
     },
     {
@@ -28061,7 +28115,7 @@
         "El Catastro de Ensenada recoge su declaración del 25 de junio de 1751 en Morales del Vino: dice tener 74 años y vivir con su mujer, Inés Brioso, de 77, cinco jóvenes de apellido Martín Marqués, de entre 13 y 20 años (entre ellos Bernardo, 19, Inés, 15, Esteban, 14, y Alonso, 13), y doce criados: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-G3M4-R",
         "El Catastro de Ensenada recoge además la declaración que firmó en Morales el 22 de agosto de 1751 un Luis Martín Nieto, vecino de Morales, como arrendatario de la dehesa de Llamas de Ayuso, por la que pagaba 4.500 reales al año para pasto de sus ganados y labor: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-R927-7",
         "Las respuestas generales del Catastro de Ensenada de Morales del Vino (5 de agosto de 1751) le cuentan 54 carneros, 71 borregos, 526 ovejas y 263 corderos, dos burros garañones y un caballo padre, y lo nombran como labrador que arrienda diezmos, con 500 reales de lucro (transcripción sin comprobar en la imagen): https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=4&opcionV=3&orden=0&loc=6968&pageNum=1",
-        "En mayo de 1751 declara también para el Catastro de Ensenada, como «Luis Martín, vecino de el lugar de Morales, labrador», las posesiones que tiene en Pontejos; firma «Luis Martín Nieto» (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3SC-H"
+        "En mayo de 1751 declara también para el Catastro de Ensenada, como «Luis Martín, vecino del lugar de Morales, labrador», las posesiones que tiene en Pontejos; la declaración está fechada en Morales el 19 de mayo y la firma él mismo: «Luis Martín Nieto»: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3SC-H"
       ],
       "baptism": {
         "date": "1676-11",
@@ -28219,7 +28273,7 @@
       "mother": "ana-ma-bambon",
       "observations": [
         "La partida de matrimonio de su hijo Vicente (24-04-1765) lo da por difunto.",
-        "Había muerto antes del 13 de mayo de 1751: en el Catastro de Ensenada de Pontejos su mujer, Jerónima Martín, declara como viuda, con sus hijos Vicente, de 7 años, y dos niñas, y como curadora de los menores Vicente, María y Juana Martín; las declaraciones no nombran al difunto (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-KSY4-D"
+        "Había muerto antes del 13 de mayo de 1751: en el Catastro de Ensenada de Pontejos su mujer, Jerónima Martín, declara como viuda, con sus hijos Vicente, de 7 años, y dos niñas, y como curadora de los menores Vicente, María y Juana Martín; las declaraciones no nombran al difunto: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-KSY4-D"
       ],
       "baptism": {
         "date": "1697-09-08",
@@ -28243,8 +28297,8 @@
       "mother": "maria-rodriguez-madre-de-jeronima-martin-rodriguez",
       "observations": [
         "La partida de matrimonio de su hijo Vicente (24-04-1765) la da por difunta.",
-        "El Catastro de Ensenada recoge su declaración del 22 de mayo de 1751 como viuda y vecina de Pontejos, labradora: dice tener 30 años y vivir con sus hijos Vicente, de 7, y dos hijas, cuyos nombres no da, de 4 años y de dos y medio, y cuatro criados: Pedro Carballes, mozo de labranza (36), Isabel Martín (20), Francisco Martín (18) y Juan Martín, yeguero (12). No sabe firmar y firma a su ruego Francisco Vicente (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39W-V",
-        "Los días 13 y 14 de mayo de 1751 declara también para el Catastro de Ensenada, como vecina de Pontejos y curadora, los bienes de los menores María, Juana y Vicente Martín; esas declaraciones no nombran a sus padres (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3D6-R",
+        "El Catastro de Ensenada recoge su declaración del 22 de mayo de 1751 como viuda y vecina de Pontejos, labradora: dice tener 30 años y vivir con sus hijos Vicente, de 7, y dos hijas, cuyos nombres no da, de 4 años y de dos y medio, y cuatro criados: Pedro Carballes, mozo de labranza (36), Isabel Martín (20), Francisco Martín (18) y Juan Martín, yeguero (12). No sabe firmar y firma a su ruego Francisco Vicente: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39W-V",
+        "Los días 13 y 14 de mayo de 1751 declara también para el Catastro de Ensenada, como vecina de Pontejos y curadora, los bienes de los menores María, Juana y Vicente Martín; esas declaraciones no nombran a sus padres: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3D6-R",
         "Viuda de Juan Martín Bambón, casó en segundas nupcias con Santiago Valladolid, viudo de Francisca Carbajal: la ejecutoria de 14 de noviembre de 1778 llama a su segunda mujer Gerónima Martín, viuda y madre de Vicente, María y Juana Martín, y le da tres hijos con ella, José y Blas, que murieron niños después que su madre, y Francisca Valladolid Martín. La familia aceptó la identificación el 9 de diciembre de 2026, porque en 1751 la Jerónima Martín viuda de Pontejos era curadora de esos mismos tres hijos: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
       ],
       "occupations": [
@@ -29079,7 +29133,10 @@
         "date": "1707-06-06",
         "note": "Fue enterrada en la iglesia parroquial de Abelón; no se indica la fecha del entierro.",
         "transcription": "en seis de junio deste presente año de mil setecientos y siete murio Cathalina Luengo muger de Juan ortijo auiendo Recibido los santos Sacramentos hizo testamento berbal ante mi el infra [ilegible] cura tte y dio poder a su marido estando presentes la mayor parte del lugar y dixo tomaba por su alma [ilegible] ducados y que dellos [ilegible] los derechos [ilegible] y unas mandas de [ilegible] de quatro belas a diferentes Santuarios [ilegible] en la yglesia parroquial deste lugar de Abelon en la capilla ultima junto a la tribuna al lado de la epistola y para que conste lo firme como cura tte en dicho dia mes y año dichos"
-      }
+      },
+      "observations": [
+        "Podría ser la misma mujer que Catalina Luengo, mujer de Martín Andrés y madre de Inés Andrés (1659), si enviudó y volvió a casarse con Juan Ortizo; no hay en línea una partida de matrimonio que lo resuelva, y por eso se mantienen como dos personas."
+      ]
     },
     {
       "id": "juan-de-luelmo-padre-de-jeronimo",
@@ -29982,7 +30039,7 @@
       ],
       "observations": [
         "Pasó de Arrasate a Villardeciervos.",
-        "En los asientos de seglares del Catastro de Ensenada de Villardeciervos (libro 2, f. 905v) figura como sangrador «de el estado noble»; las respuestas generales le habían calculado por su oficio una utilidad de 440 reales de vellón al año. El asiento no nombra a su padre (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-M3P4-5"
+        "En los asientos de seglares del Catastro de Ensenada de Villardeciervos (libro 2: el asiento empieza en el f. 905v y la nota de su oficio está en el f. 914) figura como sangrador «de el estado noble»; las respuestas generales le habían calculado por su oficio una utilidad de 440 reales de vellón al año. El asiento no nombra a su padre: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-M3P4-5"
       ],
       "birth": {
         "date": "1721-01-20",
@@ -30088,7 +30145,7 @@
       "observations": [
         "Sus hermanos María Bautista (1673), Andrés (1675), Úrsula (1678), María Magdalena (1681), Juan (1684) y Teresa (1696) fueron bautizados en Arrasate.",
         "En 1723 vivía en Villardeciervos, donde fue bautizada su hija Pascuala.",
-        "En los asientos de seglares del Catastro de Ensenada de Villardeciervos (libro 1, f. 726v) figura como cirujano «del estado Noble»; las respuestas generales le habían calculado por su oficio una utilidad de 770 reales de vellón al año (transcripción sin comprobar en la imagen): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6STH-X"
+        "En los asientos de seglares del Catastro de Ensenada de Villardeciervos (libro 1, f. 726v) figura como cirujano «del estado Noble»; las respuestas generales le habían calculado por su oficio una utilidad de 770 reales de vellón al año: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6STH-X"
       ],
       "siblings": [
         "maria-bautista-unzueta-hermano-de-christobal-unzueta-zabarte",

@@ -72,6 +72,56 @@
       "reviewed": "Pontejos (Sig. 1067, ítem 6, imágenes 398-732): sin índice original; inventario de los 170 encabezados en orden físico, vecinos y forasteros de Zamora, Arcenillas, Moraleja, Casaseca de las Chanas, Cazurra y Morales.",
       "finding": "Declara Gerónima Martín, viuda y vecina de Pontejos, labradora (f. 34r), y también como curadora de los menores Juana, Vicente y María Martín (f. 81r-84r): por nombres y lugar, la viuda de Juan Martín Bambón con sus hijos Vicente (1744) y María (1746), y una hija Juana que el árbol no tiene. No figuran Juan Martín Bambón ni sus padres. Forasteros de Morales con el nombre de antepasados: Luis Martín, labrador (f. 172r), Juan Brioso (f. 237r) y Manuel Pérez (f. 241r). Transcritas las siete: Gerónima, de 30 años, viuda, con Vicente (7) y dos niñas (4 y 2 y medio); Luis Martín firma «Luis Martín Nieto»; Juan Brioso y Manuel Pérez sin más datos.",
       "status": "Completo para Pontejos."
+    },
+    {
+      "service": "FamilySearch (Árbol Familiar, registros, texto completo, catálogo) y PARES",
+      "query": {
+        "people": [
+          "domingo-de-la-cuesta",
+          "maria-ferreras",
+          "lorenzo-cuesta-herrero"
+        ],
+        "place": "Cional (Villardeciervos, Zamora)",
+        "date": "2026-12-09"
+      },
+      "reviewed": "Domingo Cuesta con María Ferreras, Lorenzo Cuesta con María Unzueta, apellidos Cuesta Ferreras, Cuesta Unzueta y Cuesta Herrero, y el lugar Cional/Zional en el texto completo; en PARES, «Cional», «Cuesta Cional», «Ferreras Cional», «Villardeciervos» (79 resultados) y «Villardeciervos Cuesta». Varias búsquedas combinadas de PARES dieron error y quedan sin hacer.",
+      "finding": "Nada sobre la pareja ni sobre su hijo. Las pruebas de nobleza de Alonso Santiago Cid (Genealogías de León, rollo 007955417) citan libros parroquiales propios de Cional desde finales del siglo XVII, que no están en línea. En el Catastro de 1752 de Mombuey (rollo 008220588) aparecen tierras de Pedro, Juan y Miguel Ferreras junto al camino de Cional, sin relación demostrable. El Catastro de Cional no se ha leído: sin los nombres de la generación anterior no serviría.",
+      "status": "Sin resultado"
+    },
+    {
+      "service": "Catálogo de FamilySearch, Catastro de Ensenada (cartelas de los libros)",
+      "query": {
+        "villages": [
+          "Toro",
+          "Zamora",
+          "Villalpando",
+          "Pereruela",
+          "Muga de Alba",
+          "Fadón",
+          "Morales de Toro"
+        ],
+        "date": "2026-12-09"
+      },
+      "reviewed": "Localización de los libros de seglares para nuevos encargos de transcripción.",
+      "finding": "Toro: no se conservan declaraciones; hay un libro personal de familias (Sig. 1211, rollo 008224178, imágenes 1798-2141). Zamora: declaraciones de seglares en tres tomos (Sig. 1762-1764, rollos 008187147 y 008187148) con un índice general por oficios (008187147, imágenes 1651-1665). Villalpando: memoriales del estado seglar (Sig. D-22, rollo 008187182, imágenes 131-1105, abecedario en 133-134). Pereruela: solo asientos de seglares (Sig. 1029, rollo 008034273, imágenes 1858-2306). Muga de Alba: declaraciones de seglares (Sig. 920, rollo 008034592, imágenes 2236-2837, índice en 2238). Fadón: declaraciones de seglares (Sig. 469, rollo 008220257, ítem 6, antes de la imagen 831). Morales de Toro: FamilySearch no tiene libro del Catastro.",
+      "status": "Encargos del paso 1 preparados el 9-12-2026"
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada (índice primero: transcripción de la familia; lectura de las imágenes)",
+      "query": {
+        "films": [
+          "008220257",
+          "008034592"
+        ],
+        "villages": [
+          "Fadón",
+          "Muga de Alba"
+        ],
+        "date": "2026-12-09"
+      },
+      "reviewed": "Fadón: declaraciones de seglares (Sig. 469, imágenes 641-830), sin índice; 61 encabezamientos, unos 25 ilegibles por la tinta desvaída; asientos de seglares (Sig. 470, imágenes 835-1021) y su lista final de vecinos (imagen 1022-1023). Muga de Alba: declaraciones de seglares (Sig. 920, imágenes 2236-2836), índice de 78 declarantes (imágenes 2238-2240) y declaración n.º 8, de Pedro Peña.",
+      "finding": "Fadón: un solo «Alonso Pozo», labrador, sexto vecino de la lista; ninguna Ana Gonzalo ni viuda de Alonso Pozo. Su declaración (f. 13-14, imágenes 667-669) no se lee ni con dos lecturas independientes. Muga de Alba: el Pedro Peña del n.º 8 tiene 31 años, con su mujer Ysabel Carbajo (35) y sus hijos Antonio (5) e Ysabel (11 a 13), Muga, 24 de agosto de 1751: no es el antepasado, nacido en 1678; Teresa Domínguez no está entre las viudas del índice.",
+      "status": "Fadón aplicado como «probablemente» en Alonso Pozo; Muga de Alba sin cambios"
     }
   ],
   "applied": [
@@ -217,6 +267,75 @@
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RXF9",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-R85S"
       ]
+    },
+    {
+      "people": [
+        "catalina-luengo-madre-de-ines-andres",
+        "catalina-luengo-madre-de-martin-ortizo"
+      ],
+      "finding": "Decisión de la familia (09-12-2026): se mantienen como dos personas, cada una con una nota de que podría ser la misma mujer, viuda de Martín Andrés y casada después con Juan Ortizo.",
+      "urls": []
+    },
+    {
+      "people": [
+        "joaquina-roncero-hernandez",
+        "micaela-perez"
+      ],
+      "finding": "Decisión de la familia (09-12-2026): se anota en sus fichas que son probablemente las hijas sin nombre de 3 y 13 años de las declaraciones de sus padres en el Catastro de Tardobispo (26 y 20 de junio de 1751), como se hizo con María Martín en Pontejos.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-6972-7",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-6998-Q"
+      ]
+    },
+    {
+      "people": [
+        "petra-hijo-de-julian-piorno-vega",
+        "vicente-hijo-de-julian-piorno-vega"
+      ],
+      "finding": "Hermanos de Salvador Piorno Tuda hallados en el Árbol Familiar de FamilySearch el 13-11-2026 y no documentados hasta ahora; se añaden solo con los datos del hallazgo, sin consultar las partidas.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/4:1:P4YB-HYV",
+        "https://www.familysearch.org/ark:/61903/4:1:GF2G-M4R"
+      ]
+    },
+    {
+      "people": [
+        "jeronima-martin-rodriguez",
+        "juan-martin-bambon",
+        "vicente-martin",
+        "maria-martin",
+        "juana-hijo-de-juan-martin-bambon",
+        "luis-martin",
+        "pedro-calvo-perez",
+        "maria-terron",
+        "sabina-santiago",
+        "christobal-unzueta-zabarte",
+        "francisco-antonio-unzueta-ormacho"
+      ],
+      "finding": "9 de diciembre de 2026. Cotejo en las imágenes de FamilySearch de las doce observaciones marcadas «transcripción sin comprobar en la imagen» (Pontejos: Jerónima Martín, Juan Martín Bambón, Vicente, María y Juana Martín, Luis Martín Nieto; Venialbo: Pedro Calvo, María Terrón; Tudera: Sabina de las Heras; Villardeciervos: Christobal y Francisco Antonio Unzueta). Todas se confirman y se retira la advertencia. Precisiones: la nota del oficio de Francisco Antonio Unzueta está en el f. 914 del libro 2 (el asiento empieza en el f. 905v); Luis Martín dice «vecino del lugar de Morales» y fecha su declaración en Morales el 19 de mayo de 1751; la declaración de María Martín (13 de mayo) la firma otro testigo, quizá Juan Francisco del Pozo; en la de Jerónima, el criado Francisco Martín es «Rebezero». También se confirma la lectura del asiento de Antonio Bouillo (libro 1, f. 166, estado llano, jornalero), que sigue como pista porque solo coinciden el nombre y el lugar. Las siete observaciones de las respuestas generales de PARES conservan la advertencia, por decisión de la familia.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39W-V",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3DJ-N",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3D6-R",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K39T-J",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3SC-H",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JCB",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV2-1JHG",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-7SLV-N",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6STH-X",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-M3P4-5",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-6STY-C"
+      ]
+    },
+    {
+      "people": [
+        "alonso-pozo"
+      ],
+      "finding": "9 de diciembre de 2026. Fadón, asientos de seglares (f. 16v-18, imágenes 860-863), leído en la imagen por dos lectores: «Alonzo Poza[?] Labrador», casa, tres tierras cercadas, una vaca de labranza, dos marranas, censo de 4 reales a un cabildo de Zamora; en la lista final, «La de Alonso Pozo». Se añade como «probablemente» y como labrador en 1751.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V9PQ",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V4G6"
+      ]
     }
   ],
   "leads": [
@@ -286,6 +405,52 @@
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-KSYT-R",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVG-K3SL-G"
       ]
+    },
+    {
+      "people": [
+        "maria-hijo-de-josefa-rabanal-ibanez"
+      ],
+      "finding": "El Árbol Familiar de FamilySearch tiene una María Dolores de las Heras Rabanal casada en Tardobispo el 25-11-1891 con José Esteban García; no se sabe si es María de las Mercedes (1859) u otra hermana. La familia no lo sabe (09-12-2026).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/4:1:GPBD-ZVQ"
+      ]
+    },
+    {
+      "people": [
+        "pedro-pena",
+        "teresa-dominguez",
+        "maria-de-la-pena"
+      ],
+      "finding": "En el Catastro de Ensenada de Muga de Alba (24-08-1751) declara un Pedro Peña de 31 años, labrador, casado con Ysabel Carbajo, de 35, con sus hijos Antonio (5) e Ysabel. Podría ser hijo de Pedro Peña y Teresa Domínguez (casados en 1713) y hermano de María, pero nada lo dice. Ni Pedro Peña el mayor ni Teresa Domínguez declaran en 1751: probablemente habían muerto. El índice tiene además unos menores «Anjel, Antonio, Ana y María Peña» (n.º 40) y una viuda Ysabel María Peña (n.º 22).",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RS4M-Y"
+      ]
+    }
+  ],
+  "closedByDecision": [
+    {
+      "topic": "Indicios sobre los Unzueta antiguos y los reyes de Navarra (pedido el 05-12-2026)",
+      "decision": "La familia lo deja (09-12-2026)."
+    },
+    {
+      "topic": "Solicitud al Archivo Diocesano de Astorga por la partida de Domingo Martínez (Sever)",
+      "decision": "La familia lo deja (09-12-2026); queda fuera de la investigación en línea."
+    },
+    {
+      "topic": "Nicanor Calvo Piorno, ausente del padrón de Badalona de 1921",
+      "decision": "Se cierra sin explicación (09-12-2026)."
+    },
+    {
+      "topic": "Dos relecturas complementarias de MyHeritage (Catalina de la Calle, Martín Herrero)",
+      "decision": "Se dejan sin hacer (09-12-2026)."
+    },
+    {
+      "topic": "María Dolores de las Heras Rabanal (FamilySearch GPBD-ZVQ, casada en Tardobispo el 25-11-1891 con José Esteban García) frente a María de las Mercedes de las Heras Rabanal (1859)",
+      "decision": "La familia no lo sabe (09-12-2026); queda como pista, sin cambios en el árbol."
+    },
+    {
+      "topic": "Siete observaciones de las respuestas generales de PARES marcadas «transcripción sin comprobar en la imagen»",
+      "decision": "La marca se mantiene: el visor de PARES no es legible para la comprobación automática."
     }
   ]
 }

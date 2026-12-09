@@ -8,8 +8,8 @@
     "remainingPeople": 0,
     "matchedPeople": 4,
     "recheckedPeople": 18,
-    "remainingRechecks": 2,
-    "status": "Primera revisión de los 72 y cuatro variantes completadas; dos relecturas complementarias pendientes por límite de uso",
+    "remainingRechecks": 0,
+    "status": "Primera revisión de los 72 y cuatro variantes completadas; dos relecturas complementarias pendientes por límite de uso. Las dos relecturas pendientes se cierran sin hacer por decisión de la familia (9 de diciembre de 2026).",
     "scope": "Revisión parcial de primeras páginas, no búsqueda exhaustiva de todas las coincidencias.",
     "qualityNote": "Se han repetido 18 de las primeras 20 consultas, conservando los campos de fecha completos (incluidos «Før» y «calc bef») y cotejando también las parejas e hijos de tarjetas con fechas tardías. No hay identificaciones nuevas. Catalina de la Calle y Martín Herrero conservan su revisión inicial, pero su relectura de fechas y vínculos queda pendiente por un nuevo límite de uso. Ninguna revisión constituye una exclusión definitiva.",
     "finding": "Cuatro personas de la cola identificadas en árboles ajenos: Juan Fuldain-Amezqueta, Antonia Egurbide Zigorondo, Joan Landaburu y Anna Guinea. Se añaden observaciones con enlaces a sus fichas y a la de Maria Fuldain Egurbide, examinada como seguimiento de sus padres: cinco fichas en total. Sin personas, parentescos ni fechas nuevas."
@@ -859,14 +859,16 @@
       "query": "Catalina de la Calle",
       "kind": "date-and-family-recheck",
       "status": "blocked",
-      "reason": "La consulta original ya estaba revisada; solo queda pendiente la relectura de fechas y vínculos familiares. El nuevo límite impidió completarla."
+      "reason": "La consulta original ya estaba revisada; solo queda pendiente la relectura de fechas y vínculos familiares. El nuevo límite impidió completarla.",
+      "closed": "Cerrado el 9 de diciembre de 2026: la familia decide no repetirla."
     },
     {
       "personId": "martin-herrero-padre-de-maria-herrero",
       "query": "Martín Herrero",
       "kind": "date-and-family-recheck",
       "status": "not-attempted",
-      "reason": "La consulta original ya estaba revisada. No se volvió a consultar para la relectura de fechas y vínculos después del nuevo límite."
+      "reason": "La consulta original ya estaba revisada. No se volvió a consultar para la relectura de fechas y vínculos después del nuevo límite.",
+      "closed": "Cerrado el 9 de diciembre de 2026: la familia decide no repetirla."
     }
   ],
   "applied": [

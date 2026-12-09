@@ -13,7 +13,7 @@
     "Geneanet, búsqueda de todos los árboles por lugar (14-11-2026, con la sesión de la familia): 55 pueblos de la línea directa, cotejados con el árbol por nombre, segundo apellido, cónyuge y año. Coinciden con antepasados directos cinco árboles cuyas páginas no se pueden abrir desde el navegador de trabajo (verificación de Cloudflare): «mevaste» (Teresa de las Heras, Abelón), «gsanfru» (Pedro Prada e Inés Delgado, Torrefrades), «montiponti» (Antonia Rodríguez y Pedro Peña Rodríguez, Muga de Alba), «carlesfeo» (Juan Matos e Isabel Ruiz) y «delafuma» (Pedro Salvador y María Terrón, Sanzoles). En once pueblos con miles de resultados solo se leyeron 15 páginas.",
     "MyHeritage, árboles familiares (14-11-2026): búsqueda por nombre de 107 de los 113 antepasados directos sin padres conocidos hasta la novena generación (quedan Francisco Macías, Isabel Manzano, María Bartolomé, Ysabela Ormacho Rodríguez, Antonio Bobillo y Catalina Devesa, por el límite diario de la cuenta gratuita). Ningún árbol da padres para ellos.",
     "FamilySearch, Árbol Familiar por lugar (14-11-2026): 62 pueblos leídos completos o hasta el final de lo que el buscador devuelve, y búsquedas por apellido en Fuentesaúco, Cármenes, Bermillo de Sayago, San Marcial y Carrascal. Dio los padres de María Bragado y de Domingo Garrote (aplicados) y confirmó muchos enlaces ya conocidos de Abelón; ningún otro antepasado directo sin padres tiene perfil con padres.",
-    "PARES, listas por pueblo guardadas el 13-11-2026 (Villardeciervos, Casaseca de las Chanas y Tardobispo): cotejadas el 14-11-2026; de la de Villardeciervos solo se guardaron 50 de 77 asientos por un fallo de paginación.",
+    "PARES, listas por pueblo guardadas el 13-11-2026 (Villardeciervos, Casaseca de las Chanas y Tardobispo): cotejadas el 14-11-2026; de la de Villardeciervos solo se guardaron 50 de 77 asientos por un fallo de paginación. El 14-11-2026 se repitió la descarga completa de los 71 pueblos con la paginación corregida.",
     "PARES, listas completas de resultados por pueblo para los 71 pueblos de la línea directa (búsqueda por el nombre del pueblo; 13 y 14-11-2026), cotejadas el 14-11-2026 con los antepasados directos por nombre, apellidos, cónyuge, pueblo y época. Los pleitos civiles no están digitalizados; las ejecutorias sí.",
     "Prensa del Internet Archive (Boletín Oficial de Zamora 1834-1936 y Heraldo de Zamora 1896-1942) para Nicanor Calvo Martín y Marcelina Méndez Maíllo: barrido completo el 14-11-2026; de Marcelina no hay ninguna mención.",
     "FamilySearch, Árbol Familiar por pueblos: completados el 14-11-2026 Casaseca de Campeán (110), El Cubo de Tierra del Vino (289), Mansilla de las Mulas (449), Sobradillo de Palomares (64), Fuente el Carnero (38) y Valdemerilla (18); Villaescusa, 1.000 de 2.376 y la búsqueda con los apellidos Durán y Vivas. Solo coinciden cuatro antepasados de El Cubo que ya tenían padres; sus perfiles no dan padres.",
@@ -453,7 +453,8 @@
     {
       "person": "domingo-martinez",
       "change": "Se aclara la procedencia de las localidades y se conservan como referencias, sin atribuir nacimientos. Tras la explicación de la prueba disponible, la familia pidió sustituir Galicia por Sever, Ourense, en Domingo.",
-      "evidence": "README del lote CUARTOS: TATARABUELOS CUARTOS.docx, MATERNOS 43, «De Galicia» para Domingo y «Catalina Martínez (Sever, Orense)». La familia identificó Sever como Viana do Bolo el 7-11-2026. Los paréntesis se trataron originalmente solo como lugares de referencia. El bautismo de Silvestre de 1733, transcrito en cuartos-fotografias.json, dice Domingo Martínez y Chatalina Martín, sin origen de los padres. No se encontró el DOCX original para nueva inspección; no se presenta su resumen como prueba parroquial. La sustitución de Galicia por Sever en Domingo procede de esta nueva indicación familiar, no de una nueva partida."
+      "evidence": "README del lote CUARTOS: TATARABUELOS CUARTOS.docx, MATERNOS 43, «De Galicia» para Domingo y «Catalina Martínez (Sever, Orense)». La familia identificó Sever como Viana do Bolo el 7-11-2026. Los paréntesis se trataron originalmente solo como lugares de referencia. El bautismo de Silvestre de 1733, transcrito en cuartos-fotografias.json, dice Domingo Martínez y Chatalina Martín, sin origen de los padres. No se encontró el DOCX original para nueva inspección; no se presenta su resumen como prueba parroquial. La sustitución de Galicia por Sever en Domingo procede de esta nueva indicación familiar, no de una nueva partida.",
+      "note": "El DOCX original apareció después en «Register Data/TATARABUELOS CUARTOS.docx» y coincide: «Era hijo de Domingo Martínez (De Galicia) y Catalina Martínez (Sever, Orense)» (comprobado el 9 de diciembre de 2026)."
     },
     {
       "person": "ines-velasco-madre-de-juan-fierro",
@@ -470,7 +471,8 @@
       "question": "El padrón de Badalona de 1921 (edades referidas a 1920) no incluye a Nicanor, nacido en Badalona el 5 de agosto de 1916 según la familia, y sí a su hermano Juan, de 1915. No se ha cambiado nada. La familia no lo sabe (14-11-2026); apunta que quizá vivía entonces con sus abuelos en Casaseca de las Chanas. El Nicanor de los boletines de 1920 es un hermano mayor, nacido hacia 1899 (ficha nueva); la ausencia del Nicanor de 1916 en la hoja de 1921 sigue sin explicación.",
       "urls": [
         "https://museudebadalona.cat/arxiu/ahbdn/padrons/padrons-1921/"
-      ]
+      ],
+      "resolution": "Cerrado el 9 de diciembre de 2026: por decisión de la familia queda sin explicar; no se cambia nada."
     }
   ],
   "discarded": [
@@ -656,14 +658,16 @@
       "note": "Pendiente, no se cambia la madre ni se añaden hermanos. PARES 5814006, imágenes 2-4: Francisco hijo de Santiago, vecindades Casaseca y Pontejos. El texto parece llamar a la primera mujer María Carvajal, mientras matrimonio de 1732, bautismo de 1734 y matrimonio de 1759 dicen Francisca Carbajal. Nombra a Francisca Valladolid, mujer de Luis Fernández, hija de distinta madre, y a José y Blas, fallecidos niños; segunda esposa Gerónima Martín, lectura por confirmar.",
       "urls": [
         "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
-      ]
+      ],
+      "resolution": "Cerrado el 9 de diciembre de 2026: la segunda mujer de Santiago, Gerónima Martín, se identifica con Jerónima Martín Rodríguez (Catastro de Pontejos, 1751) y se enlaza; Francisca Valladolid Martín es hija suya (registro investigacion-2026-12-08.json)."
     },
     {
       "person": "pedro-salvador-padre-de-ana-maria-salvador",
       "note": "Bisabuelo nombrado, ruta de parentesco sin determinar. PARES 5831662, imagen 3 izquierda, Alonso García marido de Catalina García Cabezas, bisabuelo del litigante. No enlazar como padre del abuelo Pedro por mera sucesión del relato. Tampoco enlazar con el personaje medieval del privilegio.",
       "urls": [
         "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5831662"
-      ]
+      ],
+      "resolution": "Resuelto el 18 de noviembre de 2026: las ejecutorias de 1599 y 1612 aclaran el parentesco (registro investigacion-2026-11-18.json)."
     },
     {
       "person": "epifanio-herrero-vega",
