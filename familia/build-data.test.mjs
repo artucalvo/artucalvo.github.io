@@ -6,7 +6,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { lifespan } from './lifespan.mjs';
 
-async function buildFixture(t, fields, others = [], sourceFields = {}) {
+async function buildFixture(t, fields, others = [], sourceFields = {}, notes) {
   const directory = await mkdtemp(path.join(tmpdir(), 'familia-build-'));
   t.after(() => rm(directory, { recursive: true, force: true }));
   for (const file of ['build-data.mjs', 'lifespan.mjs']) {
@@ -16,6 +16,7 @@ async function buildFixture(t, fields, others = [], sourceFields = {}) {
   await writeFile(path.join(directory, 'records.json'), JSON.stringify({
     branches: [{ id: 'familia', label: 'Familia', roots: ['ana'] }], people: [person, ...others], ...sourceFields,
   }));
+  if (notes !== undefined) await writeFile(path.join(directory, 'notes.json'), JSON.stringify(notes));
   const result = spawnSync(process.execPath, [path.join(directory, 'build-data.mjs')], { encoding: 'utf8' });
   return { directory, result };
 }
@@ -71,7 +72,7 @@ test('indexes include only direct ancestors while the tree excludes spouses with
     { name: 'Lugar ancestral', people: ['ana', 'padre'] },
     { name: 'Lugar propio', people: ['ana'] },
   ]);
-  assert.deepEqual(catalog.stats, { people: 6, surnames: 2, places: 2 });
+  assert.deepEqual(catalog.stats, { people: 6, surnames: 2, places: 2, notes: 0 });
   assert.equal(catalog.defaultPerson, 'ana');
   assert.deepEqual(catalog.branches, [{ id: 'familia', label: 'Familia', roots: [{ id: 'ana', name: 'Ana Martín' }] }]);
   assert.deepEqual(luis.partners.map(person => person.id), ['prima']);
@@ -232,4 +233,47 @@ test('a job written as a single occupation is rejected instead of silently left 
   const { result } = await buildFixture(t, { occupation: 'Labrador' });
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /ana\.occupation: use occupations/);
+});
+
+test('notes keep their order and carry the names of the people they mention', async t => {
+  const notes = { notes: [
+    { text: 'Ana y su padre nacieron el mismo día.', people: ['ana', 'padre'] },
+    { text: 'Una nota general, sin personas.' },
+  ] };
+  const others = [{ id: 'padre', name: 'Pedro Ruiz', givenNames: 'Pedro', surnames: ['Ruiz'] }];
+  const { directory, result } = await buildFixture(t, { father: 'padre' }, others, {}, notes);
+  assert.equal(result.status, 0, result.stderr);
+  const published = JSON.parse(await readFile(path.join(directory, 'data/notes.json'), 'utf8'));
+  const catalog = JSON.parse(await readFile(path.join(directory, 'data/catalog.json'), 'utf8'));
+  assert.deepEqual(published, { notes: [
+    { text: 'Ana y su padre nacieron el mismo día.', people: [{ id: 'ana', name: 'Ana Martín' }, { id: 'padre', name: 'Pedro Ruiz' }] },
+    { text: 'Una nota general, sin personas.', people: [] },
+  ] });
+  assert.equal(catalog.stats.notes, 2);
+});
+
+test('without a notes file the archive publishes an empty list of notes', async t => {
+  const { directory, result } = await buildFixture(t, {});
+  assert.equal(result.status, 0, result.stderr);
+  const published = JSON.parse(await readFile(path.join(directory, 'data/notes.json'), 'utf8'));
+  assert.deepEqual(published, { notes: [] });
+});
+
+test('a malformed note, or one about someone outside the published tree, stops the build and says which', async t => {
+  // A spouse without children in common is kept in the records but not published.
+  const outsider = { id: 'bellina', name: 'Juana Bellina', givenNames: 'Juana', surnames: ['Bellina'] };
+  for (const [notes, expected] of [
+    [{ notes: 'texto' }, /notes: expected a list of notes/],
+    [{ notes: ['texto'] }, /notes\[0\]: expected a note object/],
+    [{ notes: [{ text: '' }] }, /notes\[0\]\.text: expected nonempty text/],
+    [{ notes: [{ text: 'Una línea\notra' }] }, /notes\[0\]\.text: write each note as a single paragraph/],
+    [{ notes: [{ text: 'Nota', people: 'ana' }] }, /notes\[0\]\.people: expected a list of person IDs/],
+    [{ notes: [{ text: 'Nota', people: ['nadie'] }] }, /notes\[0\]\.people: nadie is not in the published tree/],
+    [{ notes: [{ text: 'Nota', people: ['bellina'] }] }, /notes\[0\]\.people: bellina is not in the published tree/],
+    [{ notes: [{ text: 'Nota', people: ['ana', 'ana'] }] }, /notes\[0\]\.people: duplicate reference to ana/],
+  ]) {
+    const { result } = await buildFixture(t, { marriages: [{ spouse: 'bellina' }] }, [outsider], {}, notes);
+    assert.notEqual(result.status, 0, `accepted ${JSON.stringify(notes)}`);
+    assert.match(result.stderr, expected);
+  }
 });

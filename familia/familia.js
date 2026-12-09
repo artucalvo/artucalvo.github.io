@@ -10,6 +10,8 @@ const recordCache = new Map();
 let catalog;
 let directoryPromise;
 let directory;
+let notesPromise;
+let notes;
 let activeId;
 let treeWidth = 640;
 let treeHeight = 430;
@@ -107,6 +109,19 @@ function getDirectory() {
     });
   }
   return directoryPromise;
+}
+
+function getNotes() {
+  if (!notesPromise) {
+    notesPromise = readJSON('data/notes.json').then(value => {
+      notes = value.notes;
+      return notes;
+    }).catch(error => {
+      notesPromise = null;
+      throw error;
+    });
+  }
+  return notesPromise;
 }
 
 function updateURL() {
@@ -458,7 +473,7 @@ function setIndexTab(tab) {
   });
   $('#index-results').setAttribute('aria-labelledby', `tab-${tab}`);
   $('#places-map-panel').hidden = tab !== 'places';
-  $('#index-query').placeholder = tab === 'surnames' ? 'Buscar un apellido…' : tab === 'places' ? 'Buscar un lugar…' : 'Buscar una persona…';
+  $('#index-query').placeholder = { surnames: 'Buscar un apellido…', places: 'Buscar un lugar…', notes: 'Buscar en las notas…' }[tab] || 'Buscar una persona…';
   renderIndex();
 }
 
@@ -534,15 +549,48 @@ function personEntry(person) {
   return row;
 }
 
+function noteEntry(note) {
+  const item = element('li', 'note-entry');
+  item.append(element('p', 'note-text', note.text));
+  if (note.people.length) {
+    const people = element('div', 'note-people');
+    for (const person of note.people) {
+      people.append(button(person.name, 'note-person', () => {
+        $('#index-dialog').close();
+        navigate(person.id, { focus: true });
+      }, 'arrow-right'));
+    }
+    item.append(people);
+  }
+  return item;
+}
+
+function renderNotes(all, query) {
+  const entries = all.filter(note => matches([note.text, ...note.people.map(person => person.name)].join(' '), query));
+  const noun = entries.length === 1 ? 'nota' : 'notas';
+  $('#index-count').textContent = query ? `Coincidencias: ${entries.length} ${noun}` : `${entries.length} ${noun} sobre nuestra familia`;
+  const list = element('ul', 'notes-list');
+  list.append(...entries.map(noteEntry));
+  $('#index-results').replaceChildren(entries.length ? list : element('p', 'index-empty', 'Ninguna nota coincide. Prueba con otra palabra.'));
+  $('#index-more').hidden = true;
+}
+
 async function renderIndex() {
   const request = ++indexRequest;
   const results = $('#index-results');
+  const notesMode = indexTab === 'notes';
   results.setAttribute('aria-busy', 'true');
-  if (!directory) results.replaceChildren(element('p', 'loading-message', 'Abriendo el archivo…'));
+  if (!(notesMode ? notes : directory)) results.replaceChildren(element('p', 'loading-message', 'Abriendo el archivo…'));
   try {
-    const data = await getDirectory();
+    const data = await (notesMode ? getNotes() : getDirectory());
     if (request !== indexRequest) return;
     const query = $('#index-query').value.trim();
+    if (notesMode) {
+      updatePlacesMap([]);
+      $('#index-filter').hidden = true;
+      renderNotes(data, query);
+      return;
+    }
     const peopleMode = indexTab === 'people' || indexFilter;
     let entries;
     if (peopleMode) {
@@ -655,6 +703,7 @@ async function init() {
     $('#people-count').textContent = catalog.stats.people;
     $('#surname-count').textContent = catalog.stats.surnames;
     $('#place-count').textContent = catalog.stats.places;
+    $('#note-count').textContent = catalog.stats.notes;
     activeId = locationPerson();
     updateBackButton();
     await Promise.all([renderTree(), renderProfile(activeId)]);
