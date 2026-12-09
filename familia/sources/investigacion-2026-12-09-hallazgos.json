@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "batch": "Continuación del 09-12-2026: hallazgos enviados por la familia, comprobados en sus originales",
+  "searches": [
+    {
+      "service": "Gaceta de Madrid (BOE), 3-08-1762 p. 11 y 6-11-1781 p. 7; Real Carta Ejecutoria del cabildo de Zamora (idUS), p. 55",
+      "reviewed": "Leídas en el PDF y, la de 1762, en la imagen de la página.",
+      "finding": "Luis Martín Marqués Brioso, colegial de San Clemente de Bolonia, canónigo de Zamora en 1762 y prior con retención de la canonjía en 1781; vacante por su muerte antes del 14-11-1800. Se crea su ficha como hijo de Alonso Martín Brioso e Isabel Marqués Herrero.",
+      "people": [
+        "luis-martin-marques-brioso"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "CT Catastro n.º 99 (2020), Samaniego Hidalgo, pp. 112 y 119-120",
+      "reviewed": "Texto y notas 51 y 68. La relación n.º 56 (ff. 244-247) contiene el folio 246, en el que está la familia de Manuel Pérez Carrascal (FamilySearch 3Q9M-CSGJ-G3S3-J).",
+      "finding": "Luis Martín Nieto, mayor hacendado de Morales con trece cubas; Manuel Pérez, vinatero, con 11,85 ha y 500 reales de réditos.",
+      "people": [
+        "luis-martin",
+        "manuel-perez-carrascal"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "FamilySearch, Catastro de Pontejos (rollo 008128939), imágenes 698-699 y 703",
+      "reviewed": "Leídas en la imagen.",
+      "finding": "Juan Brioso, relación de 21-05-1751: viña en el Vallón lindante con la de Luis Martín. Manuel Pérez, relación n.º 136: viña lindante con la de María de Mena.",
+      "people": [
+        "juan-brioso",
+        "manuel-perez-carrascal"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "«De Zamora a América. Memoria de la emigración zamorana I», pp. 201, 205, 207, 210 y 220",
+      "reviewed": "Texto y pies de imagen del PDF.",
+      "finding": "Retrato del matrimonio Fernández Unzueta con tres hijos; retrato de Eduardo y Antonio en Tres Arroyos (22-05-1915); carta de 1-10-1925; Adelina y Epifanio Herrero Cuesta ya casados en julio de 1923.",
+      "people": [
+        "antonio-fernandez-romero",
+        "josefa-unzueta-fernandez",
+        "antonio-fernandez-unzueta",
+        "eduardo-fernandez-unzueta",
+        "adelina-fernandez-unzueta",
+        "epifanio-herrero-cuesta"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "Padrón de Badalona de 1921, calle de Rafael de Casanova, p. 35",
+      "reviewed": "Leída en la imagen.",
+      "finding": "N.º 75: Miguel Calvo Méndez, 1870, 50 años; Lucía Piorno Santiago, 1876, 44 años; todos saben leer salvo Juan, de cinco años. Se mantienen las fechas de las partidas y se cambia el enlace general por el de la página en las siete fichas del hogar.",
+      "people": [
+        "miguel-calvo-mendez",
+        "lucia-piorno-santiago"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "El Heraldo de Zamora, 5-10-1908, p. 2 (archive.org)",
+      "reviewed": "Texto OCR de la sección «Audiencia».",
+      "finding": "Condena de Antonio Junquera Fernández por el incendio del corral de Epifanio Herrero Vega; libre por la prisión preventiva.",
+      "people": [
+        "epifanio-herrero-vega"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "PARES 5814006 (ejecutoria de 1778)",
+      "reviewed": "Ya leída en la continuación del 18-11-2026.",
+      "finding": "Se crean las fichas de José y Blas Valladolid Martín, hijos de Santiago Valladolid y Jerónima Martín Rodríguez, muertos niños.",
+      "people": [
+        "jose-hijo-de-santiago-valladolid",
+        "blas-hijo-de-santiago-valladolid"
+      ],
+      "status": "Aplicado."
+    }
+  ]
+}

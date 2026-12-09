@@ -1669,3 +1669,16 @@ Una revisión de la coherencia del árbol publicado señaló cuatro casos priori
 - **Francisca Corralino Delgado** (`francisca-lozano`). Su bautismo (por el apellido del padre, Andrés Corralino), el matrimonio de su hija Apolonia (1704) y su entierro (1709) dicen Corralino; solo el bautismo de Apolonia (1683) dice «Franca Lozana». Se le añade el segundo apellido de su madre, Pascuala Delgado, y su hija pasa a **Apolonia Rodríguez Corralino**. La forma Lozano queda anotada. Esto sustituye la decisión anterior de la tabla de PATERNOS, que la mantenía como Francisca Lozano.
 
 La misma revisión marcaba como aproximadas las fechas de fallecimiento situadas el día anterior al entierro y los nacimientos con fecha de bautismo; se mantienen conforme a los criterios de la familia descritos arriba. Los siete pares de hermanos homónimos que señalaba tienen fechas distintas y no son duplicados.
+
+### Continuación del 09-12-2026: hallazgos enviados por la familia
+
+La familia envió una lista de hallazgos y unas historias para la cena de Navidad. Las historias ya estaban en el árbol, salvo el desenlace del juicio por el incendio del corral de Epifanio Herrero Vega. Cada hallazgo se comprobó en su original antes de aplicarlo:
+
+- **Luis Martín Marqués Brioso**, hijo de Alonso Martín Brioso e Isabel Marqués Herrero, tiene ficha nueva. La Gaceta de Madrid publica su nombramiento como canónigo de Zamora en 1762, cuando era colegial de San Clemente de Bolonia, y como prior de la catedral en 1781. Había muerto antes del 14-11-1800. No se le da fecha de nacimiento.
+- Manuel Samaniego Hidalgo (*CT Catastro*, n.º 99, 2020) considera a **Luis Martín Nieto** el mayor hacendado de Morales, con trece cubas en su bodega. El «Manuel Pérez», vinatero, al que atribuye 11,85 ha y 500 reales de réditos es **Manuel Pérez Carrascal**: la relación que cita (n.º 56, ff. 244-247) contiene en el folio 246 la familia ya enlazada en su ficha.
+- Declaraciones de Pontejos leídas en la imagen: la de **Juan Brioso Luelmo** (21-05-1751), con una viña lindante con la de su cuñado Luis Martín, y la de **Manuel Pérez Carrascal**, con una viña lindante con la de María de Mena.
+- *De Zamora a América* aporta un retrato del matrimonio **Antonio Fernández Romero** y **Josefa Unzueta Fernández** con sus hijos, el retrato de **Eduardo y Antonio** en Tres Arroyos (22-05-1915), la carta de Antonio de 1925 y el dato de que **Adelina Fernández Unzueta** y **Epifanio Herrero Cuesta** ya estaban casados en julio de 1923.
+- La hoja del **padrón de Badalona de 1921** sustituye al enlace general en las siete fichas del hogar. Da a Miguel Calvo Méndez 1870 y a Lucía Piorno Santiago 1876 como años de nacimiento; se mantienen los de sus partidas (1872 y 1880) y se anota la diferencia, junto con que sabían leer y escribir.
+- **José y Blas Valladolid Martín**, ya citados en las observaciones de su hermana Francisca, tienen ficha propia.
+
+El registro está en [`sources/investigacion-2026-12-09-hallazgos.json`](sources/investigacion-2026-12-09-hallazgos.json).
