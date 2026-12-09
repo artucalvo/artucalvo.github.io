@@ -122,6 +122,41 @@
       "reviewed": "Fadón: declaraciones de seglares (Sig. 469, imágenes 641-830), sin índice; 61 encabezamientos, unos 25 ilegibles por la tinta desvaída; asientos de seglares (Sig. 470, imágenes 835-1021) y su lista final de vecinos (imagen 1022-1023). Muga de Alba: declaraciones de seglares (Sig. 920, imágenes 2236-2836), índice de 78 declarantes (imágenes 2238-2240) y declaración n.º 8, de Pedro Peña.",
       "finding": "Fadón: un solo «Alonso Pozo», labrador, sexto vecino de la lista; ninguna Ana Gonzalo ni viuda de Alonso Pozo. Su declaración (f. 13-14, imágenes 667-669) no se lee ni con dos lecturas independientes. Muga de Alba: el Pedro Peña del n.º 8 tiene 31 años, con su mujer Ysabel Carbajo (35) y sus hijos Antonio (5) e Ysabel (11 a 13), Muga, 24 de agosto de 1751: no es el antepasado, nacido en 1678; Teresa Domínguez no está entre las viudas del índice.",
       "status": "Fadón aplicado como «probablemente» en Alonso Pozo; Muga de Alba sin cambios"
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada (índices de la familia; lectura de las imágenes con segunda lectura)",
+      "query": {
+        "films": [
+          "008187147",
+          "008187148",
+          "008187182"
+        ],
+        "villages": [
+          "Zamora",
+          "Villalpando"
+        ],
+        "date": "2026-12-09"
+      },
+      "reviewed": "Zamora: n.º 24, 145 y 352 (Francisco Martín), 556 (Miguel Martín), ~201 y 1599 (Manuel Suárez), 897 (Mathias Ybañes). Villalpando: f. 131 (Bartolomé Fernández), f. 598 (Mathias Díez), f. 5x y f. 93 (Antonio García).",
+      "finding": "Coincide el n.º 897 (Mathias Ybañes y Agustina Pérez, Puebla de San Lázaro): aplicado como «probablemente». No son los antepasados: los tres Francisco Martín (mujeres Ana de Santa María, sin nombre y Catalina Comoras), Miguel Martín (56, con Dorotea Alonso) y Manuel Suárez 1599 (21, con Francisca Fernández). Posible, sin aplicar: Manuel S/Guárez, 56, de San Salvador, calle de Flores, con Ysabel Fernández, 53, e hijos Andrés, Vicente y Juan (enero de 1753); Andrea se bautizó en San Antolín como hija de Manuel Juárez e Ysabel Hernández. Villalpando: f. 131 y f. 93 son memoriales vacíos («…ernandez Zapatero», «Antonio Garcia D.»); f. 598, Mathias Díez, 25 años, casado con dos hijos menores en abril de 1752, firma quizá «Raba[nal?]»: posible, pero no encaja con su matrimonio con Manuela Fernández, nacida en 1739.",
+      "status": "Aplicado 897; resto como pistas"
+    },
+    {
+      "service": "FamilySearch, Catastro de Ensenada (transcripción de la familia, índice primero)",
+      "query": {
+        "films": [
+          "008034273",
+          "008224178"
+        ],
+        "villages": [
+          "Pereruela",
+          "Toro"
+        ],
+        "date": "2026-12-09"
+      },
+      "reviewed": "Pereruela: asientos de seglares (Sig. 1029, imágenes 1858-2306), 157 encabezamientos y diligencias de cierre (27-02-1752 a 06-08-1753); no hay declaraciones. Toro: libro personal (A.M. Toro 1211, imágenes 1798-2141), 1.612 hogares, con transcripción completa de los que llevan Paz, Carrasco, Gil o Sariñana.",
+      "finding": "Pereruela: «Thomas Hrnz. del Campo», labrador (índice: «Thomas Herñz. deocampo»), aplicado como «probablemente» a Tomás Ocampo. Pistas sin aplicar, solo por el nombre: «Maria Rodriguez, Viuda» (f. 212v, alfarería), que podría ser la madre de Jerónima Martín; «fran.ca Herrero» (f. 359r, entre los forasteros), quizá la viuda de Manuel Marqués. No figuran Félix Ramos, José Santiago ni Domingo Hernández. Toro: no figura Antonio de Paz con Josefa Carrasco ni su hijo Bonifacio; la «Josepha Carrasco, viuda pobre» de San Pelayo (n.º 188) no puede ser ella, porque Antonio vivió hasta 1760. La familia ya no vivía probablemente en Toro en 1752. Tampoco Matías Carrasco ni Juana Gil.",
+      "status": "Pereruela aplicado («probablemente», sin comprobar en la imagen); Toro sin resultado"
     }
   ],
   "applied": [
@@ -335,6 +370,26 @@
       "urls": [
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V9PQ",
         "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-V4G6"
+      ]
+    },
+    {
+      "people": [
+        "matias-ibanez",
+        "agustina-perez",
+        "domingo-hijo-de-matias-ibanez"
+      ],
+      "finding": "9 de diciembre de 2026. Catastro de Ensenada de Zamora, declaración n.º 897 (rollo 008187148, imagen 490-491), leída por dos lectores: Mathias Ybañes, vecino de la Puebla de San Lázaro, con su mujer Agustina Pérez (30), un hijo Domingo Ybañes (unos 7 meses) y un entenado, Vicente [L?]anta (5). Se añade como «probablemente» en los padres y, por decisión de la familia del mismo día, Domingo como hijo nuevo.",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-SSQN"
+      ]
+    },
+    {
+      "people": [
+        "tomas-ocampo"
+      ],
+      "finding": "9 de diciembre de 2026. Comprobado en la imagen (rollo 008034273, imagen 2016, f. 133r): «Thomas Hrnz. del Campo / Labrador». Se retira la advertencia «transcripción sin comprobar en la imagen».",
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RF8Q"
       ]
     }
   ],

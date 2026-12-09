@@ -7281,6 +7281,24 @@
       ]
     },
     {
+      "id": "domingo-hijo-de-matias-ibanez",
+      "name": "Domingo Ibáñez Pérez",
+      "givenNames": "Domingo",
+      "surnames": [
+        "Ibáñez",
+        "Pérez"
+      ],
+      "birth": {
+        "place": "Zamora",
+        "note": "Nació hacia mayo de 1751: su padre declara en diciembre de 1751 que tiene unos siete meses (la cifra se lee con dificultad)."
+      },
+      "father": "matias-ibanez",
+      "mother": "agustina-perez",
+      "observations": [
+        "Figura, con unos siete meses, en la declaración que su padre, Mathias Ybañes, vecino de la Puebla de San Lázaro de Zamora, hizo para el Catastro de Ensenada, al parecer en diciembre de 1751, junto a su madre, Agustina Pérez, de 30 años, y a un entenado, Vicente [L?]anta, de 5. No se ha buscado su bautismo: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-SSQN"
+      ]
+    },
+    {
       "id": "gabriel-ibanez-perez",
       "name": "Gabriel Antonio Ibáñez Pérez",
       "givenNames": "Gabriel Antonio",
@@ -11785,7 +11803,10 @@
         "note": "Viana, Navarra."
       },
       "father": "marcos-ibanez",
-      "mother": "agustina-garralete"
+      "mother": "agustina-garralete",
+      "observations": [
+        "Probablemente es él el «Mathias Ybañes», militar (quizá «soldado»; la palabra que sigue al apellido podría ser «Garraleto»), vecino de la Puebla de San Lázaro de Zamora, que declara para el Catastro de Ensenada, al parecer en diciembre de 1751, con su mujer, Agustina Pérez, de 30 años, un hijo, Domingo Ybañes, de unos siete meses, y un entenado, Vicente [L?]anta, de 5 años. Su hijo Gabriel se bautizó en 1758 en San Lázaro. La edad que da él parece «cincuenta», lectura dudosa; la declaración la firma otro a su ruego: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-SSQN"
+      ]
     },
     {
       "id": "agustina-perez",
@@ -11799,7 +11820,10 @@
         "place": "San Pedro de Trasverea"
       },
       "mother": "maria-vazquez",
-      "father": "francisco-perez-padre-de-agustina-perez"
+      "father": "francisco-perez-padre-de-agustina-perez",
+      "observations": [
+        "Probablemente es ella la Agustina Pérez, de 30 años, mujer de Mathias Ybañes, vecino de la Puebla de San Lázaro de Zamora, en la declaración que su marido hizo para el Catastro de Ensenada, al parecer en diciembre de 1751. Con ellos viven un hijo, Domingo Ybañes, de unos siete meses, y un entenado, Vicente [L?]anta, de 5 años, lo que indica que ella era viuda de un matrimonio anterior: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-SSQN"
+      ]
     },
     {
       "id": "miguel-martin",
@@ -14656,7 +14680,17 @@
       ],
       "birth": {
         "place": "Pereruela"
-      }
+      },
+      "observations": [
+        "Probablemente es él el «Thomas Hrnz. del Campo», labrador (en el índice del libro, «Thomas Herñz. deocampo»), que figura con sus bienes en los asientos de seglares del Catastro de Ensenada de Pereruela, cerrados en febrero de 1752; la partida de entierro de su hija Isabel la llama Isabel Fernández del Campo. El asiento no da edad ni familia, y de Pereruela no se conservan las declaraciones con las familias: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-RF8Q"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1752",
+          "note": "Catastro de Ensenada de Pereruela, asientos de seglares."
+        }
+      ]
     },
     {
       "id": "maria-rodriguez",
