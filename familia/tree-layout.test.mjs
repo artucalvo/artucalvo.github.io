@@ -207,9 +207,11 @@ test('the published tree and ancestor indexes exclude in-laws such as Bellina', 
   }
 });
 
-test('person data and the catalog contain no file attribution or file references', async () => {
+test('person data, the catalog and the notes contain no file attribution or file references', async () => {
   const canonical = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
   const catalog = JSON.parse(await readFile(new URL('data/catalog.json', import.meta.url), 'utf8'));
+  const notes = JSON.parse(await readFile(new URL('notes.json', import.meta.url), 'utf8'));
+  const publishedNotes = JSON.parse(await readFile(new URL('data/notes.json', import.meta.url), 'utf8'));
   const fileReference = /\.(?:docx?|pdf|jpe?g|png|tiff?)\b|\bfotograf[íi]as?\b|\bdocumentos?\b|\bfuente\s*:/iu;
   function check(value, context) {
     if (typeof value === 'string') {
@@ -228,7 +230,36 @@ test('person data and the catalog contain no file attribution or file references
   }
   check(canonical, 'records');
   check(catalog, 'catalog');
+  check(notes, 'notes');
+  check(publishedNotes, 'published notes');
   for (const person of records.values()) check(person, person.id);
+});
+
+test('the notes are at most fifty short paragraphs about people in the published tree', async () => {
+  const { notes } = JSON.parse(await readFile(new URL('data/notes.json', import.meta.url), 'utf8'));
+  const catalog = JSON.parse(await readFile(new URL('data/catalog.json', import.meta.url), 'utf8'));
+  assert.ok(notes.length > 0 && notes.length <= 50, `${notes.length} notes`);
+  assert.equal(catalog.stats.notes, notes.length);
+  for (const [index, note] of notes.entries()) {
+    // At most three lines in the index dialog on a computer; check longer ones in a browser.
+    assert.ok(note.text.length <= 215, `note ${index + 1} has ${note.text.length} characters`);
+    for (const person of note.people) {
+      assert.equal(records.get(person.id)?.name, person.name, `note ${index + 1}: ${person.id}`);
+    }
+  }
+});
+
+test('the notes state what the tree shows without hedging it', async () => {
+  const { notes } = JSON.parse(await readFile(new URL('data/notes.json', import.meta.url), 'utf8'));
+  for (const [index, note] of notes.entries()) {
+    assert.doesNotMatch(note.text, /según el árbol|falta (?:por )?confirmar/iu, `note ${index + 1}`);
+  }
+});
+
+test('nothing behind the index drawer is blurred, because the blur flickers while the drawer scrolls', async () => {
+  // The browser recomputes a backdrop blur over the whole window on each scrolled frame, and it sometimes flashes.
+  const css = await readFile(new URL('familia.css', import.meta.url), 'utf8');
+  assert.doesNotMatch(css, /backdrop-filter/u);
 });
 
 test('a surname is written the same way for everyone, never both with and without «de»', async () => {

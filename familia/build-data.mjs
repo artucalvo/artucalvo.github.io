@@ -11,6 +11,9 @@ const collator = new Intl.Collator('es', { sensitivity: 'base' });
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const errors = [];
 const fail = (message) => errors.push(message);
+const throwIfInvalid = () => {
+  if (errors.length) throw new Error(`Family data validation failed:\n${errors.map((message) => `- ${message}`).join('\n')}`);
+};
 const isText = (value) => typeof value === 'string' && value.trim().length > 0;
 const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 const placeKey = (name) => name.trim().normalize('NFC').toLocaleLowerCase('es');
@@ -112,6 +115,44 @@ async function rejectSymlink(target) {
   }
 }
 
+// The notes are short paragraphs about the family, published in the order they
+// are written. Each one names the published people it mentions, so the page can
+// link to them without loading every person.
+async function readNotes(publishedPeople) {
+  let data;
+  try {
+    data = JSON.parse(await readFile(path.join(directory, 'notes.json'), 'utf8'));
+  } catch (error) {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  }
+  if (!Array.isArray(data?.notes)) {
+    fail('notes: expected a list of notes.');
+    return [];
+  }
+  return data.notes.map((note, index) => {
+    const context = `notes[${index}]`;
+    if (!isObject(note)) {
+      fail(`${context}: expected a note object.`);
+      return null;
+    }
+    if (!isText(note.text)) fail(`${context}.text: expected nonempty text.`);
+    else if (/[\r\n]/.test(note.text)) fail(`${context}.text: write each note as a single paragraph.`);
+    const ids = note.people ?? [];
+    if (!Array.isArray(ids) || ids.some((id) => typeof id !== 'string')) {
+      fail(`${context}.people: expected a list of person IDs.`);
+      return null;
+    }
+    const mentioned = new Set();
+    for (const id of ids) {
+      if (mentioned.has(id)) fail(`${context}.people: duplicate reference to ${id}.`);
+      else if (!publishedPeople.has(id)) fail(`${context}.people: ${id} is not in the published tree.`);
+      mentioned.add(id);
+    }
+    return { text: note.text, people: [...mentioned].filter((id) => publishedPeople.has(id)).map((id) => ({ id, name: publishedPeople.get(id).name })) };
+  });
+}
+
 async function writeJson(filename, value) {
   const target = path.join(output, filename);
   if (!target.startsWith(`${output}${path.sep}`)) throw new Error('Output path escaped familia/data.');
@@ -198,7 +239,7 @@ async function build() {
     visited.add(id);
   }
   for (const id of people.keys()) visit(id);
-  if (errors.length) throw new Error(`Family data validation failed:\n${errors.map((message) => `- ${message}`).join('\n')}`);
+  throwIfInvalid();
 
   // Direct ancestors stand out among the siblings and children shown as circles.
   const directAncestors = new Set();
@@ -306,6 +347,8 @@ async function build() {
     const location = locations.get(placeKey(place.name));
     return { ...place, ...(location ? { location } : {}) };
   });
+  const notes = await readNotes(publishedPeople);
+  throwIfInvalid();
   const catalog = {
     version: 1,
     defaultPerson,
@@ -313,7 +356,7 @@ async function build() {
       ...branch,
       roots: branch.roots.filter(id => publishedIds.has(id)).map((id) => ({ id, name: people.get(id).name })),
     })).filter(branch => branch.roots.length),
-    stats: { people: publishedPeople.size, surnames: surnames.length, places: places.length },
+    stats: { people: publishedPeople.size, surnames: surnames.length, places: places.length, notes: notes.length },
   };
   await rejectSymlink(output);
   await mkdir(output, { recursive: true });
@@ -352,6 +395,7 @@ async function build() {
   }
   await writeJson('index.json', { people: summaries, surnames, places });
   await writeJson('catalog.json', catalog);
+  await writeJson('notes.json', { notes });
   for (const filename of await readdir(peopleDirectory)) {
     if (filename.endsWith('.json') && !publishedPeople.has(filename.slice(0, -5))) {
       const target = path.join(peopleDirectory, filename);
@@ -359,7 +403,7 @@ async function build() {
       await unlink(target);
     }
   }
-  console.log(`Family data built: ${publishedPeople.size} people, ${surnames.length} surnames, ${places.length} places.`);
+  console.log(`Family data built: ${publishedPeople.size} people, ${surnames.length} surnames, ${places.length} places, ${notes.length} notes.`);
 }
 
 build().catch((error) => {

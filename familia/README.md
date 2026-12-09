@@ -1,6 +1,6 @@
 # Árbol familiar
 
-La página está en `/familia/` y no se enlaza desde la portada. Incluye la indicación `noindex, nofollow` para los buscadores, pero es pública y accesible mediante su URL; esta indicación no constituye autenticación. Su identificador estable y los datos históricos del repositorio pueden revelar información anterior.
+La página está en `/familia/`. El menú de la portada la enlaza como «Family» con la dirección `/family`, una página que redirige a `/familia/` y conserva el enlace a una persona (`/family#persona=…`). Incluye la indicación `noindex, nofollow` para los buscadores, pero es pública y accesible mediante su URL; esta indicación no constituye autenticación. Su identificador estable y los datos históricos del repositorio pueden revelar información anterior.
 
 ## Vista previa local
 
@@ -14,7 +14,7 @@ Edita `familia/records.json` y ejecuta desde la raíz del repositorio:
 node familia/build-data.mjs
 ```
 
-El script no necesita dependencias. Valida los identificadores, las referencias a familiares, las fechas y los ciclos de ascendencia. Genera `familia/data/catalog.json`, un índice de búsqueda en `familia/data/index.json` y una ficha por persona incluida en el árbol en `familia/data/people/`. Publica esos archivos junto con el resto de la página. No edites a mano los archivos generados.
+El script no necesita dependencias. Valida los identificadores, las referencias a familiares, las fechas y los ciclos de ascendencia. Genera `familia/data/catalog.json`, un índice de búsqueda en `familia/data/index.json`, las notas en `familia/data/notes.json` (véase «Notas») y una ficha por persona incluida en el árbol en `familia/data/people/`. Publica esos archivos junto con el resto de la página. No edites a mano los archivos generados.
 
 El árbol y el índice «Personas» incluyen a la persona de partida, sus ascendientes directos, los hermanos documentados de estos y sus descendientes. Los cónyuges de hermanos u otros parientes por afinidad se excluyen si no tienen también un vínculo de sangre. La excepción son los otros cónyuges de un ascendiente directo con al menos un hijo documentado en común: se conservan para conectar esa descendencia, pero no incorporan a sus padres, hermanos ni hijos sin parentesco con la persona de partida. Los datos originales se conservan en `records.json`; la construcción elimina las fichas generadas excluidas y sus enlaces de parentesco, sin descartar los demás datos de los eventos matrimoniales.
 
@@ -57,6 +57,18 @@ node --test familia/build-data.test.mjs familia/tree-layout.test.mjs
 ```
 
 `defaultPerson` fija la persona seleccionada al abrir la página sin un enlace específico y la referencia para calcular el parentesco y la línea directa, que no cambian al navegar. Actualmente es `arturo-calvo-devesa`. Si se omite, se usa la primera raíz de la primera rama. `branches` permite definir puntos de entrada con `id`, `label` y una lista `roots` de identificadores; solo se publican las raíces incluidas en el árbol y las ramas que conservan alguna raíz. El único punto de partida actual es Arturo. No es necesario crear una rama por generación. Mantén los identificadores existentes para conservar los enlaces a personas.
+
+## Notas
+
+La pestaña «Notas», después de «Personas», «Apellidos» y «Lugares», reúne hasta cincuenta datos llamativos del árbol: únicos, curiosos, trágicos o de los que estar orgullosos. Se escriben en `familia/notes.json`:
+
+```json
+{ "notes": [{ "text": "Un párrafo de una a tres líneas.", "people": ["id-de-una-persona"] }] }
+```
+
+La página las muestra en el orden del archivo, con las más impactantes arriba. Cada nota es un único párrafo de como mucho 215 caracteres y no debe pasar de tres líneas en el índice de un ordenador; al añadir notas largas, compruébalo en el navegador. `people` es opcional y enumera, sin repetir, las personas del árbol publicado a las que se refiere la nota; la página las enlaza bajo el texto. La construcción añade sus nombres en `familia/data/notes.json` y se detiene si una nota está mal formada o nombra a alguien que no está en el árbol publicado. Las pruebas comprueban el número de notas, su longitud y que no citan archivos. La página solo pide las notas al abrir la pestaña, y la búsqueda filtra por el texto y por los nombres enlazados. En pantallas de menos de 450 píxeles, la barra superior muestra las cuatro pestañas sin sus recuentos para que quepan junto al buscador; el índice los sigue indicando.
+
+Las notas siguen las reglas de los demás textos públicos: no citan archivos, documentos, fotografías ni versiones. Por indicación de la familia, afirman lo que muestra el árbol sin «según el árbol» ni «falta confirmarlo», y una prueba lo comprueba; solo se matiza lo que viene de la tradición familiar («según la tradición familiar») o una identificación que la familia no ha confirmado. Los parentescos se concretan («prima segunda suya, con una generación de diferencia») en lugar de quedarse en «pariente», y los términos poco conocidos, como fielato, se explican entre paréntesis.
 
 ## Mapa de lugares
 
@@ -1694,3 +1706,5 @@ Las siete historias de la segunda entrega concuerdan con las transcripciones del
 - **Julio Brioso Pérez**: el BOE de 1939 y de 1944 lo nombra con Juana Lafuente como padres del soldado **Juan Manuel Brioso Lafuente**, en Tardobispo y después en Huesca; en 1959 pidió trasladar los restos de su hijo desde Teruel. Juan Manuel tiene ficha. Juana se guarda en `records.json`, pero la construcción no la muestra, como a los demás cónyuges de parientes colaterales; su nombre figura en las observaciones de su marido y de su hijo. El testimonio del nieto en *El Diario de Huesca. 125 años después* (2000), que la familia pegó porque la página en línea pide una verificación antirrobots, añade la boda en San Jerónimo el Real de Madrid, sin fecha, y los padres y hermanos de Juana. Se anota como relato del nieto, no como partida; el escalafón del Cuerpo de Vigilancia de 1908 confirma que Manuel Lafuente Tresaco nació en la provincia de Huesca el 22-02-1855 y estaba destinado en Huesca.
 
 El registro está en [`sources/investigacion-2026-12-09-ultimas-historias.json`](sources/investigacion-2026-12-09-ultimas-historias.json).
+
+**Decisión de la familia del 9-12-2026.** Al revisar las notas, la familia dio por seguras tres identificaciones que el Heraldo y el Boletín Oficial de Zamora hacen sin segundo apellido: Antonio Devesa Junquera era el «don Antonio Devesa» alcalde de Villardeciervos en 1930, y Nicanor Calvo Martín, el «Nicanor Calvo» de Casaseca de las Chanas que presentó garbanzos y guisantes en la exposición agrícola de Zamora de 1859 y que pagaba a plazos una finca de bienes nacionales entre 1882 y 1888. Ni sus observaciones ni las notas dicen ya «probablemente».
