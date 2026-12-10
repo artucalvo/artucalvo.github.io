@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "batch": "10-12-2026: el hijo perdido en América (Nicanor Calvo Piorno, n. hacia 1899)",
+  "searches": [
+    {
+      "service": "Internet Archive, texto completo, «Calvo Piorno»",
+      "reviewed": "Texto OCR de cada número.",
+      "finding": "Heraldo de Zamora, 28-10-1913, Registro Civil, nacimientos: «Marcelina Calvo Piorno». BOP Zamora 23-01-1928: mozos citados para el reemplazo de 1928, Moraleja del Vino, «Francisco Calvo Piorno, hijo de Miguel y Lucia». BOP 18-07-1928, Junta de Clasificación y Revisión, prófugos: Moraleja del Vino, Francisco Calvo Piorno. BOP 13-03-1929, Caja de Recluta 88, reclutas del 2.º llamamiento del reemplazo de 1928: Moraleja del Vino, Francisco Calvo Piorno. «Nicanor Calvo Piorno» solo sale en los boletines de 1920 ya aplicados.",
+      "people": [
+        "marcelina-calvo-piorno",
+        "francisco-calvo-piorno",
+        "nicanor-hijo-de-miguel-calvo-mendez",
+        "miguel-calvo-mendez"
+      ],
+      "status": "Aplicado.",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19131028_05310",
+        "https://archive.org/details/BoletinOficialZamora_19280123",
+        "https://archive.org/details/BoletinOficialZamora_19280718",
+        "https://archive.org/details/BoletinOficialZamora_19290313"
+      ]
+    },
+    {
+      "service": "FamilySearch, Argentina, Passenger Lists, 1901-1922 (colección 5000241, indexación parcial)",
+      "finding": "Sin Piorno de la familia ni Nicanor Calvo. Dos «Miguel Calvo» revisados en la página: vapor Sicilio, diciembre de 1911, 34 años, entre pasajeros baleares; vapor P. de Satrústegui, enero de 1910, sin edad, entre pasajeros catalanes y baleares, sin Lucía ni hijos en la página. No se pueden atribuir a la familia.",
+      "status": "Sin resultado."
+    },
+    {
+      "service": "FamilySearch, Uruguay, Passenger Lists, 1888-1980",
+      "finding": "Nicanor Calvo, 1911, Fray Bentos, 15 años, soltero, salido de Bilbao, viajando solo; otros Nicanor Calvo nacidos en 1884 y 1887. Ninguno encaja.",
+      "status": "Descartado."
+    },
+    {
+      "service": "FamilySearch, registros de Argentina, Brasil y Uruguay; búsqueda de texto completo «Nicanor Calvo»",
+      "finding": "Los Nicanor Calvo de Argentina son de familias argentinas de Entre Ríos y Buenos Aires; en Brasil no hay ningún Nicanor Calvo. Defunciones de niños o jóvenes llamados Nicanor en Brasil, 1908-1916: ninguna se puede atar a la familia. Pendiente: un «Nicanor Calvo» en una lista de pasajeros fluviales de Buenos Aires de febrero de 1917 (ark:/61903/3:1:3Q9M-CSTZ-39LQ, imagen 464), en una hoja doblada que oculta edad y nacionalidad.",
+      "status": "Sin resultado; una pista abierta."
+    },
+    {
+      "service": "Museu da Imigração de São Paulo, registros de matrícula de la Hospedaria",
+      "finding": "Ningún Piorno. Calvo con Miguel, Nicanor, Lucía o Jesús: ninguno de esta familia.",
+      "status": "Sin resultado."
+    },
+    {
+      "service": "CEMLA, buscador de llegadas a Argentina (cemla.com/buscador)",
+      "finding": "Pide un captcha; no se consultó.",
+      "status": "Pendiente."
+    }
+  ]
+}
