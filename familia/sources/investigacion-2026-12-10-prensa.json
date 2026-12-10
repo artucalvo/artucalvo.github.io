@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "batch": "Prensa Histórica (BVPH), 10-12-2026",
+  "method": "Búsqueda en el texto completo de la Biblioteca Virtual de Prensa Histórica (prensahistorica.mcu.es), que incluye el diario Imperio de Zamora (1936-1963), posterior a los fondos del Internet Archive ya consultados. Cada hallazgo se leyó en el texto OCR de la página (descargarTextoOCR.do), no solo en el extracto del buscador. Solo se aplican coincidencias con nombre y dos apellidos poco comunes en Zamora o con un dato más (dirección, cónyuge, pueblo).",
+  "applied": [
+    {"person": "africa-calvo-piorno", "finding": "Peluquería de señoras «La Barcelonesa», Cortinas de San Miguel 8, Zamora: anuncio de inauguración (Heraldo, 03-01-1936), patrona de la sección de barberos y peluqueros (Imperio, 09-10-1940; Heraldo, 10-01-1941; Imperio, 11-01-1941), «que dirige doña Africa Calvo Piorno» (Imperio, 13-08-1946). Los anuncios de 1936 dicen solo «señorita Africa Calvo», con la misma dirección.", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002257205", "https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000151760", "https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000151635"]},
+    {"person": "marcelina-calvo-piorno", "finding": "Registro Civil de Zamora, matrimonios: «Benigno Pacheco Maíllo con Marcelina Calvo Piorno» (Heraldo, 02-04-1937).", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002265895"]},
+    {"person": "nicanor-calvo-piorno", "finding": "Elecciones sindicales del Metal: especialista del grupo Fundición (Imperio, 14-10-1950) y del grupo Siderometalúrgico (Imperio, 19-10-1957); adjunto de mesa electoral (Imperio, 12-11-1954).", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000153730", "https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000156046", "https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000155114"]},
+    {"person": "julio-brioso-perez", "finding": "Ingresó como lego en el Colegio de Misioneros para Tierra Santa y Marruecos de Santiago el 27-10-1911 (Heraldo, 02-11-1911).", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002261777"]},
+    {"person": "angela-de-las-heras-prada", "finding": "Orden de pago de Clases Pasivas recibida en Hacienda de Zamora (Imperio, 04-11-1952).", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000154887"]},
+    {"person": "antonia-palmira-brioso-de-las-heras", "finding": "Natalicio de una niña, segunda hija; su marido Joaquín Losada, funcionario de la Comisaría de Abastecimientos y Transportes (Imperio, 05-12-1948). No se crea ficha para la niña, posiblemente viva.", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000152913"]},
+    {"person": "consuelo-devesa-blanco", "finding": "Casada con José Unzueta Romero (Imperio, 11-06-1954, natalicio; 04-02-1958, esposa del teniente de alcalde). La crónica de 1958 no nombra el pueblo en el pasaje leído.", "urls": ["https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000154995", "https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000156735"]}
+  ],
+  "discarded": [
+    {"finding": "P. Juan Devesa Blanco, mercedario, superior del monasterio de El Puig (1974-1977): el apellido Devesa Blanco es frecuente en Alicante y Valencia y nada lo une a Villardeciervos."},
+    {"finding": "Hortensia, Leonor y otros Fernández Unzueta de 1951-1955: prensa de Bilbao y Santander, sin relación con Villardeciervos."},
+    {"finding": "Luis Calvo Piorno, Palma de Mallorca, 1929: sin relación conocida."}
+  ],
+  "notSearched": ["FamilySearch sin sesión iniciada en el navegador: no da acceso a los bautismos de Buenos Aires (Vicenta, 1910) ni a los registros argentinos de los De las Heras y los Fernández Unzueta.", "BOE histórico: la búsqueda por texto no admite frases exactas y devuelve cientos de boletines sin el nombre; no se revisaron los PDF.", "Índice del padrón de Badalona de 1924 (PDF de 535 MB), sin revisar."]
+}
