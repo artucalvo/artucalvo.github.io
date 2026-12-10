@@ -118,7 +118,8 @@
       "father": "antonio-devesa-junquera",
       "mother": "petra-blanco-palmero",
       "observations": [
-        "El Heraldo de Zamora del 27 de abril de 1940 anuncia su petición de mano para José «Pepito» Unzueta, de Villardeciervos, hermano de Antonio Unzueta, capitán de Artillería en Medina del Campo, con boda prevista para la segunda quincena de mayo: https://archive.org/details/HeraldoDeZamora_19400427_13877"
+        "El Heraldo de Zamora del 27 de abril de 1940 anuncia su petición de mano para José «Pepito» Unzueta, de Villardeciervos, hermano de Antonio Unzueta, capitán de Artillería en Medina del Campo, con boda prevista para la segunda quincena de mayo: https://archive.org/details/HeraldoDeZamora_19400427_13877",
+        "Se casó con José Unzueta Romero: el diario Imperio los llama padres de un recién nacido en junio de 1954, y en febrero de 1958 nombra a «doña Consuelo Devesa, esposa del teniente de alcalde, don José Unzueta Romero», dama de honor en la entrega de una bandera al puesto de la Guardia Civil: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000154995 y https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000156735"
       ]
     },
     {
@@ -2486,7 +2487,9 @@
         "note": "Funeral en la iglesia de San Ildefonso, en Zamora."
       },
       "observations": [
-        "Lleva el nombre de un hermano mayor, nacido en Casaseca de las Chanas hacia 1899 y declarado prófugo en el reemplazo de 1920. La familia cree que fue el hijo que sus padres tuvieron que dejar enfermo en un hospital de Brasil al regresar a España."
+        "Lleva el nombre de un hermano mayor, nacido en Casaseca de las Chanas hacia 1899 y declarado prófugo en el reemplazo de 1920. La familia cree que fue el hijo que sus padres tuvieron que dejar enfermo en un hospital de Brasil al regresar a España.",
+        "Trabajaba en el ramo del metal: el diario Imperio lo cita como «especialista» del grupo de Fundición en las elecciones sindicales de Zamora de octubre de 1950 y del grupo Siderometalúrgico en las de octubre de 1957: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000153730 y https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000156046",
+        "En noviembre de 1954 fue designado adjunto de una mesa electoral de Zamora para la elección de concejales: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000155114"
       ]
     },
     {
@@ -2898,7 +2901,10 @@
         "date": "1969-10-26",
         "place": "Zamora",
         "note": "Iglesia de San Torcuato."
-      }
+      },
+      "observations": [
+        "El diario Imperio del 4 de noviembre de 1952, poco después de la muerte de su marido, cita a «Angela de las Heras Prada» entre quienes tenían en la Delegación de Hacienda de Zamora órdenes de pago de la Dirección General de la Deuda y Clases Pasivas: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000154887"
+      ]
     },
     {
       "id": "enrique-brioso-mena",
@@ -30928,7 +30934,15 @@
         "note": "Año que consta en el padrón de Badalona de 1921."
       },
       "observations": [
-        "Figura con sus padres en el padrón municipal de Badalona de 1921, en la calle de Rafael de Casanova, 75, nacida en 1913; como lugar de nacimiento solo se anotó «Zamora»: https://museudebadalona.cat/pdf/padrons/1921/Calle_de_Rafael_de_Casanova.pdf#page=35"
+        "Figura con sus padres en el padrón municipal de Badalona de 1921, en la calle de Rafael de Casanova, 75, nacida en 1913; como lugar de nacimiento solo se anotó «Zamora»: https://museudebadalona.cat/pdf/padrons/1921/Calle_de_Rafael_de_Casanova.pdf#page=35",
+        "Su matrimonio con Benigno Pacheco Maíllo figura entre las inscripciones del Registro Civil de Zamora que publicó el Heraldo de Zamora el 2 de abril de 1937: https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002265895"
+      ],
+      "marriages": [
+        {
+          "date": "1937",
+          "place": "Zamora",
+          "note": "Con Benigno Pacheco Maíllo."
+        }
       ]
     },
     {
@@ -30959,7 +30973,19 @@
         "Piorno"
       ],
       "father": "miguel-calvo-mendez",
-      "mother": "lucia-piorno-santiago"
+      "mother": "lucia-piorno-santiago",
+      "occupations": [
+        {
+          "name": "Peluquera",
+          "date": "1936",
+          "note": "Dirigía la peluquería de señoras «La Barcelonesa», en Zamora."
+        }
+      ],
+      "observations": [
+        "El Heraldo de Zamora del 3 de enero de 1936 anuncia para el lunes siguiente la inauguración del «Salón Peluquería de Señoras La Barcelonesa», con ondulación Marcel, ondulación permanente y manicura, «dirigida por la señorita Africa Calvo», en las Cortinas de San Miguel, n.º 8, principal primera, de Zamora: https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002257205",
+        "En octubre de 1940 y enero de 1941 figura como «Africa Calvo Piorno» entre los patronos de la sección de barberos y peluqueros de la Delegación Sindical de Zamora que recibían vales de jabón: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000151760",
+        "El diario Imperio del 13 de agosto de 1946 llama a «La Barcelonesa» «antigua y acreditada peluquería de señoras» de Zamora, «que dirige doña Africa Calvo Piorno, sita en las Cortinas de San Miguel»: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000151635"
+      ]
     },
     {
       "id": "constantino-brioso-de-las-heras",
@@ -31022,7 +31048,8 @@
         }
       ],
       "observations": [
-        "Su matrimonio con Joaquín Losada Núñez figura entre las inscripciones del Registro Civil que publicó el Heraldo de Zamora el 10 de mayo de 1941: https://archive.org/details/HeraldoDeZamora_19410510_14175"
+        "Su matrimonio con Joaquín Losada Núñez figura entre las inscripciones del Registro Civil que publicó el Heraldo de Zamora el 10 de mayo de 1941: https://archive.org/details/HeraldoDeZamora_19410510_14175",
+        "El diario Imperio del 5 de diciembre de 1948 anuncia que «nacida Antonia Brioso de las Heras», esposa de Joaquín Losada, «competente funcionario de la Comisaría de Abastecimientos y Transportes», había dado a luz a una niña, la segunda de sus hijos: https://prensahistorica.mcu.es/es/consulta/registro.do?id=11000152913"
       ]
     },
     {
@@ -31168,7 +31195,8 @@
         "El Boletín Oficial del Estado del 3 de diciembre de 1939 concede una pensión a «D. Julio Brioso Pérez y doña Juana Lafuente Casbac», padres del soldado de Infantería Juan Manuel Brioso Lafuente, y los da por residentes en Tardobispo: https://www.boe.es/gazeta/dias/1939/12/03/pdfs/BOE-1939-337.pdf#page=7",
         "El Boletín Oficial del Estado del 24 de septiembre de 1944 los vuelve a nombrar como padres del soldado Juan Manuel Brioso Lafuente, del regimiento de Infantería n.º 18, y los da por residentes en Huesca; escribe el segundo apellido de ella «Casbas» o «Cabas», con una letra borrosa: https://www.boe.es/gazeta/dias/1944/09/24/pdfs/BOE-1944-268.pdf#page=4",
         "En 1959, vecino de Huesca, pidió que los restos de su hijo Juan Manuel, enterrado en Teruel, se trasladaran al Valle de los Caídos; consta la solicitud, no que se hiciera el traslado (Archivo Histórico Provincial de Teruel, ES/AHPTE - GC/000335/0091): https://dara.aragon.es/opac/app/item?i=1158463",
-        "Su nieto escribe en «El Diario de Huesca. 125 años después» (2000) que se casó en la iglesia de San Jerónimo el Real de Madrid, sin dar la fecha, con Juana Lafuente Casbas, natural de Huesca, y que después volvieron a Huesca: https://studylib.es/doc/8491656/el-diario-de-huesca.-125-a%C3%B1os-despu%C3%A9s"
+        "Su nieto escribe en «El Diario de Huesca. 125 años después» (2000) que se casó en la iglesia de San Jerónimo el Real de Madrid, sin dar la fecha, con Juana Lafuente Casbas, natural de Huesca, y que después volvieron a Huesca: https://studylib.es/doc/8491656/el-diario-de-huesca.-125-a%C3%B1os-despu%C3%A9s",
+        "El Heraldo de Zamora del 2 de noviembre de 1911 publica que el rector del Colegio de Misioneros para Tierra Santa y Marruecos, en Santiago de Compostela, comunicó a efectos de la Ley de Quintas el ingreso en el Colegio, el 27 de octubre de 1911, «en concepto de lego», del «joven del pueblo de Tardobispo Julio Brioso Pérez». Después dejó el colegio y se casó: https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002261777"
       ]
     },
     {
