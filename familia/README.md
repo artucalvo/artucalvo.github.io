@@ -1708,3 +1708,14 @@ Las siete historias de la segunda entrega concuerdan con las transcripciones del
 El registro está en [`sources/investigacion-2026-12-09-ultimas-historias.json`](sources/investigacion-2026-12-09-ultimas-historias.json).
 
 **Decisión de la familia del 9-12-2026.** Al revisar las notas, la familia dio por seguras tres identificaciones que el Heraldo y el Boletín Oficial de Zamora hacen sin segundo apellido: Antonio Devesa Junquera era el «don Antonio Devesa» alcalde de Villardeciervos en 1930, y Nicanor Calvo Martín, el «Nicanor Calvo» de Casaseca de las Chanas que presentó garbanzos y guisantes en la exposición agrícola de Zamora de 1859 y que pagaba a plazos una finca de bienes nacionales entre 1882 y 1888. Ni sus observaciones ni las notas dicen ya «probablemente».
+
+### Continuación del 10-12-2026: Luis y Bernardo Martín Marqués Brioso
+
+La familia envió tres referencias sobre los canónigos Luis y Bernardo Martín Marqués Brioso. Se comprobaron en sus originales:
+
+- El padrón de 1774 para el repartimiento de arbitrios de Zamora, publicado por Enrique Fernández-Prieto en el *Anuario del Instituto de Estudios Zamoranos Florián de Ocampo* (1984), p. 281, cuenta entre los canónigos de la catedral a «Don Luis Martín, Canónigo. Su hermano Don Bernardo, Canónigo».
+- La Gaceta de Madrid da el nombre completo de los dos: el 6-11-1781, al nombrar prior a **Luis**, con retención de su canonjía, y el 12-04-1782, al nombrar a **Bernardo Martín Marqués Brioso** para la dignidad de tesorero y canonjía aneja de la misma catedral. La canonjía que ya tenía Bernardo pasó a don Lorenzo Bonifaz y Quintano.
+
+**Bernardo** tiene ficha nueva como hijo de Alonso Martín Brioso e Isabel Marqués Herrero, igual que Luis, porque el padrón lo llama su hermano y la Gaceta le da los mismos tres apellidos. No se han localizado su bautismo ni su muerte. Los dos tienen ahora en «Profesión» la canonjía y su dignidad, como los otros canónigos del árbol, y la ficha de Luis cita también el padrón. La nota de Luis pasa a nombrar a los dos hermanos.
+
+El registro está en [`sources/investigacion-2026-12-10.json`](sources/investigacion-2026-12-10.json).

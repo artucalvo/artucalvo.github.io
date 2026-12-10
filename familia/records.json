@@ -10411,11 +10411,52 @@
       ],
       "father": "alonso-martin-brioso",
       "mother": "isabel-marques",
+      "occupations": [
+        {
+          "name": "Canónigo de la catedral de Zamora",
+          "date": "1762",
+          "note": "Nombrado en 1762; en 1774 figura entre los canónigos con su hermano Bernardo."
+        },
+        {
+          "name": "Prior de la catedral de Zamora",
+          "date": "1781",
+          "note": "Dignidad que obtuvo conservando su canonjía."
+        }
+      ],
       "observations": [
         "La Gaceta de Madrid del 3 de agosto de 1762 publica su nombramiento para una canonjía de la catedral de Zamora, siendo colegial del Colegio Mayor de San Clemente de los Españoles de Bolonia: https://www.boe.es/gazeta/dias/1762/08/03/pdfs/GMD-1762-31.pdf#page=11",
+        "El padrón de 1774 para el repartimiento de arbitrios entre los vecinos de Zamora lo cuenta entre los canónigos de la catedral junto a su hermano Bernardo: «Don Luis Martín, Canónigo. Su hermano Don Bernardo, Canónigo». Lo publica Enrique Fernández-Prieto en el Anuario del Instituto de Estudios Zamoranos Florián de Ocampo (1984), p. 281: https://dialnet.unirioja.es/descarga/articulo/6578764.pdf#page=11",
         "La Gaceta de Madrid del 6 de noviembre de 1781 publica su nombramiento para la dignidad de prior de la catedral de Zamora, con retención de la canonjía que ya tenía en ella: https://www.boe.es/gazeta/dias/1781/11/06/pdfs/GMD-1781-89.pdf#page=7",
         "La partida de defunción de su madre, Isabel Marqués Herrero (1783), lo nombra como don Luis Martín, dignidad de prior de la Santa Iglesia de Zamora.",
         "Había muerto antes del 14 de noviembre de 1800: ese día se remitió a la Cámara una representación del obispo de Zamora sobre la dignidad de prior y las dos canonjías que habían quedado vacantes por muerte de don Agustín de la Iglesia y don Luis Martín, según la Real Carta Ejecutoria a favor del deán y cabildo de Zamora. No consta la fecha de su muerte: https://idus.us.es/server/api/core/bitstreams/ef3aa948-e094-46e3-a576-304f9c0fe332/content#page=55"
+      ]
+    },
+    {
+      "id": "bernardo-martin-marques-brioso",
+      "name": "Bernardo Martín Marqués Brioso",
+      "givenNames": "Bernardo",
+      "surnames": [
+        "Martín",
+        "Marqués",
+        "Brioso"
+      ],
+      "father": "alonso-martin-brioso",
+      "mother": "isabel-marques",
+      "occupations": [
+        {
+          "name": "Canónigo de la catedral de Zamora",
+          "date": "1774"
+        },
+        {
+          "name": "Tesorero de la catedral de Zamora",
+          "date": "1782",
+          "note": "Dignidad con canonjía aneja; la canonjía que ya tenía pasó a don Lorenzo Bonifaz y Quintano."
+        }
+      ],
+      "observations": [
+        "El padrón de 1774 para el repartimiento de arbitrios entre los vecinos de Zamora lo cuenta entre los canónigos de la catedral como hermano de don Luis Martín: «Don Luis Martín, Canónigo. Su hermano Don Bernardo, Canónigo». Lo publica Enrique Fernández-Prieto en el Anuario del Instituto de Estudios Zamoranos Florián de Ocampo (1984), p. 281: https://dialnet.unirioja.es/descarga/articulo/6578764.pdf#page=11",
+        "La Gaceta de Madrid del 12 de abril de 1782 publica su nombramiento, como don Bernardo Martín Marqués Brioso, para la dignidad de tesorero y canonjía aneja de la catedral de Zamora; la canonjía que ya tenía en ella se dio a don Lorenzo Bonifaz y Quintano: https://www.boe.es/gazeta/dias/1782/04/12/pdfs/GMD-1782-30.pdf#page=8",
+        "Se le tiene por hijo de Alonso Martín Brioso e Isabel Marqués Herrero, como a su hermano Luis, con quien comparte los apellidos Martín Marqués Brioso. No se han localizado su bautismo ni su muerte."
       ]
     },
     {

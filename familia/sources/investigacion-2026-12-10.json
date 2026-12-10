@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "batch": "Continuación del 10-12-2026: Luis y Bernardo Martín Marqués Brioso, canónigos de Zamora, comprobados en sus originales",
+  "searches": [
+    {
+      "service": "Enrique Fernández-Prieto, «El clero secular en Zamora, según el padrón que para el repartimiento de arbitrios entre todos los vecinos de la ciudad se formalizó el año 1774», Anuario del Instituto de Estudios Zamoranos Florián de Ocampo, 1984, pp. 281-283 (Dialnet, artículo 6578764, p. 11 del PDF)",
+      "reviewed": "Leída en la imagen de la página 281, la primera del artículo; la siguiente lleva el número 282.",
+      "finding": "Entre las «Dignidades y Canónigos» de la catedral: «Don Luis Martín, Canónigo. Su hermano Don Bernardo, Canónigo». En ese año el prior era don José Manjón y el tesorero, don José de Boza.",
+      "people": [
+        "luis-martin-marques-brioso",
+        "bernardo-martin-marques-brioso"
+      ],
+      "status": "Aplicado."
+    },
+    {
+      "service": "Gazeta de Madrid, n.º 89, 6-11-1781, p. 7 del PDF",
+      "reviewed": "Texto del PDF; ya leída el 09-12-2026.",
+      "finding": "«para la Dignidad de Prior de la Iglesia Catedral de Zamora á D. Luis Martin Marques Brioso, con retención de la Canongía que goza en ella».",
+      "people": [
+        "luis-martin-marques-brioso"
+      ],
+      "status": "Ya aplicado; se confirma el nombre completo."
+    },
+    {
+      "service": "Gazeta de Madrid, n.º 30, 12-04-1782, p. 308 (p. 8 del PDF), «Madrid 12 de Abril»",
+      "reviewed": "Leída en la imagen de la página.",
+      "finding": "«para la Dignidad de Tesorero y Canongía anexâ de la Catedral de Zamora á D. Bernardo Martin Marques Brioso; y para la Canongía que este obtiene en la propia á D. Lorenzo Bonifaz y Quintano».",
+      "people": [
+        "bernardo-martin-marques-brioso"
+      ],
+      "status": "Aplicado. Bernardo tiene ficha nueva como hijo de Alonso Martín Brioso e Isabel Marqués Herrero, por ser hermano de Luis y compartir con él los apellidos Martín Marqués Brioso."
+    }
+  ]
+}
