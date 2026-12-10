@@ -60,7 +60,7 @@ node --test familia/build-data.test.mjs familia/tree-layout.test.mjs
 
 ## Notas
 
-La pestaña «Notas», después de «Personas», «Apellidos» y «Lugares», reúne hasta cincuenta datos llamativos del árbol: únicos, curiosos, trágicos o de los que estar orgullosos. Se escriben en `familia/notes.json`:
+La pestaña «Notas», después de «Personas», «Apellidos» y «Lugares», reúne hasta sesenta datos llamativos del árbol: únicos, curiosos, trágicos o de los que estar orgullosos. Se escriben en `familia/notes.json`:
 
 ```json
 { "notes": [{ "text": "Un párrafo de una a tres líneas.", "people": ["id-de-una-persona"] }] }

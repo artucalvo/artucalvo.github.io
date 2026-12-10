@@ -235,10 +235,10 @@ test('person data, the catalog and the notes contain no file attribution or file
   for (const person of records.values()) check(person, person.id);
 });
 
-test('the notes are at most fifty short paragraphs about people in the published tree', async () => {
+test('the notes are at most sixty short paragraphs about people in the published tree', async () => {
   const { notes } = JSON.parse(await readFile(new URL('data/notes.json', import.meta.url), 'utf8'));
   const catalog = JSON.parse(await readFile(new URL('data/catalog.json', import.meta.url), 'utf8'));
-  assert.ok(notes.length > 0 && notes.length <= 50, `${notes.length} notes`);
+  assert.ok(notes.length > 0 && notes.length <= 60, `${notes.length} notes`);
   assert.equal(catalog.stats.notes, notes.length);
   for (const [index, note] of notes.entries()) {
     // At most three lines in the index dialog on a computer; check longer ones in a browser.
