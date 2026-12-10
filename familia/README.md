@@ -1719,3 +1719,7 @@ La familia envió tres referencias sobre los canónigos Luis y Bernardo Martín 
 **Bernardo** tiene ficha nueva como hijo de Alonso Martín Brioso e Isabel Marqués Herrero, igual que Luis, porque el padrón lo llama su hermano y la Gaceta le da los mismos tres apellidos. No se han localizado su bautismo ni su muerte. Los dos tienen ahora en «Profesión» la canonjía y su dignidad, como los otros canónigos del árbol, y la ficha de Luis cita también el padrón. La nota de Luis pasa a nombrar a los dos hermanos.
 
 El registro está en [`sources/investigacion-2026-12-10.json`](sources/investigacion-2026-12-10.json).
+
+### Continuación del 10-12-2026 (II): prensa de posguerra en la Biblioteca Virtual de Prensa Histórica
+
+La Biblioteca Virtual de Prensa Histórica tiene en texto completo el diario *Imperio* de Zamora (1936-1963), posterior a los fondos del Internet Archive usados hasta ahora. Cada hallazgo se leyó en el texto de la página. Se añaden la peluquería de señoras «La Barcelonesa» de **África Calvo Piorno** (abierta en enero de 1936 en las Cortinas de San Miguel), el matrimonio de **Marcelina Calvo Piorno** con Benigno Pacheco Maíllo (1937), el trabajo de **Nicanor Calvo Piorno** en el ramo del metal (1950-1957), el ingreso de **Julio Brioso Pérez** como lego en el Colegio de Misioneros de Tierra Santa de Santiago (1911) y datos menores de **Ángela de las Heras Prada**, **Antonia Palmira Brioso de las Heras** y **Consuelo Devesa Blanco**. El registro está en [`sources/investigacion-2026-12-10-prensa.json`](sources/investigacion-2026-12-10-prensa.json).
