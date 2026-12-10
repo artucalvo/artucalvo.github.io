@@ -1728,3 +1728,5 @@ No aparece ningún hijo nacido antes que sus padres ni después de la muerte de 
 
 - **Corrección aplicada.** El matrimonio de Juana Lafuente Casbas no tenía el lugar ni la nota que sí constan en el de su marido, Julio Brioso Pérez: se copian (Madrid, San Jerónimo el Real, según su nieto).
 - **Pendiente para la familia.** Juan Martín Hernández tiene ahora el bautismo del 22-11-1683 en Sanzoles y la boda del 21-01-1697 en Casaseca de las Chanas, así que se habría casado con trece años y dos meses, por debajo de los catorce que exigía la Iglesia a los varones. El lote QUINTOS había dejado fuera las dos fechas por esta razón; la undécima sesión de lectura de fotografías (12-11-2026) las incorporó desde las partidas sin volver sobre la incompatibilidad. Una de las dos partidas puede ser de un homónimo. La familia decidió el 10-12-2026 dejar la ficha como está.
+
+Con la sesión de la familia en FamilySearch se añaden a **Evaristo de las Heras Prada** su llegada a Buenos Aires en 1909, el índice de su matrimonio en Rosario con los padres de su mujer y el bautismo de su hijo Benito Alejandro (1915). Lo buscado sin resultado se anota en el mismo registro.
