@@ -1730,3 +1730,12 @@ No aparece ningún hijo nacido antes que sus padres ni después de la muerte de 
 - **Pendiente para la familia.** Juan Martín Hernández tiene ahora el bautismo del 22-11-1683 en Sanzoles y la boda del 21-01-1697 en Casaseca de las Chanas, así que se habría casado con trece años y dos meses, por debajo de los catorce que exigía la Iglesia a los varones. El lote QUINTOS había dejado fuera las dos fechas por esta razón; la undécima sesión de lectura de fotografías (12-11-2026) las incorporó desde las partidas sin volver sobre la incompatibilidad. Una de las dos partidas puede ser de un homónimo. La familia decidió el 10-12-2026 dejar la ficha como está.
 
 Con la sesión de la familia en FamilySearch se añaden a **Evaristo de las Heras Prada** su llegada a Buenos Aires en 1909, el índice de su matrimonio en Rosario con los padres de su mujer y el bautismo de su hijo Benito Alejandro (1915). Lo buscado sin resultado se anota en el mismo registro.
+
+### El hijo perdido en América, 10-12-2026
+
+La familia preguntó por el hijo que Miguel Calvo Méndez y Lucía Piorno Santiago habrían dejado enfermo en América. El edicto de 1920 ya lo identificaba como **Nicanor Calvo Piorno**, «de Miguel y Lucía», natural de Casaseca de las Chanas. Dos datos nuevos acotan la historia:
+
+- **Marcelina Calvo Piorno** se inscribió en el Registro Civil de Zamora en octubre de 1913, así que la familia, que estaba en Buenos Aires en 1910, había vuelto para entonces. Su nacimiento pasa a Zamora.
+- **Francisco Calvo Piorno**, que vivía con sus padres en Badalona, fue citado por edicto y declarado prófugo en el reemplazo de 1928, y en 1929 figura ya entre los reclutas. Ser prófugo en 1920 no prueba, por tanto, que Nicanor siguiera en América. Se anota en las fichas de los dos hermanos.
+
+No se encontró rastro de Nicanor en las listas de pasajeros de Argentina y Uruguay, en los registros de Argentina y Brasil de FamilySearch ni en la Hospedaria de Imigrantes de São Paulo. El buscador del CEMLA, que consultó la familia, no tiene a Nicanor ni a ningún Miguel Calvo con la edad de su padre. El registro está en [`sources/investigacion-2026-12-10-hijo-perdido.json`](sources/investigacion-2026-12-10-hijo-perdido.json).

@@ -2574,6 +2574,7 @@
       ],
       "observations": [
         "El padrón municipal de Badalona de 1921 lo recoge como bracero en la calle de Rafael de Casanova, 75, con cinco años de residencia en la ciudad, junto a su mujer y sus hijos Jesús, Francisco, Vicenta, Marcelina y Juan. Vicenta figura nacida en Buenos Aires en 1910, lo que sitúa a la familia en Argentina por entonces. En la hoja no aparecen Nicanor ni África: https://museudebadalona.cat/pdf/padrons/1921/Calle_de_Rafael_de_Casanova.pdf#page=35",
+        "En octubre de 1913 la familia ya había vuelto de América: su hija Marcelina se inscribió entonces en el Registro Civil de Zamora: https://archive.org/details/HeraldoDeZamora_19131028_05310",
         "Según la tradición familiar, Miguel Calvo y Lucía Piorno emigraron a Buenos Aires y después a Brasil, y al volver a España dejaron en un hospital de allí a uno de sus hijos, muy enfermo, porque su barco estaba a punto de zarpar. La familia cree que fue su hijo mayor, Nicanor, nacido hacia 1899, al que en 1920 el Ayuntamiento de Casaseca de las Chanas no pudo citar para el reemplazo y que fue declarado prófugo.",
         "La hoja del padrón de Badalona de 1921 le da 50 años y como año de nacimiento 1870, no 1872 como su partida de bautismo, que se mantiene. Según la hoja, sabía leer y escribir."
       ]
@@ -30852,7 +30853,8 @@
       "observations": [
         "El Boletín Oficial de Zamora del 2 de febrero de 1920 lo cita por edicto para el reemplazo del Ejército de ese año, como natural de Casaseca de las Chanas e hijo de Miguel y Lucía, por no haber podido ser citado personalmente: https://archive.org/details/BoletinOficialZamora_19200202",
         "El Boletín Oficial de Zamora del 27 de agosto de 1920 lo incluye entre los mozos del reemplazo de 1920 declarados prófugos: https://archive.org/details/BoletinOficialZamora_19200827",
-        "Según la tradición familiar, Miguel Calvo y Lucía Piorno emigraron a Buenos Aires y después a Brasil, y al volver a España dejaron en un hospital de allí a uno de sus hijos, muy enfermo, porque su barco estaba a punto de zarpar. La familia cree que ese hijo fue este Nicanor y que por eso sus padres dieron el mismo nombre al hijo que nació en Badalona en 1916."
+        "Según la tradición familiar, Miguel Calvo y Lucía Piorno emigraron a Buenos Aires y después a Brasil, y al volver a España dejaron en un hospital de allí a uno de sus hijos, muy enfermo, porque su barco estaba a punto de zarpar. La familia cree que ese hijo fue este Nicanor y que por eso sus padres dieron el mismo nombre al hijo que nació en Badalona en 1916.",
+        "Su hermano Francisco, que vivía con sus padres en Badalona, fue también citado por edicto y declarado prófugo en el reemplazo de 1928 antes de regularizar su situación. Por eso ser declarado prófugo en 1920 no prueba por sí solo que Nicanor siguiera en América; sí consta que no vivía con sus padres en Badalona en 1921."
       ]
     },
     {
@@ -30897,7 +30899,9 @@
         "note": "Año que consta en el padrón de Badalona de 1921."
       },
       "observations": [
-        "Figura con sus padres en el padrón municipal de Badalona de 1921, en la calle de Rafael de Casanova, 75, nacido en 1907 en «Moraleja», provincia de Zamora, que se entiende Moraleja del Vino, vecina de Casaseca de las Chanas: https://museudebadalona.cat/pdf/padrons/1921/Calle_de_Rafael_de_Casanova.pdf#page=35"
+        "Figura con sus padres en el padrón municipal de Badalona de 1921, en la calle de Rafael de Casanova, 75, nacido en 1907 en «Moraleja», provincia de Zamora, que se entiende Moraleja del Vino, vecina de Casaseca de las Chanas: https://museudebadalona.cat/pdf/padrons/1921/Calle_de_Rafael_de_Casanova.pdf#page=35",
+        "El Boletín Oficial de Zamora del 23 de enero de 1928 lo cita por edicto para el reemplazo de ese año, en Moraleja del Vino, como hijo de Miguel y Lucía, y el del 18 de julio de 1928 lo incluye entre los mozos declarados prófugos. La familia vivía entonces en Badalona: https://archive.org/details/BoletinOficialZamora_19280123 https://archive.org/details/BoletinOficialZamora_19280718",
+        "El Boletín Oficial de Zamora del 13 de marzo de 1929 lo nombra, por Moraleja del Vino, en la relación de reclutas del segundo llamamiento del reemplazo de 1928, así que su situación se resolvió: https://archive.org/details/BoletinOficialZamora_19290313"
       ]
     },
     {
@@ -30931,10 +30935,12 @@
       "mother": "lucia-piorno-santiago",
       "birth": {
         "date": "1913",
-        "note": "Año que consta en el padrón de Badalona de 1921."
+        "note": "Año que consta en el padrón de Badalona de 1921; su nacimiento se inscribió en el Registro Civil de Zamora en octubre de 1913.",
+        "place": "Zamora"
       },
       "observations": [
         "Figura con sus padres en el padrón municipal de Badalona de 1921, en la calle de Rafael de Casanova, 75, nacida en 1913; como lugar de nacimiento solo se anotó «Zamora»: https://museudebadalona.cat/pdf/padrons/1921/Calle_de_Rafael_de_Casanova.pdf#page=35",
+        "Su nacimiento figura entre las inscripciones del Registro Civil de Zamora que publicó el Heraldo de Zamora el 28 de octubre de 1913, lo que indica que para entonces la familia ya había vuelto de América: https://archive.org/details/HeraldoDeZamora_19131028_05310",
         "Su matrimonio con Benigno Pacheco Maíllo figura entre las inscripciones del Registro Civil de Zamora que publicó el Heraldo de Zamora el 2 de abril de 1937: https://prensahistorica.mcu.es/es/consulta/registro.do?id=10002265895"
       ],
       "marriages": [
