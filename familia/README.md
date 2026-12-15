@@ -151,7 +151,7 @@ Quedan pendientes de una decisión de la familia, sin cambios, otras grafías de
 
 ## Alcance y procedencia de los datos
 
-El archivo contiene mil sesenta y cinco personas y hasta catorce generaciones conectadas, con Arturo Calvo Devesa como punto de partida. Las generaciones más lejanas se alcanzan a través de antepasados que aparecen en dos posiciones del árbol, como Francisco Hernández Nieto y Teresa Gaitán Rodríguez, padres de Teodora Hernández Gaitán, o la pareja compartida por Margarita y Fernando Girón Fernández, que aparecen en generaciones distintas. La decimocuarta se alcanza a través de María Carrascal Trigo, abuela de Jerónima Pérez Luelmo: `TATARABUELOS SEXTOS.docx` la hace hija de Manuel Carrascal Bragado e Inés Trigo Luelmo, que ya eran antepasados de Arturo por otra línea. La ficha de Arturo incluye únicamente el nombre, el lugar de nacimiento, Zamora, y los enlaces a sus padres. Sus padres son Bernardo Calvo Brioso y M. Devesa Herrero. Los datos de estas tres personas proceden de la información aportada por la familia; no se añaden fechas ni otros detalles no facilitados.
+El archivo contiene mil sesenta y cinco personas y hasta catorce generaciones conectadas, con Arturo Calvo Devesa como punto de partida. (Es el recuento del lote inicial. Tras la revisión del 15 de diciembre de 2026 son 1.884 fichas, de las que se publican 1.870; 1.227 son antepasados directos de Arturo y la línea más larga alcanza dieciséis generaciones.) Las generaciones más lejanas se alcanzan a través de antepasados que aparecen en dos posiciones del árbol, como Francisco Hernández Nieto y Teresa Gaitán Rodríguez, padres de Teodora Hernández Gaitán, o la pareja compartida por Margarita y Fernando Girón Fernández, que aparecen en generaciones distintas. La decimocuarta se alcanza a través de María Carrascal Trigo, abuela de Jerónima Pérez Luelmo: `TATARABUELOS SEXTOS.docx` la hace hija de Manuel Carrascal Bragado e Inés Trigo Luelmo, que ya eran antepasados de Arturo por otra línea. La ficha de Arturo incluye únicamente el nombre, el lugar de nacimiento, Zamora, y los enlaces a sus padres. Sus padres son Bernardo Calvo Brioso y M. Devesa Herrero. Los datos de estas tres personas proceden de la información aportada por la familia; no se añaden fechas ni otros detalles no facilitados.
 
 Los documentos DOCX recibidos pertenecen a la ascendencia de Bernardo Calvo Brioso. No se han atribuido esos antepasados a la rama Devesa Herrero. La ascendencia materna de Arturo se inicia con el lote de fotografías descrito al final de este README. Los títulos de los documentos DOCX se interpretan respecto de Bernardo:
 
@@ -1739,3 +1739,90 @@ La familia preguntó por el hijo que Miguel Calvo Méndez y Lucía Piorno Santia
 - **Francisco Calvo Piorno**, que vivía con sus padres en Badalona, fue citado por edicto y declarado prófugo en el reemplazo de 1928, y en 1929 figura ya entre los reclutas. Ser prófugo en 1920 no prueba, por tanto, que Nicanor siguiera en América. Se anota en las fichas de los dos hermanos.
 
 No se encontró rastro de Nicanor en las listas de pasajeros de Argentina y Uruguay, en los registros de Argentina y Brasil de FamilySearch ni en la Hospedaria de Imigrantes de São Paulo. El buscador del CEMLA, que consultó la familia, no tiene a Nicanor ni a ningún Miguel Calvo con la edad de su padre. El registro está en [`sources/investigacion-2026-12-10-hijo-perdido.json`](sources/investigacion-2026-12-10-hijo-perdido.json).
+
+## Revisión de coherencia y continuación en línea del 15 de diciembre de 2026
+
+La familia pidió revisar a fondo la coherencia del árbol y ampliarlo con lo que hubiera en línea. Se hicieron dos cosas. Primero se leyeron las 1.821 fichas, transcripción por transcripción, contra sus propios datos y contra las fichas que cada partida nombra. Después se barrió el texto completo del Internet Archive (Boletín Oficial de Zamora, Heraldo de Zamora y otras colecciones) con los nombres y los pares de apellidos del árbol. El archivo pasa de 1.821 a 1.884 fichas (1.870 publicadas). No cambia ningún antepasado directo: todo lo añadido son hermanos, cónyuges de segundas nupcias, enlaces con un progenitor que ya tenía ficha y observaciones. El registro, con cada cambio, cada pregunta y cada pista, está en [`sources/investigacion-2026-12-15.json`](sources/investigacion-2026-12-15.json).
+
+### Segundo progenitor acreditado por una partida
+
+Muchos hermanos de antepasados tenían enlazado solo al progenitor en cuya partida de entierro se les nombra. Se enlaza al otro cuando una partida ya transcrita lo acredita, con tres criterios:
+
+- **A.** La partida atribuye los hijos al matrimonio con el cónyuge que nombra («hijos legítimos y de Sebastiana Maiordomo su primera mujer», «los seis hijos de su matrimonio con Luis Méndez»).
+- **B.** El hijo figura en las partidas de los dos cónyuges.
+- **A′.** La partida de la madre la llama mujer o viuda del padre y da a los hijos el apellido de él.
+
+No se enlaza por la sola deducción de que a la persona se le conoce un único matrimonio; es la primera pregunta para la familia. Con estos criterios se añaden 106 enlaces a 35 progenitores: Alonso Sesma Ortizo (3 hijos), Catalina Delgado Jurado (1), Atilano Zurdo (3), Felipa Martín Hernández (2), Feliciana Maíllo Morales (3), Josefa de Paz Pérez (5), Fernando Maíllo Rodríguez (2), Luisa Alonso Delgado (4), Manuel Sánchez Durán (2), Andrés Méndez Martín (3), Águeda Fierro Blanco (4), Micaela Antón Figal (5), Isabel María Delgado Ramos (2), Mónica Domínguez Martín (3), Lucía Velasco (5), Teresa Lorenzo de la Iglesia (2), Bernardo Víctor Rabanal Fernández (1), Francisco Carretero Galán (4), Catalina Matos Ruiz (2), Margarita Luelmo Nieto (1), Pedro Ponce Zamora (5), Úrsula Martín Delgado (1), Teodora Alonso Delgado (5), José Sastre Rodrigo (3), Juan Gonzalo Diego (1), Juan Brioso Luelmo (1), Emerenciana Martín Asensio (2), Francisco Carbajal Alonso (5), Isabel Salvador (2), Ángela Pozo (1), Manuela Diego (5), Antón Martín (7), Pedro Martín Cordero (2), María Antón Pozo (6) y Juan Mayordomo (3). Cada hijo lleva una observación con la partida que lo acredita.
+
+Los cinco hijos de Ana Chico quedan así enlazados también con Pedro Ponce Zamora: la partida de ella (1737) la llama su mujer y los nombra hijos legítimos y herederos. La de él (1739) dice que dejaba seis hijos sin nombrarlos; el sexto sigue sin ficha.
+
+### Hermanos y cónyuges nombrados en partidas ya transcritas
+
+Se crean 63 fichas, todas de personas que nombra una partida que el árbol ya tenía:
+
+- **Cuatro cónyuges** de antepasados directos con hijos documentados de ese matrimonio: Lucía Velasco, tercera mujer de Alonso de las Heras Pozo; Bernardo Martín, segundo marido de Rosa Izquierdo Terrón; Aniceto Sevillano, segundo marido de María Juana Morales Valladolid, y Manuel de Almancaya, primer marido de Margarita Luelmo Nieto. Con ellos, sus hijos Sebastiana y Prudencia Martín Izquierdo, Bernardo Sevillano Morales, y Margarita y Luis de Almancaya Luelmo.
+- **Hermanos con sus dos padres** (criterios A, B o A′): Teresa y Mateo Carretero Galán; Esteban Martín Brioso, canónigo magistral de Ávila; María Alonso Delgado; María, Ángela, Micaela, Domingo y Teresa Fierro de las Infantas; Manuel, Miguel, Catalina y María Gonzalo Diego; José, María, Manuel y Ana Martín Jorge; María, Josefa, Bárbara, Teresa, Clara, Micaela y Atilana Zurdo Vega; Luis, Bernardo y Feliciano Ramos Montalvo, y María, Manuela y Catalina Vega Rodrigo.
+- **Hermanos con un solo progenitor**, porque la partida no nombra al otro como tal: Vicente, Andrés, María, José y Alonso de Mena Martín (de Francisco de Mena Román); Josefa, Manuel, Rosa, Baltasar, Isabel y Ángela Bragado Macías (de Francisco Bragado Rivero); Santiago, Anacleto y Juana Morales Valladolid (de Antonia Valladolid Ocampo); Fernando y Francisca Pérez Hernández (de Casilda Hernández Lachón); Eugenia, Andrés y Manuel Moreno (de Antonio Moreno Isidro); María Antonia y Teresa Maíllo de Herrera (de Domingo Maíllo); Juan Zurdo (de Matías Zurdo); Domingo Zurdo (de Atilano Zurdo), y Bernardo Calvo Salvador (de Pedro Calvo Pérez). Los segundos apellidos deducidos llevan su observación.
+
+### Fechas, lugares y contrastes
+
+- **Luisa Martín Izquierdo**: la partida solo expresa el entierro, el 4 de abril de 1764; la muerte pasa al día 3, según la regla del árbol.
+- **Atilano Carretero Ramírez**: el año de su partida es en parte ilegible («mil […]cientos y uno»); solo puede ser 1801, porque nació en 1728 y casó en 1753. Muerte el 13 y entierro el 14 de septiembre de 1801, en Peleas de Arriba.
+- Quince entierros «en esta Yglesia» y un bautismo no tenían lugar, aunque la misma partida ya lo daba para la muerte o el nacimiento: se completan (Morales del Vino y Casaseca de las Chanas).
+- Se estrechan cuatro notas de nacimiento que otros datos del árbol acotan: Bernardo Calvo Alonso casó en 1704, de modo que él y sus padres, Pedro Calvo y Antonia Alonso, nacieron mucho antes de 1718; Manuela Garrido declara 33 años en el Catastro de 1751.
+- Dos partidas de entierro dan una edad que no cuadra con el bautismo, y se anota: Tomasa Tuda Feltrero (62 años; tenía 48) y Francisca Roncero Pérez (44; tenía 35).
+- Se añaden observaciones de contraste, sin cambiar ningún dato, donde dos partidas se contradicen: el apellido de la madre de Tomasa Porras (Gonzalo o González), la naturaleza de María Vega (Fadón o Gáname), las listas de hijos de Catalina Matos, de Manuel Martín y Catalina Jorge, y el indicio de que el Juan Marqués marido de Luisa Portales sea Juan Marqués Nieto.
+
+Las comprobaciones automáticas de fechas (bautismo antes del nacimiento, entierro antes de la muerte, hijos anteriores a sus padres, bodas posteriores a una muerte) no señalan nada nuevo, fuera de lo que aquí se corrige o se pregunta más abajo.
+
+### Boletín Oficial de Zamora y Heraldo de Zamora (Internet Archive)
+
+Cada hallazgo se leyó en el texto OCR del número completo y lleva su enlace en la ficha. Con dos apellidos, pueblo y época se da por seguro; con un apellido o alguna duda, la observación empieza por «Probablemente».
+
+- **Florencio Brioso Alonso** fue maestro de la escuela incompleta mixta de Tardobispo al menos de 1877 a 1883. En febrero de 1894 ganó por concurso de ascenso la escuela elemental de niños de Entrala, con 625 pesetas, tras 22 años y 7 meses de servicios y una «rehabilitación que obtuvo por Real orden de 8 de Diciembre de 1892». Seguía en Entrala en diciembre de 1898 y murió en activo antes de que en 1902 se concediera la pensión a su viuda.
+- **Tomás Brioso de Mena** murió en Zamora en febrero de 1941, a los 66 años, y figura entre los adjuntos y suplentes del juzgado municipal de Tardobispo para 1919. **Genaro Brioso de Mena** es probablemente el «German Brioso-Mena, de 81 años» que el Heraldo da por muerto en Zamora al empezar 1935. **Alejo Girón Alonso** había muerto antes de diciembre de 1883.
+- **Alonso Brioso Cabrero** votó en julio de 1839 en el distrito de Zamora. **Manuel Bragado Calabaza** figura por Peleas de Arriba en 1840 y en 1844 llevaba en arriendo un quiñón del convento de Valparaíso. **Petra Piorno Tuda** murió probablemente en Zamora en septiembre de 1905.
+- En **Villardeciervos**: a Alonso Blanco Romero lo aprehendieron los carabineros en la posada de Villafer el 5 de enero de 1856, con otros tres paisanos, diecisiete fardos de géneros y nueve caballerías mayores; Francisco Junquera Baladrón fue citado en 1853 en la causa contra Gregorio Crespo y Francisco Junquera Bobo; Miguel Fernández Román registró en 1845 una mina de antimonio, «San Marcos», en Ferreras de Abajo; Juan Romero Pérez compró bienes nacionales en 1844, entre ellos un quiñón de la iglesia de Pozuelo de Tábara; Santiago Vega Ferreras pleiteaba en 1848 por la nulidad del testamento de María de Vega y fue demandado, con su sobrino José Blanco Vega, por la herencia del presbítero don Antonio Vega Ferreras (sentencia de 1887); Manuel Devesa Romero votó en 1851 y contribuyó en 1852 al Hospital de la Princesa; Pedro Palmero Gallego votó en 1867 y vivía en 1888, como Antonio Junquera Bobo; Avelino Unzueta Fernández tuvo cargos municipales entre 1910 y 1922, y José Cuesta Unzueta fue fiscal municipal en 1891-1893 y concejal en 1913.
+- Cuatro de estas menciones confirman apellidos que el árbol había deducido: el segundo de Alejo Girón Alonso, Francisco Junquera Baladrón y Pedro Palmero Gallego, y los dos de Manuel Bragado Calabaza.
+
+### Los Martín Brioso: Bolonia, la Tierra del Vino y Tordesillas
+
+- **Luis Martín Marqués Brioso**, a quien la Gaceta de 1762 llamaba colegial de San Clemente de Bolonia, tiene expediente en el Catálogo del Archivo del Colegio de España (Bolonia, 1981), a nombre de «Luis Martín Marqués de Brioso»: lo presentaron el prior y cabildo de Ávila el 30 de agosto de 1752 y el Consejo de Castilla ordenó el 14 de noviembre que la beca se le diese a él. Su tío **Esteban Martín Brioso**, magistral de Ávila, escribió al Colegio el 20 de septiembre. El Internet Archive solo deja buscar en ese libro, no leerlo, y así se advierte en las dos fichas.
+- **Alonso Martín Brioso**, su padre, había sido procurador del partido de la Tierra del Vino: el 25 de noviembre de 1746 se repartieron entre los pueblos 2.000 reales de su alcance, según el catálogo del Archivo Municipal de Zamora de M.ª del Carmen Pescador del Hoyo (1948).
+- La Gaceta de Madrid del 15 de febrero de 1805 nombra corregidor de letras de Tordesillas a un don **Alonso Martín Marqués Brioso**. Será de la familia, quizá el Alonso que en 1751 tenía 13 años, pero no consta su filiación y no se crea ficha; se anota en la de Alonso Martín Brioso.
+- El mismo catálogo de Zamora recoge una provisión del 14 de noviembre de 1783 que concede dos meses de licencia al preso Bernardo Calvo, vecino de Casaseca de las Chanas, labrador y ganadero, recluido por pastar sus ganados en las viñas del marqués de Villagodio. Probablemente es **Bernardo Calvo Salvador**, tío de Lucas Calvo Alonso, vecino de Casaseca en 1788.
+
+### Descartado y pistas
+
+No se aplican, entre otras, la doña Francisca de Mena Santamaría muerta en Zamora antes de 1902 (sus herederos, los Ruy-Wamba de Mena, la hacen de otra generación), el José Blanco Vega concejal de Casaseca de Campeán, ni las cartas de un obispo de Tucumán a un «Dr. D. Esteban Martín Brioso, canónigo de Toledo», cuyas citas no concuerdan en la fecha. Quedan como pistas, sin tocar las fichas, los posibles hermanos que llevan los apellidos de una familia del árbol (Pedro Vega Ferreras, Joaquín Junquera Baladrón, Teresa y Francisco Junquera Bobo, Manuel y Félix Santamaría Ramos, Galo Rabanal Ibáñez, Pedro y Pablo Devesa Romero) y los cargos de Pablo y Tomás de Mena Santamaría en Tardobispo.
+
+### Preguntas para la familia
+
+1. ¿Se enlaza al segundo progenitor cuando la partida no lo nombra pero solo se conoce un matrimonio? Afecta a los nueve grupos de hermanos con un solo progenitor.
+2. ¿El Juan Marqués marido de Luisa Portales es Juan Marqués Nieto?
+3. Manuel Marqués Esteban dejó «doce hijos» (1750) y la partida de Josefa Casaseca nombra diez (1753), sin José, a quien da poder. El árbol solo tiene a María: ¿se añaden los demás?
+4. Tomasa Porras: ¿Gonzalo, como su bautismo, o González? María Vega: ¿natural de Gáname?
+5. ¿«Andrés» es Andrea, e «Isidro» es José, en las partidas de los Pérez Matos y los Carretero Pérez? ¿Se añaden Andrés y Catalina Martín, que solo nombra la partida de su padre (1731)?
+6. Lecturas que conviene repetir en la imagen: el nombre del hijo cura de Arcenillas de Luis Martín, «Micaela» Fierro, el hijo ilegible de Blas Gonzalo, el año de Atilano Carretero y el día del bautismo de María Peña Domínguez («Domingo beinti cuatro», que fue lunes).
+7. El entierro que lleva la ficha de Josefa Carrasco Gil es el de la mujer de Agustín de Llamas: ¿es una homónima?
+8. María Esteban Roncero deja en 1735 una herreñal «a su Madre María Esteva», no a Manuela Roncero. La madre de Inés Román es María Hernández en dos partidas e Inés en otras dos, y su bautismo llama a la madrina «Ynés de Mello su abuela».
+9. Francisco Domínguez Blanco será hijo de la primera mujer de su padre, Catalina Carrasco, y no de Emerenciana Blanco.
+10. Andrés Méndez Martín y María de Lera Rodríguez serían parientes en tercero con cuarto grado según el árbol, pero su boda (1773) no menciona impedimento.
+11. Pedro Salvador Hernández: el día de su nacimiento no sale de la partida, y las cuatro hijas tomadas de Geneanet no cuadran entre sí.
+12. Faltan en las fichas el segundo matrimonio de Vicenta Martínez Juárez, con don José Romero, y el de Manuel Unzueta Bobillo, con Francisca Rodríguez. El testamento de Vicenta está fechado el día después de su muerte.
+13. La madre de Isabel Ocampo tendría 48 años al nacer ella: ¿es una homónima? ¿«Bernarda» Rodríguez García es Sebastiana?
+14. ¿Quién es el Alonso Martín Marqués Brioso de 1805? Los bautismos de Morales del Vino de 1728 a 1745 dirían también quiénes son los dos hijos que faltan de los cinco que dejó Alonso Martín Brioso.
+15. Florencio Brioso Alonso murió siendo maestro de Entrala entre 1898 y 1902: la inscripción estará en el Registro Civil de Entrala. ¿Son hijos suyos Santiago (mozo de 1887) y José Brioso de Mena (Tardobispo, 1907)?
+16. Faltan por comprobar en el Registro Civil de Zamora las defunciones de Genaro Brioso de Mena (enero de 1935) y Petra Piorno Tuda (septiembre de 1905).
+17. ¿Se crea la ficha de don Antonio Vega Ferreras, presbítero, como hermano de Catalina y Santiago? ¿El Manuel Devesa Romero que vota en 1864 es el abuelo o un nieto?
+
+### Acceso a los archivos en línea
+
+- **Internet Archive**: se puede buscar y leer el texto OCR. Las imágenes de página se sirven desde servidores `ia*.us.archive.org` que la red de la sesión no permite, así que ninguna lectura se comprobó en la imagen.
+- **PARES, Biblioteca Virtual de Prensa Histórica y Hemeroteca Digital de la BNE** devuelven un error 403 a las peticiones automáticas de esta sesión, y la **Biblioteca Digital de Castilla y León** corta la conexión. No se intentó sortearlo: hay que consultarlas desde el navegador de la familia. **Dokuklik** redirige a `www.artxibo.euskadi.eus`, que la red tampoco permite.
+- **Gaceta de Madrid (BOE)** y **Dialnet** son accesibles; Dialnet no dio nada nuevo.
+- **FamilySearch, Geneanet y MyHeritage** necesitan la sesión de la familia o una verificación humana y no se consultaron.
+
+### Verificación
+
+`node familia/build-data.mjs` genera 1.870 personas, 251 apellidos, 92 lugares y 54 notas, y pasan las sesenta pruebas. `records.json` conserva su formato exacto. Un guion volvió a buscar en el texto de cada número citado las frases que recogen las observaciones: 32 de los 35 números coincidieron a la primera; de los otros tres, uno era un corte de línea del OCR y dos llevaron a retocar la observación (José Cuesta Unzueta figura entre las «capacidades» de la lista de jurados, no entre los cabezas de familia, y el edicto de 1853 sobre Francisco Junquera solo se lee bien en una segunda copia del mismo número, catalogada con fecha de 1854). La Gaceta de 1805 se leyó en el PDF del BOE y el catálogo del Archivo Municipal de Zamora, en su texto completo. No se buscó en línea a Arturo, a sus padres ni a los parientes que pueden vivir.

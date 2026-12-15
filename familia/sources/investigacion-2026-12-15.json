@@ -1,0 +1,1226 @@
+{
+  "schemaVersion": 1,
+  "batch": "Revisión de coherencia y continuación en línea del 15-12-2026",
+  "startedOn": "2026-12-15",
+  "method": [
+    "Revisión de coherencia. Se recorrieron las 1.821 fichas de records.json leyendo cada transcripción contra los datos de su ficha y de las fichas que nombra: progenitores sin enlazar, cónyuges e hijos nombrados en partidas ya transcritas, fechas y lugares de entierro y edades declaradas. Los 250 avisos de una primera lectura automática se cotejaron uno a uno con las decisiones que ya recoge el README; solo se aplicó lo que la propia partida resuelve.",
+    "Criterios para enlazar al segundo progenitor: A, la partida atribuye los hijos al matrimonio con el cónyuge que nombra; B, el hijo figura en las partidas de los dos cónyuges; A′, la partida de la madre la llama mujer o viuda del padre y da a los hijos el apellido de él. No se enlaza por la sola deducción de que a la persona se le conoce un único matrimonio: esos casos quedan con un progenitor y como pregunta para la familia.",
+    "Las personas nuevas son hermanos y cónyuges nombrados en partidas que el árbol ya transcribía. No se añade ningún progenitor nuevo ni ninguna persona tomada de una fuente en línea.",
+    "Continuación en línea. Barrido del texto completo del Internet Archive: 852 consultas de nombre y apellidos (en los dos órdenes) para las 392 personas del árbol con dos apellidos y nacimiento estimado entre 1755 y 1925, y los 146 pares de apellidos de esas personas en cuatro colecciones (Boletín Oficial de Zamora, Heraldo de Zamora, Boletín Oficial de Orense y Boletín Eclesiástico del Obispado de Astorga). Cada hallazgo aplicado se leyó en el texto OCR del número completo, no solo en el extracto del buscador, y después un guion volvió a buscar en ese texto las frases citadas. Las tres excepciones, de libros que el Internet Archive solo deja buscar, llevan en la observación la advertencia «leído solo en los extractos de búsqueda».",
+    "Regla de identificación del README: nombre y dos apellidos más pueblo y época, seguro; nombre y un apellido, probable, y entonces la observación empieza por «Probablemente es él» o «Probablemente es ella» y no se fija ningún hecho. Solo se fijaron tres defunciones: la de Tomás Brioso de Mena (febrero de 1941) y dos sin fecha exacta, acotadas por el boletín: Florencio Brioso Alonso, entre diciembre de 1898 y 1902, y Alejo Girón Alonso, antes de diciembre de 1883.",
+    "No se buscó a Arturo ni a sus padres, ni a los parientes que pueden vivir."
+  ],
+  "summary": {
+    "peopleBefore": 1821,
+    "peopleAfter": 1884,
+    "secondParentLinks": 106,
+    "newPeople": 63,
+    "otherFixes": 39,
+    "peopleWithOnlineFindings": 22
+  },
+  "coverage": [
+    "Internet Archive, texto completo: 1.436 consultas distintas. De las 852 de persona, 155 dieron resultados; se leyeron los extractos de las 63 personas con alguna coincidencia verosímil. De las 584 de pares de apellidos (146 pares en cuatro colecciones), 256 dieron resultados: Boletín Oficial de Zamora 103, Heraldo de Zamora 89, Boletín Oficial de Orense 45 y Boletín Eclesiástico de Astorga 19.",
+    "De los 110 pares de apellidos con resultados se leyeron los 47 que tenían diez o menos; los 63 restantes (apellidos frecuentes, con decenas o cientos de coincidencias) no se han leído.",
+    "El Internet Archive tiene números del Boletín Oficial de Zamora desde la década de 1830 y del Heraldo de Zamora de 1897 a 1941, con lagunas. La lectura es la del OCR: las imágenes de página se sirven desde otros servidores (ia*.us.archive.org) que la red de esta sesión no permite, de modo que ninguna lectura se ha comprobado en la imagen.",
+    "Tres libros del Internet Archive solo se pueden buscar, no leer enteros (préstamo digital): el Catálogo del Archivo del Colegio de España (Bolonia, 1981), las actas «Reliquias y relicarios en los archivos de la Iglesia» (2008) y «Biografías y documentos sobre música y músicos españoles». Se leyeron desplazando la ventana del buscador sobre cada asiento.",
+    "Gaceta de Madrid (BOE): accesible. El buscador de la colección histórica no encuentra texto dentro de los números antiguos; el nombramiento de 1805 se localizó por el Internet Archive y se leyó en el PDF del BOE.",
+    "Dialnet: accesible; sin resultados nuevos para las personas del árbol.",
+    "PARES, la Biblioteca Virtual de Prensa Histórica y la Hemeroteca Digital de la BNE devuelven un error 403 a las peticiones automáticas de esta sesión, y la Biblioteca Digital de Castilla y León corta la conexión. No se ha intentado sortearlo. Dokuklik redirige a www.artxibo.euskadi.eus, que la red de la sesión no permite.",
+    "FamilySearch, Geneanet y MyHeritage necesitan la sesión de la familia o una verificación humana; no se han consultado en esta tanda.",
+    "Catálogo del Archivo Municipal de Zamora de M.ª del Carmen Pescador del Hoyo (1948), en el Internet Archive: se buscó en su texto por los pueblos y apellidos del árbol. Morales del Vino no aparece por su nombre; de Casaseca de las Chanas, Tardobispo, Sanzoles, Roales, Villalazán y Argujillo hay sobre todo pleitos de términos de los siglos XIV a XVI."
+  ],
+  "applied": [
+    {
+      "part": "coherencia",
+      "person": "alonso-sesma",
+      "change": "Enlazado como padre de Manuel Sesma Crespo (manuel-sesma-hijo-de-isabel-crespo), Agustín Sesma Crespo (agustin-sesma-hijo-de-isabel-crespo), Isabel Sesma Crespo (isabel-sesma-hija-de-isabel-crespo).",
+      "evidence": "La partida de fallecimiento de su madre (Abelón, 22-02-1723) nombra herederos a su marido, Alonso Sesma, y a sus hijos Manuel, Agustín, María e Isabel Sesma.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-delgado",
+      "change": "Enlazada como madre de Luis García Delgado (luis-garcia-hermano-de-alonso-garcia).",
+      "evidence": "La partida de entierro de Catalina Delgado, mujer de Martín García (Casaseca de las Chanas, 06-02-1714), lo nombra entre sus hijos y herederos; la de Martín (02-01-1721), heredero y testamentario con su hermano Alonso.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "atilano-zurdo",
+      "change": "Enlazado como padre de Tomás Zurdo Mayordomo (tomas-zurdo-hermano-de-jose-zurdo-mayordomo), Manuel Zurdo Mayordomo (manuel-hijo-de-sebastiana-mayordomo), Micaela Zurdo Mayordomo (micaela-hijo-de-sebastiana-mayordomo).",
+      "evidence": "La partida de entierro de su padre, Atilano Zurdo (Gáname, 17-03-1732), lo nombra entre sus hijos legítimos «y de Sebastiana Maiordomo su primera mujer».",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "felipa-martin-hernandez",
+      "change": "Enlazada como madre de Secundino Calvo Martín (secundino-hijo-de-lucas-calvo-alonso), José Calvo Martín (jose-hijo-de-lucas-calvo-alonso).",
+      "evidence": "Las partidas de entierro de su padre (Casaseca de las Chanas, 28-01-1832) y de Felipa Martín (17-10-1834) lo nombran entre los hijos que dejó cada uno.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "feliciana-maillo-morales",
+      "change": "Enlazada como madre de María Méndez Maíllo (maria-hijo-de-manuel-mendez-de-paz), Sebastiana Méndez Maíllo (sebastiana-hijo-de-manuel-mendez-de-paz), Bernarda Méndez Maíllo (bernarda-hijo-de-manuel-mendez-de-paz).",
+      "evidence": "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1870) la nombra entre las cuatro hijas que dejó de su matrimonio con Feliciana Maíllo.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "josefa-de-paz-perez",
+      "change": "Enlazada como madre de Genaro Méndez de Paz (genaro-hijo-de-luis-mendez-de-lera), Catalina Méndez de Paz (catalina-hijo-de-luis-mendez-de-lera), María Méndez de Paz (maria-hijo-de-luis-mendez-de-lera), Bonifacio Méndez de Paz (bonifacio-hijo-de-luis-mendez-de-lera), Higinio Méndez de Paz (higinio-hijo-de-luis-mendez-de-lera).",
+      "evidence": "La partida de entierro de su madre, Josefa de Paz (Casaseca de las Chanas, 18-11-1860), lo nombra entre los seis hijos de su matrimonio con Luis Méndez.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "fernando-maillo-rodriguez",
+      "change": "Enlazado como padre de Nicasio Maíllo Morales (nicasio-hijo-de-maria-morales-valladolid), Sebastiana Maíllo Morales (sebastiana-hijo-de-maria-morales-valladolid).",
+      "evidence": "La partida de entierro de su madre (Casaseca de las Chanas, 14-03-1865) lo nombra entre los tres hijos que dejó de su primer matrimonio, con Fernando Maíllo, y la de este (31-05-1821), entre los dos que dejaba entonces.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luisa-alonso-delgado",
+      "change": "Enlazada como madre de Inés Brioso Alonso (ines-hijo-de-baltasar-brioso-martin), María Brioso Alonso (maria-hijo-de-baltasar-brioso-martin), Bernardo Brioso Alonso (bernardo-hijo-de-baltasar-brioso-martin), Nazario Brioso Alonso (nazario-hijo-de-baltasar-brioso-martin).",
+      "evidence": "La partida de fallecimiento de su padre (Morales del Vino, 07-04-1875) la nombra entre «sus cinco hijos del primer matrimonio», con Luisa Alonso, y da a los cinco los apellidos Brioso Alonso.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-sanchez-duran",
+      "change": "Enlazado como padre de Francisco Sánchez Izquierdo (francisco-hijo-de-rosa-izquierdo-terron), Petrona Sánchez Izquierdo (petrona-hijo-de-rosa-izquierdo-terron).",
+      "evidence": "La partida de entierro de su madre (El Cubo del Vino, 01-12-1832) lo nombra entre los hijos que dejó de su primer marido, a quien llama Francisco Sánchez; fue Manuel Sánchez Durán, que al morir en 1814 dejó tres hijos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "andres-mendez-martin",
+      "change": "Enlazado como padre de Francisca Méndez de Lera (francisca-hijo-de-maria-de-lera-rodriguez), José Méndez de Lera (jose-hijo-de-maria-de-lera-rodriguez), Vicenta Méndez de Lera (vicenta-hijo-de-maria-de-lera-rodriguez).",
+      "evidence": "La partida de entierro de su madre (Casaseca de las Chanas, 02-09-1818) la llama viuda de Andrés Méndez y la nombra entre los cuatro hijos que dejó, con el apellido Méndez.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "agueda-fierro-blanco",
+      "change": "Enlazada como madre de Teresa Vega Fierro (teresa-hijo-de-casimiro-vega-vega), Micaela Vega Fierro (micaela-hijo-de-casimiro-vega-vega), Manuel Vega Fierro (manuel-hijo-de-casimiro-vega-vega), José Vega Fierro (jose-hijo-de-casimiro-vega-vega).",
+      "evidence": "Las partidas de entierro de su padre (Gáname, 25-02-1808) y de Águeda Fierro, su viuda (08-01-1818), la nombran entre sus hijos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "micaela-anton-figal",
+      "change": "Enlazada como madre de Isidro Garrote Antón (isidro-hijo-de-angel-garrote-garrote), José Garrote Antón (jose-hijo-de-angel-garrote-garrote), Paula Garrote Antón (paula-hijo-de-angel-garrote-garrote), Tadea Garrote Antón (tadea-hijo-de-angel-garrote-garrote), Antonia Garrote Antón (antonia-hijo-de-angel-garrote-garrote).",
+      "evidence": "La partida de entierro de su madre, Micaela Antón (Abelón, 13-03-1818), lo nombra entre los seis hijos que dejó de Ángel Garrote.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "isabel-delgado-ramos",
+      "change": "Enlazada como madre de María del Carmen Alonso Delgado (maria-del-carmen-hijo-de-bernardo-alonso-cabrero), Inés Alonso Delgado (ines-hijo-de-bernardo-alonso-cabrero).",
+      "evidence": "Las partidas de entierro de su padre (Moraleja del Vino, 20-05-1822) y de Isabel Delgado, su mujer (30-09-1818), la nombran entre sus hijos y herederos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "monica-dominguez-martin",
+      "change": "Enlazada como madre de María de las Heras Domínguez (maria-hijo-de-alonso-de-las-heras-pozo), Manuela de las Heras Domínguez (manuela-hijo-de-alonso-de-las-heras-pozo), Bárbara de las Heras Domínguez (barbara-hijo-de-alonso-de-las-heras-pozo).",
+      "evidence": "La partida de entierro de su madre (Abelón, 02-05-1811) la nombra entre los tres hijos que dejó de Alonso de las Heras.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
+      "change": "Enlazada como madre de Juliana de las Heras Velasco (juliana-hijo-de-alonso-de-las-heras-pozo), Ramón de las Heras Velasco (ramon-hijo-de-alonso-de-las-heras-pozo), José de las Heras Velasco (jose-hijo-de-alonso-de-las-heras-pozo), Gabriel de las Heras Velasco (gabriel-hijo-de-alonso-de-las-heras-pozo), Atilano de las Heras Velasco (atilano-hijo-de-alonso-de-las-heras-pozo).",
+      "evidence": "Las fichas de los hijos ya llevaban la observación que nombra a este progenitor; solo faltaba el enlace.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "teresa-lorenzo-de-la-iglesia",
+      "change": "Enlazada como madre de Antonio Pascual Lorenzo (antonio-hijo-de-atilano-pascual-villar), Alonso Pascual Lorenzo (alonso-hijo-de-atilano-pascual-villar).",
+      "evidence": "La partida de entierro de su padre (Abelón, 30-09-1844) lo nombra entre los tres hijos que dejó de Teresa Lorenzo, y la de ella (31-08-1853), entre sus tres herederos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "bernardo-rabanal-fernandez",
+      "change": "Enlazado como padre de Pedro Rabanal Martínez (pedro-hijo-de-vicenta-martinez-juarez).",
+      "evidence": "La partida de entierro de su madre (Zamora, 05-07-1833) nombra herederos a sus dos hijos, Pedro y José Rabanal, «havidos del primer marido», que fue Bernardo Rabanal.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-carretero-galan",
+      "change": "Enlazado como padre de Atilano Carretero Pérez (atilano-hijo-de-maria-perez-matos), Andrea Carretero Pérez (andrea-hijo-de-maria-perez-matos), Beatriz Carretero Pérez (beatriz-hijo-de-maria-perez-matos), Juan Carretero Pérez (juan-hijo-de-maria-perez-matos).",
+      "evidence": "Las partidas de entierro de su madre (Peleas de Arriba, 26-01-1847) y de Francisco Carretero, su marido (19-05-1836), lo nombran entre los cuatro hijos que dejó cada uno.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-matos",
+      "change": "Enlazada como madre de Teresa Pérez Matos (teresa-hijo-de-juan-perez), Manuel Pérez Matos (manuel-hijo-de-juan-perez).",
+      "evidence": "Las partidas de su padre (fallecido en Peleas de Arriba el 06-02-1790) y de Catalina Matos, su viuda (enterrada el 19-02-1832), la nombran entre sus hijos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "margarita-de-luelmo",
+      "change": "Enlazada como madre de Isabel Zamora Luelmo (isabel-hijo-de-francisco-zamora).",
+      "evidence": "La partida de fallecimiento de su madre, Margarita Luelmo (Moraleja del Vino, 31-05-1726), la nombra, con Luisa, entre los hijos de su segundo matrimonio.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "pedro-ponce",
+      "change": "Enlazado como padre de Esteban Ponce Chico (esteban-hijo-de-ana-chico), Francisco Ponce Chico (francisco-hijo-de-ana-chico), Juan Ponce Chico (juan-hijo-de-ana-chico), Manuela Ponce Chico (manuela-hijo-de-ana-chico), Francisca Ponce Chico (francisca-hijo-de-ana-chico).",
+      "evidence": "La partida de entierro de su madre (Casaseca de las Chanas, 09-03-1737) la llama mujer de Pedro Ponce y lo nombra entre sus hijos legítimos y herederos; la de Pedro (26-01-1739) dice que dejaba seis hijos, sin nombrarlos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "ursula-martin",
+      "change": "Enlazada como madre de María Rodríguez Martín (maria-hijo-de-juan-rodriguez-perez).",
+      "evidence": "Las fichas de los hijos ya llevaban la observación que nombra a este progenitor; solo faltaba el enlace.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "teodora-alonso",
+      "change": "Enlazada como madre de Catalina Rodríguez Alonso (catalina-hijo-de-juan-rodriguez-perez), Manuel Rodríguez Alonso (manuel-hijo-de-juan-rodriguez-perez), Juan Rodríguez Alonso (juan-hijo-de-juan-rodriguez-perez), Gregorio Rodríguez Alonso (gregorio-hijo-de-juan-rodriguez-perez), Susana Rodríguez Alonso (susana-hijo-de-juan-rodriguez-perez).",
+      "evidence": "Las fichas de los hijos ya llevaban la observación que nombra a este progenitor; solo faltaba el enlace.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "jose-sastre",
+      "change": "Enlazado como padre de Manuela Sastre Esteban (manuela-hijo-de-josefa-esteban), Catalina Sastre Esteban (catalina-hijo-de-josefa-esteban), Santiago Sastre Esteban (santiago-hijo-de-josefa-esteban).",
+      "evidence": "La partida de entierro de su madre (Gáname, 27-01-1753) la llama viuda de José Sastre y la nombra, con el apellido Sastre, ofrendadera y heredera.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "juan-gonzalo",
+      "change": "Enlazado como padre de Teresa Gonzalo Gaspar (teresa-hijo-de-sebastiana-gaspar).",
+      "evidence": "La partida de entierro de su madre (Gáname, 07-01-1735) la nombra heredera, con Águeda, como hija suya «y del matrimonio con el suso dho», Juan Gonzalo.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "juan-brioso",
+      "change": "Enlazado como padre de Alonso Brioso Marqués (alonso-hijo-de-maria-marques-madre-de-baltasar-brioso).",
+      "evidence": "La partida de entierro de su madre (Morales del Vino, 06-10-1752) nombra testamentarios a su marido, Juan Brioso, y a sus hijos Alonso y Baltasar Brioso; la de Juan (07-04-1759) dice que dejó dos hijos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "emerenciana-martin-madre-de-maria-martinez",
+      "change": "Enlazada como madre de Francisco Martínez Martín (francisco-hijo-de-juan-martinez), Manuel Martínez Martín (manuel-hijo-de-juan-martinez).",
+      "evidence": "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1726) lo nombra entre «sus hijos y de su dha mugr Merenciana Martín».",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-carbajal",
+      "change": "Enlazado como padre de Inés Carbajal Delgado (ines-hijo-de-josefa-delgado), Catalina Carbajal Delgado (catalina-hijo-de-josefa-delgado), Paula Carbajal Delgado (paula-hijo-de-josefa-delgado), Francisco Carbajal Delgado (francisco-hijo-de-josefa-delgado), Juan Carbajal Delgado (juan-hijo-de-josefa-delgado).",
+      "evidence": "Las partidas de su madre (fallecida en Casaseca de las Chanas el 26-03-1709) y de Francisco Carbajal, su marido (enterrado el 07-05-1714), la nombran entre sus hijos y herederos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "isabel-salvador",
+      "change": "Enlazada como madre de Alonso Vega Salvador (alonso-hijo-de-marcos-vega), Catalina Vega Salvador (catalina-hijo-de-marcos-vega).",
+      "evidence": "La partida de entierro de su madre, Isabel Salvador (Gáname, 26-07-1738), lo nombra entre sus hijos legítimos «y del matrimonio con el dho», Marcos Vega.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "angela-pozo-madre-de-maria-anton",
+      "change": "Enlazada como madre de Lorenzo Antón Pozo (lorenzo-hijo-de-miguel-anton).",
+      "evidence": "Las partidas de entierro de su padre (Gáname, 05-10-1729) y de Ángela Pozo (marzo de 1724) lo nombran, con María, entre los hijos legítimos del matrimonio de ambos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuela-diego",
+      "change": "Enlazada como madre de María Zurdo Diego (maria-hijo-de-matias-zurdo), Ana Zurdo Diego (ana-hijo-de-matias-zurdo), Miguel Zurdo Diego (miguel-hijo-de-matias-zurdo), Micaela Zurdo Diego (micaela-hijo-de-matias-zurdo), Antonia Zurdo Diego (antonia-hijo-de-matias-zurdo).",
+      "evidence": "La partida de entierro de su padre (Gáname, 13-10-1720) la nombra entre sus hijos legítimos «y del matrimº con la suso dha», Manuela Diego.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "anton-martin",
+      "change": "Enlazado como padre de Manuel Martín Bartolo (manuel-hijo-de-maria-bartolo), María Martín Bartolo (maria-hijo-de-maria-bartolo), Ana Martín Bartolo (ana-hijo-de-maria-bartolo), Vicente Martín Bartolo (vicente-hijo-de-maria-bartolo), Pedro Martín Bartolo (pedro-hijo-de-maria-bartolo), Juan Martín Bartolo (juan-hijo-de-maria-bartolo), Felipe Martín Bartolo (felipe-hijo-de-maria-bartolo).",
+      "evidence": "La partida de entierro de su madre (Villadepera, 18-08-1712) lo nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido».",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "pedro-martin-padre-de-maria-martin-nieto",
+      "change": "Enlazado como padre de Pedro Martín Nieto (pedro-hijo-de-maria-nieto), Alonso Martín Nieto (alonso-hijo-de-maria-nieto).",
+      "evidence": "La partida de entierro de su madre (Morales del Vino, 24-03-1726) nombra testamentarios a su marido, Pedro Martín, y a sus hijos Luis, Pedro y don Alonso Martín.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "maria-anton",
+      "change": "Enlazada como madre de Miguel Vega Antón (miguel-hijo-de-juan-vega-rodrigo), Francisco Vega Antón (francisco-hijo-de-juan-vega-rodrigo), Juan Vega Antón (juan-hijo-de-juan-vega-rodrigo), Atilana Vega Antón (atilana-hijo-de-juan-vega-rodrigo), Ángela Vega Antón (angela-hijo-de-juan-vega-rodrigo), Sebastiana Vega Antón (sebastiana-hijo-de-juan-vega-rodrigo).",
+      "evidence": "La partida de entierro de su padre (Gáname, 26-11-1742) lo nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "juan-mayordomo",
+      "change": "Enlazado como padre de María Mayordomo Gaspar (maria-hijo-de-manuela-gaspar), Teresa Mayordomo Gaspar (teresa-hijo-de-manuela-gaspar), Antonia Mayordomo Gaspar (antonia-hijo-de-manuela-gaspar).",
+      "evidence": "La partida de fallecimiento de su madre (Gáname, 15-01-1715) la llama «muger que fue de Juº Maiordomo» y la nombra entre sus hijas y herederas con ese apellido.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
+      "change": "Fichas nuevas de cónyuges: Lucía Velasco (lucia-velasco-mujer-de-alonso-de-las-heras-pozo), Bernardo Martín (bernardo-martin-marido-de-rosa-izquierdo-terron), Aniceto Sevillano (aniceto-sevillano-marido-de-maria-morales-valladolid), Manuel de Almancaya (manuel-de-almancaya-marido-de-margarita-de-luelmo).",
+      "evidence": "La partida de entierro de su marido, Alonso de las Heras (Abelón, 03-11-1844), la llama su tercera mujer, natural de Villadepera, y dice que dejó de ella cinco hijos: Juliana, Ramón, José, Gabriel y Atilano.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "bernardo-martin-marido-de-rosa-izquierdo-terron",
+      "change": "Fichas nuevas, hijos de Bernardo Martín y Rosa Izquierdo Terrón: Sebastiana Martín Izquierdo (sebastiana-hijo-de-rosa-izquierdo-terron), Prudencia Martín Izquierdo (prudencia-hijo-de-rosa-izquierdo-terron).",
+      "evidence": "Nombrada, con su hermana Prudencia, entre las hijas que Rosa Izquierdo dejó de su segundo marido, Bernardo Martín, en su partida de entierro (1832).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "aniceto-sevillano-marido-de-maria-morales-valladolid",
+      "change": "Fichas nuevas, hijos de Aniceto Sevillano y María Juana Morales Valladolid: Bernardo Sevillano Morales (bernardo-hijo-de-maria-morales-valladolid).",
+      "evidence": "La partida de entierro de su madre, María Morales (1865), lo nombra como el hijo, ya casado, que dejó de su segundo marido, Aniceto Sevillano.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-de-almancaya-marido-de-margarita-de-luelmo",
+      "change": "Fichas nuevas, hijos de Manuel de Almancaya y Margarita Luelmo Nieto: Margarita de Almancaya Luelmo (margarita-hijo-de-margarita-de-luelmo), Luis de Almancaya Luelmo (luis-hijo-de-margarita-de-luelmo).",
+      "evidence": "La partida de fallecimiento de su madre (Moraleja del Vino, 31-05-1726) la nombra heredera, con su hermano Luis, como hija de su primer matrimonio, y la llama doña Margarita.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "atilano-carretero",
+      "change": "Fichas nuevas, hijos de Atilano Carretero Ramírez y Engracia Galán Pérez: Teresa Carretero Galán (teresa-hijo-de-atilano-carretero), Mateo Carretero Galán (mateo-hijo-de-atilano-carretero).",
+      "evidence": "Nombrada entre los hijos y herederos de Atilano Carretero y de Engracia Galán en las partidas de entierro de ambos (1801 y 1802).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luis-martin",
+      "change": "Fichas nuevas, hijos de Luis Martín Nieto e Inés Brioso Luelmo: Esteban Martín Brioso (esteban-hijo-de-luis-martin).",
+      "evidence": "Las partidas de entierro de sus padres, Luis Martín (26-11-1752) e Inés Brioso (15-12-1752), lo nombran entre sus hijos y lo llaman don Esteban, magistral de Ávila.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "bernardo-alonso-cabrero",
+      "change": "Fichas nuevas, hijos de Bernardo Mariano Alonso Cabrero e Isabel María Delgado Ramos: María Alonso Delgado (maria-hijo-de-bernardo-alonso-cabrero).",
+      "evidence": "Las partidas de entierro de sus padres, Isabel Delgado (30-09-1818) y Bernardo Alonso (20-05-1822), la nombran entre sus hijos y herederos y la llaman mujer de Pedro Calvo, vecino de Gema.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "domingo-fierro",
+      "change": "Fichas nuevas, hijos de Domingo Fierro Díez y Manuela de las Infantas García: María Fierro de las Infantas (maria-hijo-de-manuela-de-las-infantas), Ángela Fierro de las Infantas (angela-hijo-de-manuela-de-las-infantas), Micaela Fierro de las Infantas (micaela-hijo-de-manuela-de-las-infantas), Domingo Fierro de las Infantas (domingo-hijo-de-manuela-de-las-infantas), Teresa Fierro de las Infantas (teresa-hijo-de-manuela-de-las-infantas).",
+      "evidence": "Nombrada entre los hijos legítimos y herederos de Manuela de las Infantas «y del matrimonio con el dho», Domingo Fierro, en la partida de entierro de ella (1729).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "blas-gonzalo",
+      "change": "Fichas nuevas, hijos de Blas Gonzalo y Emerenciana Diego: Manuel Gonzalo Diego (manuel-hijo-de-emerenciana-diego), Miguel Gonzalo Diego (miguel-hijo-de-emerenciana-diego), Catalina Gonzalo Diego (catalina-hijo-de-emerenciana-diego), María Gonzalo Diego (maria-hijo-de-emerenciana-diego).",
+      "evidence": "Nombrado entre los hijos legítimos y herederos de Emerenciana Diego «y del matrimonio con el dho», Blas Gonzalo, en la partida de entierro de ella (1721).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-martin-padre-de-teresa-martin",
+      "change": "Fichas nuevas, hijos de Manuel Martín y Catalina Jorge Santos: José Martín Jorge (jose-hijo-de-catalina-jorge), María Martín Jorge (maria-hijo-de-catalina-jorge), Manuel Martín Jorge (manuel-hijo-de-catalina-jorge), Ana Martín Jorge (ana-hijo-de-catalina-jorge).",
+      "evidence": "Nombrado entre los hijos que Catalina Jorge «hubo del dho su marido Manuel Martín» en su partida de entierro (1743); figura también entre los herederos de su padre en la partida de entierro de este (1731).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "jose-zurdo-mayordomo",
+      "change": "Fichas nuevas, hijos de José Zurdo Mayordomo y María Vega Salvador: María Zurdo Vega (maria-hijo-de-maria-vega), Josefa Zurdo Vega (josefa-hijo-de-maria-vega), Bárbara Zurdo Vega (barbara-hijo-de-maria-vega), Teresa Zurdo Vega (teresa-hijo-de-maria-vega), Clara Zurdo Vega (clara-hijo-de-maria-vega), Micaela Zurdo Vega (micaela-hijo-de-maria-vega), Atilana Zurdo Vega (atilana-hijo-de-maria-vega).",
+      "evidence": "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763), que la nombra también, con su hermana Josefa, para alumbrar y ofrendar su sepultura.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luis-ramos",
+      "change": "Fichas nuevas, hijos de Luis Ramos Bambón y Luisa Montalvo Rodríguez: Luis Ramos Montalvo (luis-hijo-de-luisa-montalvo), Bernardo Ramos Montalvo (bernardo-hijo-de-luisa-montalvo), Feliciano Ramos Montalvo (feliciano-hijo-de-luisa-montalvo).",
+      "evidence": "Nombrado entre los hijos y herederos de Luisa Montalvo, mujer que fue de Luis Ramos, en su partida de entierro (1761), que lo llama don Luis Ramos.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "juan-vega-padre-de-juan-vega-rodrigo",
+      "change": "Fichas nuevas, hijos de Juan Vega y Magdalena Rodrigo: María Vega Rodrigo (maria-hijo-de-magdalena-rodrigo), Manuela Vega Rodrigo (manuela-hijo-de-magdalena-rodrigo), Catalina Vega Rodrigo (catalina-hijo-de-magdalena-rodrigo).",
+      "evidence": "Nombrada entre los hijos y herederos de Magdalena Rodrigo, viuda de Juan Vega, en su partida de fallecimiento (1710), que les da el apellido Vega.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-de-mena-roman",
+      "change": "Fichas nuevas, hijos de Francisco de Mena Román: Vicente de Mena Martín (vicente-hijo-de-francisco-de-mena-roman), Andrés de Mena Martín (andres-hijo-de-francisco-de-mena-roman), María de Mena Martín (maria-hijo-de-francisco-de-mena-roman), José de Mena Martín (jose-hijo-de-francisco-de-mena-roman), Alonso de Mena Martín (alonso-hijo-de-francisco-de-mena-roman).",
+      "evidence": "Nombrado entre los hijos de Francisco de Mena Román en su partida de entierro (1831).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-bragado",
+      "change": "Fichas nuevas, hijos de Francisco Bragado Rivero: Josefa Bragado Macías (josefa-hijo-de-francisco-bragado), Manuel Bragado Macías (manuel-hijo-de-francisco-bragado), Rosa Bragado Macías (rosa-hijo-de-francisco-bragado), Baltasar Bragado Macías (baltasar-hijo-de-francisco-bragado), Isabel Bragado Macías (isabel-hijo-de-francisco-bragado), Ángela Bragado Macías (angela-hijo-de-francisco-bragado).",
+      "evidence": "Nombrada entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "antonia-valladolid-ocampo",
+      "change": "Fichas nuevas, hijos de Antonia Valladolid Ocampo: Santiago Morales Valladolid (santiago-hijo-de-antonia-valladolid-ocampo), Anacleto Morales Valladolid (anacleto-hijo-de-antonia-valladolid-ocampo), Juana Morales Valladolid (juana-hijo-de-antonia-valladolid-ocampo).",
+      "evidence": "Nombrado entre los cuatro hijos casados que dejó Antonia Valladolid en su partida de entierro (1824), que nombra además testamentario a Santiago Morales.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "casilda-hernandez",
+      "change": "Fichas nuevas, hijos de Casilda Hernández Lachón: Fernando Pérez Hernández (fernando-hijo-de-casilda-hernandez), Francisca Pérez Hernández (francisca-hijo-de-casilda-hernandez).",
+      "evidence": "Nombrado entre los hijos y herederos de Casilda Hernández en su partida de entierro (1780), que le da el apellido Pérez y la llama a ella viuda de Lorenzo Gutiérrez.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "antonio-moreno",
+      "change": "Fichas nuevas, hijos de Antonio Moreno Isidro: Eugenia Moreno (eugenia-hijo-de-antonio-moreno), Andrés Moreno (andres-hijo-de-antonio-moreno), Manuel Moreno (manuel-hijo-de-antonio-moreno).",
+      "evidence": "Nombrada entre los hijos y herederos de Antonio Moreno en su partida de fallecimiento (1708).",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "domingo-maillo",
+      "change": "Fichas nuevas, hijos de Domingo Maíllo: María Antonia Maíllo de Herrera (maria-antonia-hijo-de-domingo-maillo), Teresa Maíllo de Herrera (teresa-hijo-de-domingo-maillo).",
+      "evidence": "Nombrada entre los hijos y herederos de Domingo Maíllo en su partida de fallecimiento (1710), que escribe «María Antª»; parte de la lista es ilegible.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "matias-zurdo",
+      "change": "Fichas nuevas, hijos de Matías Zurdo: Juan Zurdo (juan-hijo-de-matias-zurdo).",
+      "evidence": "La partida de entierro de su padre, Matías Zurdo (Gáname, 13-10-1720), nombra heredera a su nieta María Zurdo, «hixa lexma de Juº Zurdo difunto, y de María Ramírez vezª de Fadón».",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "atilano-zurdo",
+      "change": "Fichas nuevas, hijos de Atilano Zurdo: Domingo Zurdo (domingo-hijo-de-atilano-zurdo).",
+      "evidence": "Nombrado heredero de Atilano Zurdo en su partida de entierro (Gáname, 17-03-1732), que lo llama hijo «de la otra Sebastiana su última mujer»; el apellido de ella no se lee en la partida.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "pedro-calvo-perez",
+      "change": "Fichas nuevas, hijos de Pedro Calvo Pérez: Bernardo Calvo Salvador (bernardo-hijo-de-pedro-calvo-perez).",
+      "evidence": "La partida de entierro de su padre, Pedro Calvo (Villalazán, 29-01-1789), lo llama «su hijo Bernardo Calvo» y lo nombra testamentario, con don José Boza, dignidad de la catedral de Zamora.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "tomasa-tuda-feltrero",
+      "change": "burial.note: «En el cementerio de Malillos.» → «En el cementerio de Malillos. La partida le atribuye 62 años; según el nacimiento registrado tenía 48.».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "maria-morales-valladolid",
+      "change": "marriages: matrimonio añadido o completado con el cónyuge.",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "rosa-izquierdo-terron",
+      "change": "marriages: matrimonio añadido o completado con el cónyuge.",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "tomasa-porras-gonzalez",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "Su partida de bautismo y la de matrimonio de sus padres llaman a su madre Magdalena Gonzalo; la de su propio matrimonio (1762) la llama «Madalena Gonzalez», de donde viene el segundo apellido que conserva el árbol.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-de-mena-roman",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro lo llama marido de Francisca Martín y dice que testó y que dejó seis hijos: Vicente, Andrés, María, José, Tomás y Alonso.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "alonso-de-las-heras-pozo",
+      "change": "marriages: matrimonio añadido o completado con el cónyuge.",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisca-roncero-perez",
+      "change": "burial.note: «En la iglesia de Tardobispo.» → «En la iglesia de Tardobispo. La partida le atribuye 44 años; según el nacimiento registrado tenía 35.».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "bernardo-calvo",
+      "change": "birth.note: «Nació antes de 1718.» → «Nació antes de 1718; hubo de ser bastante antes, porque casó en 1704.».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luisa-martin",
+      "change": "death.date: «1764-04-04» → «1764-04-03»; death.note: «—» → «La partida solo expresa el entierro, el 4 de abril.»; burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuela-garrido",
+      "change": "birth.note: «Nació antes de 1773.» → «Nació antes de 1773; hacia 1718, según los 33 años que declara para el Catastro de Ensenada en 1751.».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "atilano-carretero",
+      "change": "death.date: «—» → «1801-09-13»; death.place: «—» → «Peleas de Arriba»; death.note: «Falleció el 13 de septiembre, año sin precisar.» → «El año está en parte ilegible en la partida («mil […]cientos y uno»); solo puede ser 1801, porque nació en 1728 y casó en 1753.»; burial.date: «—» → «1801-09-14»; burial.note: «Entierro el 14 de septiembre, año sin precisar.» → «—».",
+      "evidence": "La partida de entierro nombra herederos a sus hijos Teresa, Mateo y Francisco Carretero, y albacea a Mateo.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "engracia-galan",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro nombra herederos a sus tres hijos, Mateo, Francisco y Teresa Carretero, y albacea a Mateo.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-matos",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "Su partida de entierro (1832) nombra a cinco hijos: María, Teresa, Manuel, Isidro y Andrés Pérez. La de su marido (1790) nombraba a María, Teresa, Isabel, Andrea, Manuel y José: «Andrés» será Andrea, e «Isidro» no figura en la de 1790.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-bragado",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro lo llama viudo de Ángela Macías y nombra herederos a sus hijos Pedro, Josefa, Manuel, Rosa, Baltasar, Isabel y Ángela.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-cabrero-marques-brioso",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-cabrero-marques-alonso",
+      "change": "baptism.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "pedro-calvo",
+      "change": "birth.note: «Nació antes de 1718.» → «Nació antes de 1718; hubo de ser mucho antes, porque su hijo Bernardo casó en 1704.»; marriages: matrimonio añadido o completado con el cónyuge.",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "antonia-alonso",
+      "change": "birth.note: «Nació antes de 1718.» → «Nació antes de 1718; hubo de ser mucho antes, porque su hijo Bernardo casó en 1704.»; marriages: matrimonio añadido o completado con el cónyuge.",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "margarita-de-luelmo",
+      "change": "marriages: matrimonio añadido o completado con el cónyuge.",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuela-de-las-infantas",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro nombra herederos a sus hijos legítimos «y del matrimonio con el dho», Domingo Fierro: José, María, Ángela, Micaela (de lectura dudosa), Domingo y Teresa Fierro.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "emerenciana-diego",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro nombra herederos a sus hijos legítimos «y del matrimonio con el dho», Blas Gonzalo: Manuel, Miguel, Catalina, Juan, otro cuyo nombre no se lee y María Gonzalo.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-marques",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "josefa-casaseca",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-cabrero",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luisa-montalvo",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro nombra herederos a sus hijos don Luis, Bernardo, Feliciano y Josefa Ramos, y testamentarios a su hijo Bernardo Ramos y a sus yernos Luis Morales y Luis Delgado.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-jorge",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro nombra herederos a los hijos que «hubo del dho su marido Manuel Martín»: José, María, Manuel, Teresa y Ana.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "domingo-gaitan",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "antonio-moreno",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La partida de fallecimiento nombra herederos a sus hijos Gregoria, Eugenia, Andrés y Manuel Moreno, y testamentarios a su hijo Andrés y a Jerónimo Hernández.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "domingo-maillo",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La partida de fallecimiento lo llama marido que fue de Ana Elvira de Herrera y nombra herederos a sus hijos; de la lista se leen «María Antª y Theresa Maíllo».",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "catalina-delgado",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "emerenciana-martin-madre-de-maria-martinez",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de entierro de su marido (1726) nombra a los hijos de ambos: María, Francisco, Catalina y Manuel Martínez.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "isabel-delgado-madre-de-maria-antonia-moreno",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisca-franco",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "francisco-carbajal",
+      "change": "burial.place: «—» → «Casaseca de las Chanas».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "maria-vega-madre-de-sebastiana-hernandez",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "La partida de bautismo de su nieta Ana Delgado (Fadón, 04-04-1751) la da por difunta, vecina que fue de Fadón y natural de Gáname.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luisa-portales",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La partida de entierro nombra testamentarios a su hijo don Alonso Marqués, canónigo de la catedral de Zamora, y a «su nieto Dn Joseph Marqués cura de Villaseco». En 1750, Manuel Marqués Esteban, hijo de Juan Marqués Nieto, dio poder para testar a don Alonso Marqués, canónigo de Zamora, y a don José Marqués, cura de Villaseco: es un indicio de que el Juan Marqués marido de Luisa Portales sea Juan Marqués Nieto, viudo de María Esteban. La identificación queda pendiente.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "luis-martin",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-perez-carrascal",
+      "change": "burial.place: «—» → «Morales del Vino».",
+      "evidence": "La propia partida transcrita en la ficha.",
+      "urls": []
+    },
+    {
+      "part": "coherencia",
+      "person": "manuel-martin-padre-de-teresa-martin",
+      "change": "Observación de contraste añadida; ningún dato cambia.",
+      "evidence": "Su partida de entierro (1731) nombra herederos a «sus hijos Joseph, Andrés, Mª, Cathª y Mª»; la de su mujer (1743), a José, María, Manuel, Teresa y Ana. Andrés y Catalina solo figuran en la primera lista y no se han añadido.",
+      "urls": []
+    },
+    {
+      "part": "en línea",
+      "person": "jose-hijo-de-alonso-blanco-romero",
+      "change": "1 observación con enlace.",
+      "evidence": "Fue uno de los demandados, con su tío Santiago Vega Ferreras y con José de Vega Tabaneras, José Santiago Vega y José de Vega Pérez, en el juicio de mayor cuantía sobre la entrega de bienes por fallecimiento de don Antonio Vega Ferreras, presbítero, que el juzgado de Zamora sentenció el 24 de diciembre de 1887",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18880106"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "antonio-junquera-bobo",
+      "change": "1 observación con enlace.",
+      "evidence": "Figura, como «Junquera Bobo, Antonio», entre los electores contribuyentes de Villardeciervos de las listas publicadas el 6 de enero de 1888, de modo que vivía en esa fecha",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18880106"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "alonso-blanco-romero",
+      "change": "1 observación con enlace.",
+      "evidence": "Un edicto del Juzgado de Hacienda de Zamora de 21 de septiembre de 1856 cuenta que el 5 de enero de ese año los carabineros aprehendieron en la posada de Villafer a «Alonso Blanco Romero y otros tres paisanos de Villardecierbos con diez y siete fardos de géneros y nueve caballerías mayores»; el edicto llama a un quinto hombre, desconocido, que huyó, para oír sentencia en la causa seguida por esa aprehensión",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18560929"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "santiago-hijo-de-pedro-vega-roman",
+      "change": "2 observaciones con enlace.",
+      "evidence": "En marzo de 1848 era vecino de Villardeciervos y seguía con Francisco Peláez Romero, ante la Audiencia de Valladolid, un pleito sobre la nulidad del testamento nuncupativo de María de Vega Fue uno de los demandados, con José de Vega Tabaneras, José Santiago Vega, José Blanco Vega y José de Vega Pérez, «vecinos de Benavente, Villardecierbos y Arévalo», en el juicio de mayor cuantía que Lázaro Gallego García y su mujer siguieron en el juzgado de Zamora sobre la entrega de bienes por fallecimiento de don Antonio Vega Ferreras, presbítero; la sentencia, de 24 de diciembre de 1887, dice que Santiago había muerto durante el pleito. Por los apellidos y por quiénes son los demandados, el presbítero era probablemente hermano suyo y de Catalina, aunque el edicto no expresa el parentesco",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18480324",
+        "https://archive.org/details/BoletinOficialZamora_18880106"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "pedro-palmero",
+      "change": "1 observación con enlace.",
+      "evidence": "Figura, como «Pedro Palmero Gallego», de Villardeciervos, entre los electores que votaron el 11 de marzo de 1867 en la sección de la Puebla de Sanabria para el nombramiento de diputados a Cortes, y entre los electores contribuyentes de Villardeciervos de las listas publicadas el 6 de enero de 1888, de modo que vivía en esa fecha. Confirma el segundo apellido Gallego, que se había deducido del de su madre",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18670318",
+        "https://archive.org/details/BoletinOficialZamora_18880106"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "jose-cuesta-unzueta",
+      "change": "1 observación con enlace.",
+      "evidence": "Fiscal municipal de Villardeciervos para el bienio 1891-1893, según la relación de la Audiencia de Valladolid publicada el 8 de julio de 1891. Figura por Villardeciervos entre las capacidades del distrito de Puebla de Sanabria en las listas definitivas de jurados para 1910 (06-08-1909), y el Heraldo de Zamora del 8 de noviembre de 1913 lo nombra entre los concejales de Villardeciervos proclamados por el artículo 29",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18910708",
+        "https://archive.org/details/BoletinOficialZamora_19090806",
+        "https://archive.org/details/HeraldoDeZamora_19131108_05319"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "avelino-unzueta-fernandez",
+      "change": "1 observación con enlace.",
+      "evidence": "El Boletín Oficial de Zamora lo nombra, por Villardeciervos, entre los adjuntos y suplentes del juzgado municipal para 1911 (25-11-1910); entre los concejales a quienes correspondía cesar en 1915 (08-10-1915); como presidente de la Junta municipal del Censo electoral en noviembre de 1917 (31-12-1917); y como suplente del presidente de mesa para las elecciones del bienio 1921-1922 (28-01-1921). En mayo de 1929 el juzgado municipal de Ferreras de Arriba subastó las fincas de un deudor para pagarle, como vecino de Villardeciervos, mil pesetas y las costas",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_19101125",
+        "https://archive.org/details/BoletinOficialZamora_19151008",
+        "https://archive.org/details/BoletinOficialZamora_19171231",
+        "https://archive.org/details/BoletinOficialZamora_19210128",
+        "https://archive.org/details/BoletinOficialZamora_19290510"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "manuel-devesa-romero",
+      "change": "1 observación con enlace.",
+      "evidence": "Figura, como «Manuel Devesa Romero», de Villardeciervos, entre los electores que votaron el 29 de diciembre de 1851 en la sección de la Puebla de Sanabria para elegir diputado a Cortes, y en mayo de 1852 contribuyó con otros vecinos de Villardeciervos a la suscripción para el Hospital de la Princesa. Un Manuel Devesa Romero vota todavía en septiembre de 1864 en la elección de diputados provinciales por el partido; si es él y no un nieto del mismo nombre, vivía en esa fecha",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18520105",
+        "https://archive.org/details/BoletinOficialZamora_18520514",
+        "https://archive.org/details/BoletinOficialZamora_18640914"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "francisco-junquera",
+      "change": "1 observación con enlace.",
+      "evidence": "Un edicto del Juzgado de Hacienda de Zamora de 18 de mayo de 1853 cita a «Francisco Junquera Baladrón, vecino de Villardecierbos», para declarar en la causa que se instruía contra Gregorio Crespo y Francisco Junquera Bobo, vecinos del mismo pueblo, por la aprehensión de dinero, efectos y papeles. Confirma el segundo apellido Baladrón, que se había deducido del de su madre. Francisco Junquera Bobo lleva los apellidos de sus hijos y pudo ser uno de ellos, pero el edicto no lo dice. El Internet Archive tiene dos copias del número del 23 de mayo de 1853, una de ellas catalogada con fecha de 1854, que es la de lectura más limpia",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18530523",
+        "https://archive.org/details/BoletinOficialZamora_18540523"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "miguel-fernandez-roman",
+      "change": "1 observación con enlace.",
+      "evidence": "El Boletín Oficial de Zamora del 10 de junio de 1845 anuncia que «D. Miguel Fernandez Roman» y Juan Pérez, vecinos de Villardeciervos, con dos vecinos de Ferreras de Abajo, registraron en la Inspección de minas un mineral de sulfato de antimonio en término de Ferreras de Abajo, en el sitio de Fuente Lagañosa, con el nombre de San Marcos. El del 24 de marzo de 1848 lo emplaza, con Francisco Casado Vega, para notificarle un auto de la Audiencia de Valladolid en el pleito que seguían Santiago Vega Ferreras y Francisco Peláez Romero sobre la nulidad del testamento nuncupativo de María de Vega",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18450610",
+        "https://archive.org/details/BoletinOficialZamora_18480324"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "juan-romero-perez",
+      "change": "1 observación con enlace.",
+      "evidence": "En 1844 compró bienes nacionales: el Boletín Oficial de Zamora del 6 de julio lo incluye, como «D. Juan Romero Perez, de Villardeciervos», entre los compradores de fincas del clero con plazos vencidos, por 8.800 reales, y el del 24 de octubre lo llama a pagar el remate del segundo quiñón que había sido de la iglesia de Pozuelo de Tábara",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18440706",
+        "https://archive.org/details/BoletinOficialZamora_18441024"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "petra-hijo-de-julian-piorno-vega",
+      "change": "1 observación con enlace.",
+      "evidence": "Probablemente es ella la «Petra Piorno Tuda» cuya defunción figura, sin edad, entre las inscripciones del Registro Civil de Zamora que publicó el Heraldo de Zamora el 9 de septiembre de 1905: solo los hijos de Julián Piorno y Tomasa Tuda llevan esos dos apellidos",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19050909_02541"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "florencio-brioso-alonso",
+      "change": "death: note «Entre finales de diciembre de 1898, cuando seguía al frente de la escuela de Entrala, y 1902, cuando se concedió la pensión a su viuda; no se conoce la fecha.»; occupations: nota del oficio ampliada; 2 observaciones con enlace.",
+      "evidence": "El Boletín Oficial de Zamora lo recoge como maestro de Tardobispo: en las listas electorales de septiembre de 1877 figura con sus dos apellidos entre las capacidades, como maestro; una relación de maestros de diciembre de 1877 y el escalafón de maestros de primera enseñanza de la provincia publicado el 21 de mayo de 1883 lo sitúan en Tardobispo. En la rectificación del censo electoral de diciembre de 1885 figura en Tardobispo por «pérdida de domicilio» El Boletín Oficial de Zamora del 21 de febrero de 1894 publica su nombramiento, por concurso de ascenso, para la escuela elemental de niños de Entrala, dotada con 625 pesetas. Lo llama «Maestro Elemental y titular que fué de la incompleta mixta de Tardobispo», dotada con 500 pesetas, y le cuenta 22 años y 7 meses de servicios en propiedad «mediante la rehabilitación que obtuvo por Real orden de 8 de Diciembre de 1892». Las relaciones de la Junta provincial de Instrucción pública publicadas el 15 de abril y el 23 de diciembre de 1898 lo mantienen al frente de la escuela de niños de Entrala, de modo que murió después de diciembre de 1898",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18770915",
+        "https://archive.org/details/BoletinOficialZamora_18771219",
+        "https://archive.org/details/BoletinOficialZamora_18830521",
+        "https://archive.org/details/BoletinOficialZamora_18851204",
+        "https://archive.org/details/BoletinOficialZamora_18940221",
+        "https://archive.org/details/BoletinOficialZamora_18980415",
+        "https://archive.org/details/BoletinOficialZamora_18981223"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "alonso-brioso-cabrero",
+      "change": "1 observación con enlace.",
+      "evidence": "Con sus dos apellidos, «don Alonso Brioso Cabrero», figura en la lista nominal de los electores que tomaron parte en la votación de diputados y senadores de julio de 1839 en el distrito electoral de Zamora, publicada el 13 de agosto; junto a él están «don Bernardo Brioso», probablemente su hijo, y «don Antonio Brioso Marqués»",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18390813"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "luis-martin-marques-brioso",
+      "change": "1 observación con enlace.",
+      "evidence": "El Catálogo del Archivo del Colegio de España (Bolonia, 1981) registra a su nombre, «Luis Martín Marqués de Brioso», la carta con que el prior y cabildo de Ávila, donde su tío Esteban era canónigo magistral, lo presentaron para la beca del Colegio (Ávila, 30 de agosto de 1752) y la decisión del Consejo de Castilla que ordena que la beca se dé a «Luis Martín Brioso» (Madrid, 14 de noviembre de 1752). Leído solo en los extractos de búsqueda del Internet Archive, sin comprobar en la imagen",
+      "urls": [
+        "https://archive.org/details/catalogodelarchi0000cole"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "alonso-martin-brioso",
+      "change": "Oficio añadido (procurador del partido de la Tierra del Vino); 2 observaciones con enlace.",
+      "evidence": "Había sido procurador del partido de la Tierra del Vino: el 25 de noviembre de 1746 se repartieron en Zamora, entre los pueblos del partido, 2.000 reales «de alcance de Alonso Martín Brioso, Procurador que fué de dicho partido». Lo recoge M.ª del Carmen Pescador del Hoyo en su catálogo del Archivo Municipal de Zamora (1948), legajo XXIV, n.º 38 La Gaceta de Madrid del 15 de febrero de 1805 publica el nombramiento de un don Alonso Martín Marqués Brioso para el corregimiento de letras de la villa de Tordesillas. Lleva los apellidos de los canónigos Luis y Bernardo, de modo que será de esta familia: quizá el Alonso que en 1751 tenía 13 años y vivía en casa de su abuelo Luis Martín Nieto, que en 1805 tendría 67, o un sobrino del mismo nombre; no consta su filiación",
+      "urls": [
+        "https://archive.org/details/documentos-hstoricos-archivo-provincial-de-zamora",
+        "https://www.boe.es/gazeta/dias/1805/02/15/pdfs/GMD-1805-14.pdf#page=7"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "manuel-hijo-de-pedro-bragado-macias",
+      "change": "1 observación con enlace.",
+      "evidence": "Como «Manuel Bragado Calabaza» figura por Peleas de Arriba en una lista electoral del distrito de Fuentesaúco publicada el 14 de enero de 1840, y en mayo de 1844 llevaba en arriendo el quinto quiñón de una heredad que había sido del convento de Valparaíso en ese término, anunciada para su venta como bien nacional. Confirma los apellidos, que se habían deducido del parentesco",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18400114",
+        "https://archive.org/details/BoletinOficialZamora_18440518"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "genaro-hijo-de-florencio-brioso-alonso",
+      "change": "1 observación con enlace.",
+      "evidence": "Probablemente es él el «German Brioso-Mena, de 81 años», según la lectura automática del texto, cuya defunción figura entre las inscripciones del Registro Civil de Zamora que publicó el Heraldo de Zamora el 2 de enero de 1935: la edad coincide con su nacimiento en septiembre de 1853 y no se conoce a ningún otro Brioso de Mena de esa edad. Falta comprobar el nombre en la imagen de la página",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19350102_12300"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "tomas-hijo-de-florencio-brioso-alonso",
+      "change": "death: date «1941-02», place «Zamora», note «A los 66 años; su defunción se inscribió en el Registro Civil de Zamora a finales de febrero de 1941.»; 2 observaciones con enlace.",
+      "evidence": "Su defunción, «Tomás Brioso de Mena, de 66 años», figura entre las inscripciones del Registro Civil de Zamora que publicó el Heraldo de Zamora el 25 de febrero de 1941; la edad coincide con su nacimiento en diciembre de 1874 Figura por Tardobispo en la lista de adjuntos y suplentes de los juzgados municipales de la provincia para 1919, nombrados por la Audiencia de Valladolid y publicados el 18 de diciembre de 1918",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_19181218",
+        "https://archive.org/details/HeraldoDeZamora_19410225_14117"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "alejo-hijo-de-fernando-giron-fernandez",
+      "change": "death: note «Antes de diciembre de 1883, cuando la rectificación del censo electoral de Tardobispo lo da por fallecido.»; 1 observación con enlace.",
+      "evidence": "La rectificación del censo electoral publicada en el Boletín Oficial de Zamora del 7 de diciembre de 1883 nombra a «Girón Alonso, Alejo» entre los electores fallecidos de Tardobispo. Además de situar su muerte antes de esa fecha, confirma el segundo apellido Alonso, que se había deducido del de su madre",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18831207"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "esteban-hijo-de-luis-martin",
+      "change": "1 observación con enlace.",
+      "evidence": "El Catálogo del Archivo del Colegio de España (Bolonia, 1981) registra una carta suya fechada en Ávila el 20 de septiembre de 1752, tres semanas después de que el prior y cabildo de Ávila presentasen a su sobrino Luis Martín Marqués Brioso para una beca del Colegio. Leído solo en los extractos de búsqueda del Internet Archive, sin comprobar en la imagen",
+      "urls": [
+        "https://archive.org/details/catalogodelarchi0000cole"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "bernardo-hijo-de-pedro-calvo-perez",
+      "change": "1 observación con enlace.",
+      "evidence": "Probablemente es él el Bernardo Calvo, vecino de Casaseca de las Chanas, labrador y ganadero, preso por pastar sus ganados en las viñas del marqués de Villagodio, a quien una provisión dada en Valladolid el 14 de noviembre de 1783 concedió dos meses de licencia para preparar su defensa; si no lograba justificarse, volvería a ser recluido. Lo recoge M.ª del Carmen Pescador del Hoyo en su catálogo del Archivo Municipal de Zamora (1948), legajo XXVI, n.º 64",
+      "urls": [
+        "https://archive.org/details/documentos-hstoricos-archivo-provincial-de-zamora"
+      ]
+    }
+  ],
+  "pendingDecisions": [
+    {
+      "person": "francisco-de-mena-roman",
+      "question": "¿Se enlaza también al segundo progenitor cuando la partida no lo nombra como tal pero a la persona solo se le conoce un matrimonio? En esta revisión no se ha hecho. Quedan con un solo progenitor los hijos nuevos de Francisco de Mena Román (su partida lo llama marido de Francisca Martín), Francisco Bragado Rivero (viudo de Ángela Macías), Antonia Valladolid Ocampo, Casilda Hernández Lachón, Antonio Moreno Isidro, Domingo Maíllo (marido de Ana Elvira de Herrera), Matías Zurdo, Atilano Zurdo y Pedro Calvo Pérez (marido de María Salvador).",
+      "urls": []
+    },
+    {
+      "person": "luisa-portales",
+      "question": "¿El Juan Marqués marido de Luisa Portales es Juan Marqués Nieto, viudo de María Esteban? La partida de entierro de ella nombra testamentarios a su hijo don Alonso Marqués, canónigo de Zamora, y a «su nieto Dn Joseph Marqués cura de Villaseco»; en 1750 Manuel Marqués Esteban, hijo de Juan Marqués Nieto, dio poder para testar a esos mismos dos eclesiásticos. Es un indicio, no una prueba; no se ha fundido nada.",
+      "urls": []
+    },
+    {
+      "person": "josefa-casaseca",
+      "question": "La partida de Manuel Marqués Esteban (1750) dice que dejó doce hijos; la de su mujer, Josefa Casaseca (1753), nombra diez (Alonso, Francisco, Antonio, Diego, Agustín, Manuel, María, Alfonsa, Josefa y Francisca) y da poder a «sus hijos Dn Joseph Marques, Dn Fran.co y Alonso Marques», de modo que José no está entre los diez. El árbol solo tiene a María. ¿Se añaden los hermanos de la lista de 1753, y José con ellos? No se hizo porque las dos listas no cuadran.",
+      "urls": []
+    },
+    {
+      "person": "tomasa-porras-gonzalez",
+      "question": "Su bautismo y la boda de sus padres llaman a su madre Magdalena Gonzalo; solo su propia boda (1762) escribe «Madalena Gonzalez». ¿Se cambia el segundo apellido a Gonzalo?",
+      "urls": []
+    },
+    {
+      "person": "maria-vega-madre-de-sebastiana-hernandez",
+      "question": "El bautismo de su nieta Ana Delgado (Fadón, 1751) la llama vecina que fue de Fadón y natural de Gáname. ¿Se cambia el lugar de nacimiento a Gáname?",
+      "urls": []
+    },
+    {
+      "person": "catalina-matos",
+      "question": "Su partida (1832) nombra a cinco hijos: María, Teresa, Manuel, Isidro y Andrés; la de su marido (1790), a María, Teresa, Isabel, Andrea, Manuel y José. ¿«Andrés» es Andrea, e «Isidro» es José, o son otros dos hijos? Lo mismo ocurre con los Carretero Pérez: la partida de María Pérez Matos (1847) nombra a Andrea y la de Francisco Carretero (1836), en su lugar, a un «Andrés».",
+      "urls": []
+    },
+    {
+      "person": "manuel-martin-padre-de-teresa-martin",
+      "question": "Su partida (1731) nombra herederos a «Joseph, Andrés, Mª, Cathª y Mª»; la de su mujer (1743), a José, María, Manuel, Teresa y Ana. Andrés y Catalina solo están en la primera. ¿Se añaden como hijos solo de él?",
+      "urls": []
+    },
+    {
+      "person": "manuela-de-las-infantas",
+      "question": "Dos nombres de hijos no se leen bien en las partidas: «Micaela» Fierro de las Infantas, que se ha creado con la advertencia de lectura dudosa, y un hijo de Blas Gonzalo y Emerenciana Diego cuyo nombre no se lee y no se ha creado. Convendría volver a mirar las dos imágenes.",
+      "urls": []
+    },
+    {
+      "person": "esteban-hijo-de-luis-martin",
+      "question": "Las partidas de Luis Martín e Inés Brioso (1752) nombran a otro hijo eclesiástico, cura de Arcenillas, cuyo nombre no se lee. ¿Puede leerse en la imagen?",
+      "urls": []
+    },
+    {
+      "person": "atilano-carretero",
+      "question": "El año de su entierro es en parte ilegible («mil […]cientos y uno»). Se ha fijado 1801 porque nació en 1728 y casó en 1753; conviene confirmarlo con las partidas vecinas del mismo libro.",
+      "urls": []
+    },
+    {
+      "person": "josefa-carrasco",
+      "question": "El entierro que lleva su ficha (Casaseca de las Chanas, 9 de septiembre, entre 1761 y 1766) es el de «Josepha Carrasco mugr que fue de Agustín de Llamas», no el de la viuda de Antonio de Paz, y en 1754, vivo Antonio, Agustín de Llamas ya tenía una mujer llamada Josefa. ¿Es una homónima? El README ya contaba ese asiento entre los que quedaban sin enlazar.",
+      "urls": []
+    },
+    {
+      "person": "maria-esteban",
+      "question": "Su partida de fallecimiento (Fadón, 1735) deja una herreñal «a su Madre María Esteva», pero el árbol le da por madre a Manuela Roncero, por un bautismo de Piñuel de 1707. ¿Ese bautismo es el de otra María Esteban?",
+      "urls": []
+    },
+    {
+      "person": "ines-roman",
+      "question": "Su boda (1751) y la de sus padres (1724) llaman a su madre María Hernández; el entierro de 1745 y el de su padre (1761) la llaman Inés Hernández. Además, su bautismo (1728) llama a la madrina «Ynés de Mello su abuela», nombre que no lleva ninguna de las dos abuelas del árbol.",
+      "urls": []
+    },
+    {
+      "person": "francisco-hijo-de-jose-dominguez",
+      "question": "El árbol lo hace hijo de Emerenciana Blanco, pero José Domínguez casó con ella en 1733, viudo de Catalina Carrasco, y en 1744 Francisco quedó encargado de decirle misas; la declaración de Emerenciana para el Catastro (1751) no lo nombra. ¿Es hijo de la primera mujer?",
+      "urls": []
+    },
+    {
+      "person": "andres-mendez-martin",
+      "question": "Según los enlaces del árbol, Andrés Méndez Martín y María de Lera Rodríguez eran parientes en tercero con cuarto grado, pero su boda (1773) dice que no resultó impedimento. El eslabón más débil es Francisca Méndez Madaleno, cuya boda de 1673 no nombra padres.",
+      "urls": []
+    },
+    {
+      "person": "pedro-salvador",
+      "question": "Su ficha da el nacimiento el 14-09-1679, pero en la transcripción del bautismo no se leen el día, el mes ni el nombre de la madre. ¿De dónde sale el día 14? Las cuatro hijas tomadas de Geneanet (Isabel e Isabel, Antonia y Catalina) tampoco cuadran entre sí.",
+      "urls": []
+    },
+    {
+      "person": "vicenta-martinez-juarez",
+      "question": "Su entierro (05-07-1833) dice que murió «el día anterior» y que testó «en el mismo día cinco de Julio»; una de las dos fechas está mal leída o mal escrita. La partida la llama mujer de don José Romero: ese segundo matrimonio no está en la ficha.",
+      "urls": []
+    },
+    {
+      "person": "manuel-unzueta",
+      "question": "Tiene cinco hijos bautizados entre 1806 y 1820 con Francisca Rodríguez, después del último con Manuela Junquera (1800): falta en las dos fichas ese segundo matrimonio.",
+      "urls": []
+    },
+    {
+      "person": "isabel-ocampo",
+      "question": "La madre que le da el árbol, María Rodríguez Hernández (bautizada en 1680), tendría 48 años al nacer ella en 1728, y ninguna partida une ese bautismo con la mujer de Tomás Ocampo. ¿Es una homónima?",
+      "urls": []
+    },
+    {
+      "person": "bernarda-hijo-de-bernardo-rodriguez",
+      "question": "El entierro de Bernardo Rodríguez (1776) nombra herederas a «sus dos hijas, Phelipa y Bernarda» y calla a Sebastiana, que vivía; el de su viuda (1791) solo conoce a Sebastiana y a dos nietas. ¿«Bernarda» es Sebastiana y la ficha está duplicada?",
+      "urls": []
+    },
+    {
+      "person": "maria-de-la-pena",
+      "question": "Su bautismo dice «Domingo beinti cuatro de septiembre» de 1714, pero el 24 fue lunes; el sábado 8 del nacimiento sí cuadra. ¿Se lee veintitrés en la imagen?",
+      "urls": []
+    },
+    {
+      "person": "alonso-martin-brioso",
+      "question": "¿Quién es el don Alonso Martín Marqués Brioso nombrado corregidor de letras de Tordesillas en febrero de 1805? Alonso Martín Brioso dejó cinco hijos en 1777 y el árbol tiene tres (Esteban Vicente, Luis y Bernardo); el Catastro de 1751 nombra en casa del abuelo a un Alonso de 13 años y a una Inés de 15. Los bautismos de Morales del Vino de 1728 a 1745 dirían si son los dos que faltan y si el corregidor es ese Alonso, con 67 años, o un nieto.",
+      "urls": [
+        "https://www.boe.es/gazeta/dias/1805/02/15/pdfs/GMD-1805-14.pdf#page=7"
+      ]
+    },
+    {
+      "person": "florencio-brioso-alonso",
+      "question": "Murió siendo maestro de Entrala, entre finales de diciembre de 1898 y 1902. ¿Puede la familia pedir la inscripción en el Registro Civil de Entrala? Además, un Santiago Brioso de Mena (mozo sorteado el 11-12-1887 en la Zona militar de Zamora; el pueblo no se lee) y un José Brioso de Mena (cabeza de familia de Tardobispo en las listas de jurados para 1908) llevan los apellidos de sus hijos y no están en el árbol, que no tiene ningún hijo suyo entre 1861 y 1871. El libro de bautismos de Tardobispo diría si son dos hijos más.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18880316",
+        "https://archive.org/details/BoletinOficialZamora_19070805"
+      ]
+    },
+    {
+      "person": "genaro-hijo-de-florencio-brioso-alonso",
+      "question": "El Heraldo de Zamora del 2 de enero de 1935 da la defunción de «German Brioso-Mena, de 81 años», según el OCR. Genaro tenía 81. Falta ver la imagen de la página o la inscripción del Registro Civil de Zamora para fijar la fecha.",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19350102_12300"
+      ]
+    },
+    {
+      "person": "petra-hijo-de-julian-piorno-vega",
+      "question": "El Heraldo de Zamora del 9 de septiembre de 1905 da, sin edad, la defunción de una Petra Piorno Tuda en el Registro Civil de Zamora. Se anotó como probable, sin fijar la fecha: ¿sabe la familia si vivía en Zamora?",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19050909_02541"
+      ]
+    },
+    {
+      "person": "santiago-hijo-de-pedro-vega-roman",
+      "question": "¿Se crea la ficha de don Antonio Vega Ferreras, presbítero, como hermano de Catalina y Santiago? Murió antes de 1887 y el pleito por sus bienes se siguió contra Santiago y varios sobrinos, pero la sentencia no expresa el parentesco.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18880106"
+      ]
+    },
+    {
+      "person": "manuel-devesa-romero",
+      "question": "Un Manuel Devesa Romero vota en Villardeciervos en septiembre de 1864. El abuelo de Desiderio (nacido en 1844) tendría entonces más de 64 años: ¿es él o un nieto del mismo nombre?",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18640914"
+      ]
+    }
+  ],
+  "discarded": [
+    "«Doña Francisca de Mena Santamaría», vecina de Zamora, muerta antes de febrero de 1902 (edicto de inventario del 14-02-1902 y pleito de nulidad de 1903): sus herederos son los Ruy-Wamba de Mena, y Carlos Ruy-Wamba de Mena murió en 1910 con 67 años, nacido hacia 1843. No puede ser María Francisca de Mena Santamaría, nacida en Tardobispo en 1833.",
+    "José Blanco Vega, concejal de Casaseca de Campeán en 1914-1915: homónimo del de Villardeciervos.",
+    "Diego Calvo Martín y Balbina Macías Vega (Heraldo de Zamora, 1897): homónimos.",
+    "«Ángel Brioso de Mena» en el boletín de diciembre de 1918: es un artificio del OCR, que une «Tomás Brioso de Mena» con el nombre siguiente de la lista, «Ángel Arenal Prieto».",
+    "Constantino Brioso Alonso (1883-1896): no figura entre los hijos de Baltasar Brioso Martín y Luisa Alonso.",
+    "Manuel Prada Carretero, de Moral (1903 y 1923), y las coincidencias de Antonio Fernández Romero y Antonio Pérez Sánchez fuera de la provincia de Zamora: homónimos.",
+    "Los «Martín Brioso» de Uruguay (1952-1953 y 2007) y de la prensa deportiva de 2000.",
+    "El Isidro Bernardo Martín Marqués que imprime en Toledo no tiene relación conocida con Bernardo Martín Marqués Brioso, canónigo de Zamora."
+  ],
+  "leads": [
+    {
+      "person": "esteban-hijo-de-luis-martin",
+      "note": "Un «Dr. D. Esteban Martín Brioso, canónigo de Toledo» recibe cartas sobre asuntos de Indias de Francisco de Borja, obispo de Tucumán, que se conservan en la Biblioteca de El Escorial (sign. J-III-3, ff. 24-30v). Las citas no concuerdan: unas actas de 2008 las fechan en 1764-66 y Agustín Zapata Gollán las usa, según el texto OCR, para episodios de 1628 a 1638; el Francisco de Borja obispo de Tucumán fue además del siglo XVII, lo que habría que comprobar. Puede ser un homónimo un siglo anterior o una fecha errada; no se aplica. El índice de los papeles de Barbieri en la Biblioteca Nacional cita además a un «Martín Brioso, Esteban, 1758».",
+      "urls": [
+        "https://archive.org/details/reliquiasyrelica0000asoc",
+        "https://archive.org/details/zapata-gollan-a.-obra-completa.-tomo-3.-los-caminos-de-la-colonia-2020",
+        "https://archive.org/details/zapata-gollan-a.-obra-completa.-tomo-5.-cronicas-y-costumbres-2020",
+        "https://archive.org/details/biografiasydocum0001barb"
+      ]
+    },
+    {
+      "person": "luis-martin-marques-brioso",
+      "note": "El expediente de Luis en el Colegio de España de Bolonia (1752) debería contener las pruebas de ingreso, con su bautismo y sus abuelos. El mismo catálogo registra otro asiento a nombre de «Luis Martín Marqués» del 25 de diciembre de 1752 y una carta de don Manuel Trelles al Colegio. «Proles Aegidiana», de Antonio Pérez Martín (Bolonia, 1979), tiene la biografía de cada colegial; no está en línea. Un «D. Luis Martin Brioso» y un «D. Alfonso Martin Brioso» figuran en una lista de nombres del Diario curioso, erudito, económico y comercial de Madrid (hacia 1786-1787), sin más datos.",
+      "urls": [
+        "https://archive.org/details/catalogodelarchi0000cole",
+        "https://archive.org/details/bub_gb_BqcLMmeeMg0C"
+      ]
+    },
+    {
+      "person": "alonso-martin-brioso",
+      "note": "Un «D. Alonso Martin Brioso» figura en la Guía o estado general de la Real Hacienda de España, en una lista por poblaciones cuyo OCR no deja ver a cuál corresponde; puede ser el corregidor de Tordesillas de 1805 en un destino anterior. En Morales del Vino viven después Nemesio Martín Brioso (juez municipal suplente, 1885-1910) y Teodora Martín Brioso (1924), de filiación desconocida.",
+      "urls": [
+        "https://archive.org/details/guiaestadogene02se",
+        "https://archive.org/details/BoletinOficialZamora_18880113",
+        "https://archive.org/details/BoletinOficialZamora_19101130"
+      ]
+    },
+    {
+      "person": "luis-martin",
+      "note": "El catálogo del Archivo Municipal de Zamora recoge dos provisiones que nombran a un Luis Martín sin más señas: una de 1739, para que los escribanos den testimonio de sus censos y cargas, y otra de 1743, sobre las rentas de las fundaciones del obispo don Antonio del Águila, que tenía en arriendo con otros tres. Encaja con Luis Martín Nieto, arrendador de diezmos, pero no hay pueblo ni segundo apellido.",
+      "urls": [
+        "https://archive.org/details/documentos-hstoricos-archivo-provincial-de-zamora"
+      ]
+    },
+    {
+      "person": "pablo-hijo-de-tomas-de-mena-martin",
+      "note": "Un Pablo de Mena Santamaría figura por Tardobispo en una relación de la Audiencia de Valladolid del 26-05-1877 (probablemente los jueces municipales de 1877-1879; el encabezamiento no se recupera en el OCR). La nota marginal del bautismo de su hermano Tomás dice que a este «lo llamaban Pablo».",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18770622"
+      ]
+    },
+    {
+      "person": "tomas-hijo-de-tomas-de-mena-martin",
+      "note": "Un Tomás de Mena Santamaría desempeña cargos en Tardobispo entre 1907 y 1931 (fiscal municipal propietario en 1907, suplente en 1911, contribuyente «por urbana, vecino» en 1931). El del árbol nació en 1837 y tendría entre 70 y 93 años: puede ser un homónimo más joven.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_19071129",
+        "https://archive.org/details/BoletinOficialZamora_19110904",
+        "https://archive.org/details/BoletinOficialZamora_19111124",
+        "https://archive.org/details/BoletinOficialZamora_19140831",
+        "https://archive.org/details/BoletinOficialZamora_19141130",
+        "https://archive.org/details/BoletinOficialZamora_19310318"
+      ]
+    },
+    {
+      "person": "valeria-santamaria-ramos",
+      "note": "Manuel Santamaría Ramos (alcalde en 1866, muerto en 1898) y Félix Santamaría Ramos (1877) pueden ser hermanos suyos; no consta la filiación.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18660921",
+        "https://archive.org/details/HeraldoDeZamora_18981107"
+      ]
+    },
+    {
+      "person": "josefa-rabanal-ibanez",
+      "note": "Galo Rabanal Ibáñez (suscripción por el cólera, 1885) puede ser hermano suyo.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18850928"
+      ]
+    },
+    {
+      "person": "francisco-junquera",
+      "note": "Joaquín Junquera Baladrón murió en Zamora a comienzos de noviembre de 1902 (Heraldo del 3); por los apellidos puede ser hermano suyo. Francisco Junquera Bobo, procesado con Gregorio Crespo en 1853, y Teresa Junquera Bobo, que figura en una suscripción del boletín eclesiástico de Astorga del 18-04-1861 con Antonio Junquera Bobo, Francisco Fernández Romero y Pedro Vega Ferreras, pueden ser hijos suyos que el árbol no tiene.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18530523",
+        "https://archive.org/details/BoletinOficialZamora_18540523",
+        "https://archive.org/details/BoletinEclesiasticoObispadoAstorga_18610418"
+      ]
+    },
+    {
+      "person": "manuel-devesa-romero",
+      "note": "Pedro Devesa Romero (lista de 1852) y el soldado Pablo Devesa Romero (1880) llevan sus apellidos; no consta la filiación.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18520514",
+        "https://archive.org/details/BoletinOficialZamora_18800820"
+      ]
+    },
+    {
+      "person": "catalina-vega-ferreras",
+      "note": "Pedro (de) Vega Ferreras figura en las listas de Villardeciervos de 1850 a 1866; es probablemente hermano de Catalina y Santiago y padre de los sobrinos Vega Pérez que heredan a Santiago en 1888.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18500911",
+        "https://archive.org/details/BoletinOficialZamora_18510521",
+        "https://archive.org/details/BoletinOficialZamora_18520514",
+        "https://archive.org/details/BoletinOficialZamora_18570206",
+        "https://archive.org/details/BoletinOficialZamora_18570401",
+        "https://archive.org/details/BoletinOficialZamora_18661207"
+      ]
+    },
+    {
+      "person": "tirso-romero-santiago",
+      "note": "Un «Tirso Romero» figura en 1852 en el bloque del ayuntamiento de Villardeciervos, y un Tirso Romero Santiago en listas de 1857 y 1866 con el pueblo ilegible. El del árbol nació hacia 1785 o antes y no es seguro que sea el votante de 1857-1866.",
+      "urls": [
+        "https://archive.org/details/BoletinOficialZamora_18520514",
+        "https://archive.org/details/BoletinOficialZamora_18570401",
+        "https://archive.org/details/BoletinOficialZamora_18660110"
+      ]
+    },
+    {
+      "person": "esteban-perez-giron",
+      "note": "Una Rafaela Pérez Girón murió en Zamora en marzo de 1917, a los 93 años, en la Casa de Asilo; por los apellidos y la edad puede ser hermana de los Pérez Girón de Tardobispo.",
+      "urls": []
+    },
+    {
+      "person": "felix-alonso-roncero",
+      "note": "Un Juan Alonso Roncero figura en Tardobispo en 1867.",
+      "urls": []
+    },
+    {
+      "person": "antonio-unzueta-fernandez",
+      "note": "Antonio y José Unzueta Fernández figuran en las listas electorales de Villardeciervos de 1881 a 1898; hay homónimos de dos generaciones y no se han repartido las menciones.",
+      "urls": []
+    },
+    {
+      "person": "josefa-junquera-martinez",
+      "note": "Una Josefa Junquera Martínez figura en listas de 1926 y 1936 que no se han leído; por la fecha será una homónima más joven.",
+      "urls": []
+    },
+    {
+      "person": "marcelina-mendez-maillo",
+      "note": "Bernardo Méndez Maíllo figura en las listas de contribuyentes de Casaseca de las Chanas de 1928 a 1936; puede ser sobrino o hermano menor de los Méndez Maíllo del árbol.",
+      "urls": []
+    },
+    {
+      "person": "bernardo-hijo-de-pedro-calvo-perez",
+      "note": "El mismo catálogo del Archivo Municipal de Zamora recoge una cédula del 20 de octubre de 1780 que prohíbe la entrada de ganados en los olivares y viñas del partido de la Tierra del Vino, «sobre lo que se producían constantes querellas»: es el contexto de la prisión de Bernardo Calvo en 1783. El expediente (legajo XXVI, n.º 64, 7 folios) está en el Archivo Histórico Provincial de Zamora.",
+      "urls": [
+        "https://archive.org/details/documentos-hstoricos-archivo-provincial-de-zamora"
+      ]
+    }
+  ]
+}
