@@ -3385,7 +3385,7 @@
       "burial": {
         "date": "1855-02-01",
         "place": "Malillos",
-        "note": "En el cementerio de Malillos.",
+        "note": "En el cementerio de Malillos. La partida le atribuye 62 años; según el nacimiento registrado tenía 48.",
         "transcription": "Adulta. Tomasa Tuda. Testó. Cumplido. 12.\n\nEn el día primero de Febro de mil ochocientos cincuenta y cinco, yo el Párroco de Malillos y sus Anejos mandé dar sepultura Ecca en el Cementerio de esta al Cadáver de Tomasa Tuda, muger de Julián Piorno, vo del mismo; recivió los Stos Sacramtos de Penitencia, Viático y Extremaunción; testó, tomando por bien de su alma los derechos Parroquiales. Su edad sesenta y dos años, y para qe conste lo firmo ut supra. Franco García."
       }
     },
@@ -4092,6 +4092,10 @@
           "place": "Casaseca de las Chanas",
           "transcription": "Fernando Mayllo con María Morales. Año 1813.\n\nEn la Yglª Parroql de Sn Juan Bautista de este lugar de Casaseca de las Chanas a diez y seis días del mes de Enero del año mil ochocientos y trece, yo Fr. Santiago Valladolid, religioso de la SSma Trinidad Calzada, con licencia espresa del Cura Thente Dn Manuel Fernández, haviendo publicado en tres días festivos inter misarum solemnia las tres canónicas moniciones que manda el Sto Concilio de Trento, no haviendo resultado impedimto alguno, y hallándoles vien instruidos en la doctrina Christiana, asistí al matrimonio que por palabras de presente, in facie eclesie, y con los respectivos consentimientos, la contrayenta de sus padres, y el contrayente de su curador Geminiano Gaitán, contrageron Fernando Mayllo, soltero, hijo legítimo de Josef y Sevastiana Rodríguez, difuntos, vecinos que fueron de este lugar, y María Morales, doncella, hija legítima de Bernardo Morales y Antonia Valladolid, vecinos de este mismo lugar; recivieron las bendiciones de la Yglª; fueron testigos Josef Ponce, Geminiano Gaitán y Juan Rodríguez, todos vecinos de este lugar, y para que conste lo certifico y firmo dho día, mes y año. Dn Manuel Fernández. Fr. Santiago Valladolid.",
           "note": "Velados en la misma ceremonia."
+        },
+        {
+          "spouse": "aniceto-sevillano-marido-de-maria-morales-valladolid",
+          "note": "Segundo matrimonio, después de enviudar en 1821, según su partida de entierro; no constan fecha ni lugar."
         }
       ],
       "death": {
@@ -4739,6 +4743,7 @@
           "transcription": "Manuel Sánchez con Rosa Yzquierdo.\n\nEn la villa del Cubo a treynta y un días de Enero del año de mil ochocientos y uno, yo Dn Manuel del Castillo, párroco de su Yglesia, habiendo precedido el debido examen de doctrina Cristiana y las tres continuas canónicas moniciones en tres días continuos festibos al ofertorio de la misa conventual, y no habiendo resultado impedimento alguno, pasados ya algunos días después de la última monición tanto en esta villa como en el Lugar de Casaseca de Campeán, donde fueron también proclamados, como me constó por certificación de Dn Vicente González, párroco de dho lugar, y constándome asimismo los respectivos consentimientos según las Reales órdenes, desposé, casé y velé in facie eclesię por palabras de presente qe hicieron verdadero matrimonio y según Rito de nra Madre Yglesia a Manuel Sánchez, mozo soltero, hijo lejítimo de Manuel Sánchez, ya difunto, y de Catalina Durán, vecina de esta villa, con Rosa Yzquierdo, también soltera, hija lejítima de Juan Alonso Yzquierdo, ya difunto, y de Teresa Terrón, vecina de esta villa; todos son y fueron naturales de esta villa, excepto Catalina Durán, qe lo es de Fuente el Saúco; fueron testigos Manuel Gamboa Dorado, Miguel Hernández, Manuel García y otros vecinos, todos de esta villa, y lo firmo. Manuel del Castillo."
         },
         {
+          "spouse": "bernardo-martin-marido-de-rosa-izquierdo-terron",
           "note": "Segundo matrimonio, después de enviudar en 1814, con Bernardo Martín, del que dejó dos hijas, Sebastiana y Prudencia, según su partida de entierro; no constan fecha ni lugar."
         }
       ],
@@ -6077,7 +6082,8 @@
       },
       "observations": [
         "La partida de entierro dice que hizo testamento, dejó seis mil reales por su alma, con tres cargas de pan y vino de caridad el día de su entierro, y el resto de sus bienes a sus tres hijos.",
-        "Figura, con 7 años, en la declaración que su padre, Antonio Porras, hizo para el Catastro de Ensenada en Sogo el 23 de agosto de 1751, junto a su hermano Lucas (3): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9XN-K"
+        "Figura, con 7 años, en la declaración que su padre, Antonio Porras, hizo para el Catastro de Ensenada en Sogo el 23 de agosto de 1751, junto a su hermano Lucas (3): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLC-W9XN-K",
+        "Su partida de bautismo y la de matrimonio de sus padres llaman a su madre Magdalena Gonzalo; la de su propio matrimonio (1762) la llama «Madalena Gonzalez», de donde viene el segundo apellido que conserva el árbol."
       ]
     },
     {
@@ -6671,7 +6677,8 @@
         "transcription": "Franco Mena.\n\nEn Siete de Noviembre de Mil Stos y Sesenta y quatro as, yo el ynfrascipto cura thente de este Lugar de Morales Baptizé solemnemte a un Niño que nació el día primero de dicho mes y se llamó Franco, hijo Lexítimo de Franco de Mena e Ynés Román; Nieto por la Paterna de Alonsso de Mena y de Juana Miguel, y por la Materna de Andrés Román e Ynés Herz, Vos todos de dicho Lugr; fueron sus Padrinos Luis de Mena y María Almaraz, a quienes avisé la obligación y expiritual Parentesco al Padrino; testigos Lorenzo Román y Félix de Mena, Vos del referido Lugar, y lo firmé. fr. Joseph Quiroga."
       },
       "observations": [
-        "En agosto de 1830 la Real Chancillería de Valladolid expidió la ejecutoria del pleito que siguió, «como marido de Francisca Martínez Pérez de Luelmo» y vecino de Morales, con Antonio Luelmo, de la misma vecindad, sobre si ciertos bienes eran libres o vinculados: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5800691"
+        "En agosto de 1830 la Real Chancillería de Valladolid expidió la ejecutoria del pleito que siguió, «como marido de Francisca Martínez Pérez de Luelmo» y vecino de Morales, con Antonio Luelmo, de la misma vecindad, sobre si ciertos bienes eran libres o vinculados: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5800691",
+        "La partida de entierro lo llama marido de Francisca Martín y dice que testó y que dejó seis hijos: Vicente, Andrés, María, José, Tomás y Alonso."
       ]
     },
     {
@@ -7108,6 +7115,10 @@
           "place": "Abelón",
           "transcription": "Alonso de las Heras y Mónica Domínguez.\n\nEn uno de Diciembre de mil setecientos y noventa y dos, yo Dn Agustín Enríquez, Cura Párroco de este Lugar de Abelón, haviendo hecho saber al pueblo en tres días festivos inter missarum solemnia el Matrimonio que intentan contraer Alonso de las Heras, viudo de Rosa Simón, vecino del Lugar de Fadón, y Mónica Domínguez, soltera, hija legítima de Manuel Domínguez y Emerenciana Martín, difuntos, vecinos que fueron de este Lugar; no haviendo resultado impedimento que obste a la celebración de dho Matrimonio, precedida la certificación del teniente Cura de Fadón de haverse proclamado en aquel Lugar igualmente sin impedimento, precedido también el consentimiento paterno y examen de doctrina cristiana, le contrajeron en mi presencia por palabras de presente que le hicieron válido, recibiendo al mismo tiempo las bendiciones de la Yglesia, de que fueron testigos Josef Diego, Felipe Silva y Lucas de Pedro, vecinos de aquí. Y en fe de ello lo firmo. Dn Agustín Enríquez.",
           "note": "Alonso era viudo de Rosa Simón. Velados en la misma ceremonia."
+        },
+        {
+          "spouse": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
+          "note": "Terceras nupcias, según su partida de entierro; no constan fecha ni lugar."
         }
       ],
       "burial": {
@@ -7526,7 +7537,7 @@
       "burial": {
         "date": "1806-11-01",
         "place": "Tardobispo",
-        "note": "En la iglesia de Tardobispo.",
+        "note": "En la iglesia de Tardobispo. La partida le atribuye 44 años; según el nacimiento registrado tenía 35.",
         "transcription": "Francisca Ronzero.\n\nEn el día primero del mes de Noviembre del año de mil ochocientos y seis, yo el Infrascripto Cura Párroco del lugr de Tardobispo y sus anejos enterré en su Yglesia a Francisca Ronzero, conjunta de Fernando Girón, la que murió en el día antecedente; recivió los Santos Sacramentos de Penitencia, Eucharistía y Extremaunción; no hizo testamento; se hicieron por su alma los tres officios de intierro, honrras y cavo de año; dexó quatro hijos, qe fueron Josef, Margarita, Manuela y Atilano; y tendría de edad quarenta y quatro años; y para que conste lo firmo ut supra. Dn Manuel Sebillano Calbo."
       },
       "observations": [
@@ -7690,7 +7701,7 @@
       ],
       "birth": {
         "place": "Venialbo",
-        "note": "Nació antes de 1718."
+        "note": "Nació antes de 1718; hubo de ser bastante antes, porque casó en 1704."
       },
       "marriages": [
         {
@@ -8131,8 +8142,9 @@
         "note": "La fecha es la de los óleos; no consta la del nacimiento."
       },
       "death": {
-        "date": "1764-04-04",
+        "date": "1764-04-03",
         "place": "Morales del Vino",
+        "note": "La partida solo expresa el entierro, el 4 de abril.",
         "transcription": "En quatro de Abril de mil setecientos y sesenta y quatro años se enterró en esta Yglesia Luisa Martín muger de Pedro Prada. Murió de su muerte natural, recibió todos los S.tos Sacramentos; hizo testamento ante Diego Cabrero y lo dejó todo a la disposición de su marido y el S.r Cura de [ilegible]. Hízosele entierro [ilegible] y novenario, dejó un hijo y lo firmé. Cabrero."
       },
       "mother": "isabel-izquierdo",
@@ -8148,6 +8160,7 @@
       ],
       "burial": {
         "date": "1764-04-04",
+        "place": "Morales del Vino",
         "transcription": "En quatro de Abril de mil setecientos y sesenta y quatro años se enterró en esta Yglesia Luisa Martín muger de Pedro Prada. Murió de su muerte natural, recibió todos los S.tos Sacramentos; hizo testamento ante Diego Cabrero y lo dejó todo a la disposición de su marido y el S.r Cura de [ilegible]. Hízosele entierro [ilegible] y novenario, dejó un hijo y lo firmé. Cabrero."
       },
       "baptism": {
@@ -9835,7 +9848,7 @@
       ],
       "birth": {
         "place": "Villardiegua de la Ribera",
-        "note": "Nació antes de 1773."
+        "note": "Nació antes de 1773; hacia 1718, según los 33 años que declara para el Catastro de Ensenada en 1751."
       },
       "marriages": [
         {
@@ -12159,16 +12172,19 @@
       "father": "esteban-carretero",
       "mother": "teresa-ramirez",
       "burial": {
-        "note": "Entierro el 14 de septiembre, año sin precisar.",
+        "date": "1801-09-14",
         "place": "Peleas de Arriba",
         "transcription": "En la Yglesia Parroquial de Nuestra S.ra de la Asumpción, única de este lugar de Peleas de Arriba en catorce de setiembre del año de mil [ilegible]cientos y uno, fue sepultado el cadáver de Atilano Carretero marido de Engracia Galán el que falleció el día próximo anterior, y otorgó testamento por el que mandaba se le hiciesen por su Alma los oficios acostumbrados y que asistiesen a su entierro dos Religiosos, cura y sacristán y dejaba para su alma treinta misas y quatro a varios santuarios, y por herederos de sus bienes a sus hijos Theresa Carretero, Matheo Carretero y Fran.co Carretero, y para que se cumpliesen las mandas dichas dejó por albacea a su hijo Matheo Carretero; y para que conste lo firmo yo el cura Ecónomo de esta Parroquial. Fr. Anselmo Díaz."
       },
       "death": {
-        "note": "Falleció el 13 de septiembre, año sin precisar.",
+        "date": "1801-09-13",
+        "place": "Peleas de Arriba",
+        "note": "El año está en parte ilegible en la partida («mil […]cientos y uno»); solo puede ser 1801, porque nació en 1728 y casó en 1753.",
         "transcription": "En la Yglesia Parroquial de Nuestra S.ra de la Asumpción, única de este lugar de Peleas de Arriba en catorce de setiembre del año de mil [ilegible]cientos y uno, fue sepultado el cadáver de Atilano Carretero marido de Engracia Galán el que falleció el día próximo anterior, y otorgó testamento por el que mandaba se le hiciesen por su Alma los oficios acostumbrados y que asistiesen a su entierro dos Religiosos, cura y sacristán y dejaba para su alma treinta misas y quatro a varios santuarios, y por herederos de sus bienes a sus hijos Theresa Carretero, Matheo Carretero y Fran.co Carretero, y para que se cumpliesen las mandas dichas dejó por albacea a su hijo Matheo Carretero; y para que conste lo firmo yo el cura Ecónomo de esta Parroquial. Fr. Anselmo Díaz."
       },
       "observations": [
-        "Figura, con 22 años, en la declaración que su padre, Esteban Carretero, viudo, hizo para el Catastro de Ensenada en Peleas de Arriba el 1 de agosto de 1751, junto a una hermana de 12 años cuyo nombre no se da: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7D5-8"
+        "Figura, con 22 años, en la declaración que su padre, Esteban Carretero, viudo, hizo para el Catastro de Ensenada en Peleas de Arriba el 1 de agosto de 1751, junto a una hermana de 12 años cuyo nombre no se da: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7D5-8",
+        "La partida de entierro nombra herederos a sus hijos Teresa, Mateo y Francisco Carretero, y albacea a Mateo."
       ]
     },
     {
@@ -12212,7 +12228,8 @@
         "transcription": "En la Yglesia Parroquial de ntra. Señora de la Asunción, única del lugar de Peleas de arriba, en treinta y uno de enero de mil ochocientos y dos fue sepultado el cadáver de Engracia Galán, mujer de Atilano Carretero, vecinos de este pueblo, digo falleció en dicho día y fue sepultado en el siguiente primero de febrero, después de recibidos los Santos Sacramentos de Penitencia, Eucharistía y Extremaunción, y otorgado testamento por el qual dexó mandado se le hiciese entierro con dos asistentes y los oficios de costumbre, y que se celebrasen por su alma y las de sus obligaciones diez y nueve misas [ilegible] y que se pusiesen luces y ofrendas sobre su sepultura por el tiempo de dos años. Instituyó por sus herederos a sus tres hijos Matheo Carretero, Fran.co Carretero y Theresa Carretero, y después de varias mandas a algunos de estos y nietos, nombró por su albacea y testamentario a su hijo Matheo Carretero y para que conste lo firmo yo el párroco de esta Yglesia. Liz.do D.n Fran.co Gonzalez Ramos."
       },
       "observations": [
-        "Juan de Matos, vecino de Peleas de Arriba, declara el 1 de agosto de 1751 para el Catastro de Ensenada, como su curador, los bienes de «Engracia Galán, menor», con la edad «de 13 años» añadida entre líneas; el índice del libro la llama Engracia Pérez. Al morir en 1749, su padre, Fernando Galán, había dado poder para testar a un Juan Matos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7DT-M"
+        "Juan de Matos, vecino de Peleas de Arriba, declara el 1 de agosto de 1751 para el Catastro de Ensenada, como su curador, los bienes de «Engracia Galán, menor», con la edad «de 13 años» añadida entre líneas; el índice del libro la llama Engracia Pérez. Al morir en 1749, su padre, Fernando Galán, había dado poder para testar a un Juan Matos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7DT-M",
+        "La partida de entierro nombra herederos a sus tres hijos, Mateo, Francisco y Teresa Carretero, y albacea a Mateo."
       ]
     },
     {
@@ -12279,7 +12296,8 @@
         "transcription": "En diez y nueve de febrero de mil ochocientos treinta y dos yo el infrascrito párroco de este lugar de Peleas de Arriba di sepultura eclesiástica al cadáver de Catalina Matos, viuda de Juan Pérez, natural de Villanueva de Campeán y vecina de este de Peleas, la que murió en el día diez y siete de dho mes de edad de noventa años poco más o menos. [ilegible] no recibió el Viático por no poder y sí el sacramento de la Extrema Unción [ilegible]. Hizo testamento con anticipación en el que dispuso se dijesen [ilegible] dejó cinco hijos que son María, Teresa, Manuel, Isidro y Andrés Pérez y para que conste firmo en dho lugar dho día, mes y año. [ilegible]."
       },
       "observations": [
-        "Por la edad es ella la hija de 9 años, sin nombrar, que su padre, Juan Matos, declara para el Catastro de Ensenada en Villanueva de Campeán el 10 de julio de 1751, junto a sus hermanos Bartolomé (16) y Juan (4) y una hermana de 2 años: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL"
+        "Por la edad es ella la hija de 9 años, sin nombrar, que su padre, Juan Matos, declara para el Catastro de Ensenada en Villanueva de Campeán el 10 de julio de 1751, junto a sus hermanos Bartolomé (16) y Juan (4) y una hermana de 2 años: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-S9TL",
+        "Su partida de entierro (1832) nombra a cinco hijos: María, Teresa, Manuel, Isidro y Andrés Pérez. La de su marido (1790) nombraba a María, Teresa, Isabel, Andrea, Manuel y José: «Andrés» será Andrea, e «Isidro» no figura en la de 1790."
       ]
     },
     {
@@ -12327,7 +12345,8 @@
         "transcription": "En la Yglesia Parroquial del lugar de Peleas de Arriba en [ilegible] de setiembre de mil y ochocientos fue sepultado el cadáver de Fran.co Bragado viudo de Ángela Macías y vecino del dicho lugar en donde falleció en el día próximo antecedente habiendo recibido los santos sacramentos de Penitencia y Eucharistía [ilegible]. Otorgó testamento por el que ordenaba se enterrase su cadáver en esta dicha parroquial [ilegible]; dejó por sus herederos a sus hijos Pedro, Josefa, Manuel, Rosa, Balthasar, Ysabel y Ángela [ilegible] y para que conste firmé yo el infrascrito Teniente cura de la referida parroquial. Fr. Anselmo Díaz."
       },
       "observations": [
-        "El Catastro de Ensenada recoge su declaración del 9 de agosto de 1751 como vecino de Peleas de Arriba y labrador: dice tener 32 años y vivir con su mujer, Ángela Macías, de 23, sin hijos, y con un criado de labranza, Felipe Hernández, de 20. Firma a su ruego un testigo, Francisco Bailón: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7HV-G"
+        "El Catastro de Ensenada recoge su declaración del 9 de agosto de 1751 como vecino de Peleas de Arriba y labrador: dice tener 32 años y vivir con su mujer, Ángela Macías, de 23, sin hijos, y con un criado de labranza, Felipe Hernández, de 20. Firma a su ruego un testigo, Francisco Bailón: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXY-T7HV-G",
+        "La partida de entierro lo llama viudo de Ángela Macías y nombra herederos a sus hijos Pedro, Josefa, Manuel, Rosa, Baltasar, Isabel y Ángela."
       ],
       "occupations": [
         {
@@ -12512,6 +12531,7 @@
       "mother": "ines-marques",
       "burial": {
         "date": "1789-01-06",
+        "place": "Morales del Vino",
         "transcription": "En seis de henero del año del S.or de mil setecientos ochenta y nueve, se dio sepultura en esta Yglesia de grada abajo al cuerpo de Cathalina Cabrero muger de Balthasar Brioso. Murió de dolor de costado a los sesenta y ocho años de su edad habiendo recibido los S.tos Sacram.tos de confesión, comunión y extrema unción; [ilegible] testamento ante Alonso de Luelmo fiel de fechos y escribano de millones de este Pueblo dexando el cargo del funeral a su marido que cumplió exactam.te de que certifico y firmo. D.n Manuel de Luelmo."
       },
       "observations": [
@@ -12534,6 +12554,7 @@
       },
       "baptism": {
         "date": "1727-10-25",
+        "place": "Morales del Vino",
         "transcription": "Catalina Cabrero.\n\nEn veinte y cinco días del mes de otubre de mill setecientos y veinte y siete, yo Dn Diº Phe de la Torre cura propio de este lugar de Morales baptizé solemnemente y puse los santos óleos a una niña que se llamó Catalina, hixa lex.ma y de lex.mo matrimonio de Manuel Cabrero y de Catalina Marques, la qual dha niña nació el día primero de dho mes. Fueron sus padrinos Antonio Cabrero y Catalina Cabrero, a quienes avisé el parentesco espiritual y demás obligaciones y lo firmé. Dn Diº Phe de la Torre."
       },
       "marriages": [
@@ -12652,7 +12673,7 @@
       ],
       "birth": {
         "place": "Venialbo",
-        "note": "Nació antes de 1718."
+        "note": "Nació antes de 1718; hubo de ser mucho antes, porque su hijo Bernardo casó en 1704."
       },
       "death": {
         "place": "Venialbo",
@@ -12662,7 +12683,7 @@
         {
           "spouse": "antonia-alonso",
           "place": "Venialbo",
-          "note": "Matrimonio anterior a 1757."
+          "note": "Matrimonio anterior a 1757; hubo de ser muy anterior, porque su hijo Bernardo casó en 1704."
         }
       ]
     },
@@ -12677,12 +12698,12 @@
         {
           "spouse": "pedro-calvo",
           "place": "Venialbo",
-          "note": "Matrimonio anterior a 1757."
+          "note": "Matrimonio anterior a 1757; hubo de ser muy anterior, porque su hijo Bernardo casó en 1704."
         }
       ],
       "birth": {
         "place": "Venialbo",
-        "note": "Nació antes de 1718."
+        "note": "Nació antes de 1718; hubo de ser mucho antes, porque su hijo Bernardo casó en 1704."
       },
       "death": {
         "place": "Venialbo",
@@ -13132,6 +13153,10 @@
         "Nieto"
       ],
       "marriages": [
+        {
+          "spouse": "manuel-de-almancaya-marido-de-margarita-de-luelmo",
+          "note": "Primer matrimonio, anterior a 1695; no constan fecha ni lugar."
+        },
         {
           "spouse": "francisco-zamora",
           "date": "1695-11-20",
@@ -15345,7 +15370,10 @@
         "date": "1729-04-26",
         "place": "Gáname",
         "transcription": "En el Lug.r de Ganame a los veinte y seis días del mes de Abril de mil setecientos y veinte y nueve años, yo Fran.co Baquero cura propio del enterré en su Ygl.a arriba a Manuela de las Infantas vez.a del y muger de Domingo Fierro, aviendo Recivido los S.tos Sacram.tos con ella Extrema Unción. Declaró ante mí el Cura, Pedro Pascual y Alonso Isidro y otros, que dexaba a la voluntad del dho su marido el que hiziese bien por su alma lo que fuese su voluntad, y el dho su marido dixo se le hiziese en esta Ygl.a el funeral acostumbrado y que le mandaría dezir cinquenta misas rezadas y ofrendaría su sepultura dos años seg.n costumbre. Dexó por sus herederos y hijos legítimos y del matrimonio con el dho a Joseph, María, Ángela, [Michela?], Domingo y Theresa Fierro, y p.a que conste lo firmé. Fran.co Baquero."
-      }
+      },
+      "observations": [
+        "La partida de entierro nombra herederos a sus hijos legítimos «y del matrimonio con el dho», Domingo Fierro: José, María, Ángela, Micaela (de lectura dudosa), Domingo y Teresa Fierro."
+      ]
     },
     {
       "id": "jose-blanco",
@@ -15703,7 +15731,10 @@
         "date": "1721-11-15",
         "place": "Gáname",
         "transcription": "En el Lug.r de Ganame a quinze días del mes de Noviembre de mil setecientos y veinte i un años yo Fran.co Baquero cura propio del enterré en su Yg.la parroquial de medio abajo a Emerenciana Diego vecina del, viuda de Blas Gonzalo, vecino que fue del, aviendo recibido los S.tos Sacram.tos con el de la Extrema unción. Avía hecho su testam.to ante Santiago Vega y testigos vecinos de este en uno de Sep.e de mil setecientos y quinze, en que tomó por su alma veinte ducados de que saliese el funeral, y una misa cantada a nra S.ra del Raio, otra cantada al S.to Xpto, otra rezada a nra S.ra del Rosario, y otra a S.n Antonio, dos R.s a S.ta Bárbara y dos a S.ta Cruz, y mandó veinte R.s a las ánimas, una misa rezada a S.n Miguel [ilegible]. [ilegible] Dejó por sus herederos a sus hijos legítimos y del matrimonio con el dho Manuel, Miguel, Catharina, Juan, [ilegible] y María Gonzalo, y por testamentarios a Roque Diego y [ilegible], vecinos de este lug.r [ilegible], y para que conste lo firmé. Fran.co Baquero."
-      }
+      },
+      "observations": [
+        "La partida de entierro nombra herederos a sus hijos legítimos «y del matrimonio con el dho», Blas Gonzalo: Manuel, Miguel, Catalina, Juan, otro cuyo nombre no se lee y María Gonzalo."
+      ]
     },
     {
       "id": "juan-barrocal",
@@ -16950,6 +16981,7 @@
       "father": "juan-marques-nieto",
       "burial": {
         "date": "1750-10-30",
+        "place": "Morales del Vino",
         "transcription": "En treinta días del mes de octubre de mil setecientos y cinquenta años se enterró en esta Yglesia Manuel Marques, marido y conjunta persona de Josepha Casaseca. Murió el día veinte y nueve de dicho mes de un accidente cólico. Recibió el Santo Sacramento de la penitencia y el de la extremaunción. Dio poder para hacer su testamento a Dn Alonso Marques, canónigo de Zamora, Dn Joseph Marques, cura de Villaseco, y a su muger Josepha Casaseca. Hízosele entierro, honras y cabo de año y novenario [ilegible] y otras mandas que sus testamentarios hicieron. Dejó doce hijos y para que conste lo firmé. Dn Anttº Cabrera."
       },
       "baptism": {
@@ -17009,6 +17041,7 @@
       },
       "burial": {
         "date": "1753-01-21",
+        "place": "Morales del Vino",
         "transcription": "En veinte y uno de enero de mil setecientos y cinquenta y tres años se enterró en esta Yglesia Josepha Casaseca viuda de Manuel Marques Esteban. Murió de su muerte natural no pudo recibir más sacramento que el de la extremaunción. Dio poder para hacer su testamento a sus hijos Dn Joseph Marques, Dn Fran.co y Alonso Marques para que gastasen lo que les pareciere por su alma. Se le hizo entierro honras cabo de año y novenario. Dejó diez hijos Alonso, Fran.co, Ant.o, Diego, Agustín, Manuel, María, Alfonsa, Josepha y Fran.ca y para que conste lo firmé. Dn Ant.o Cabrera."
       },
       "observations": [
@@ -17059,6 +17092,7 @@
       },
       "burial": {
         "date": "1749-08-14",
+        "place": "Morales del Vino",
         "transcription": "En catorze de Agosto de mil setecientos y quarenta y nueve años se enterró en esta Yglesia Manuel Cabrero Luelmo marido y conjunta persona de Cathalina Marques. Murió el día treze de dicho mes de su muerte natural. Recivió todos los Stos Sacramentos de penitencia, eucharistía y extremaunción. Dio poder para hacer su testamento a D.n Alonso Marques, D.n Antt.o [ilegible], D.n Juan Cabrero y su muger Cathalina Marques para que gastasen y distribuyesen por su Alma a su arbitrio. Dejó ocho hijos y para que conste lo firmé. D.n Antt.o Cabrera."
       }
     },
@@ -17319,7 +17353,8 @@
       },
       "observations": [
         "El libro de asientos de seglares del Catastro de Ensenada de Moraleja del Vino (octubre de 1751) la anota como labradora: dieciséis tierras y diez viñas, casa en la plaza, una bodega con nueve cubas, un lagar, una panera, bueyes y vacas, una mula, dos burros y veintidós cerdos: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LPWR",
-        "En el mismo libro declara también, «como curadora de Josefa Ramos menor», las cinco tierras de su hija: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LGK8"
+        "En el mismo libro declara también, «como curadora de Josefa Ramos menor», las cinco tierras de su hija: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-LGK8",
+        "La partida de entierro nombra herederos a sus hijos don Luis, Bernardo, Feliciano y Josefa Ramos, y testamentarios a su hijo Bernardo Ramos y a sus yernos Luis Morales y Luis Delgado."
       ],
       "occupations": [
         {
@@ -19005,7 +19040,10 @@
         "date": "1682-11-08",
         "place": "Villadepera",
         "transcription": "Chatalina.\n\nEn ocho de nobiembre de dicho año, yo D. Feliz Camino, Arcipreste y cura de Villadepera y sus anejos, bauticé una niña, hixa lexítima de Domingo Jorxe el mozo y de Ana Sanctos, su muger; llamose Chatalina; fue su padrino Domingo Puertos el mozo, vecino deste lugar, y lo firmé; y madrina María Marcos, vecina deste lugar. D. Feliz Camino."
-      }
+      },
+      "observations": [
+        "La partida de entierro nombra herederos a los hijos que «hubo del dho su marido Manuel Martín»: José, María, Manuel, Teresa y Ana."
+      ]
     },
     {
       "id": "esteban-carretero",
@@ -20197,6 +20235,7 @@
       ],
       "burial": {
         "date": "1712-04-25",
+        "place": "Casaseca de las Chanas",
         "transcription": "El día veinticinco de Abril deste pres.te año de mill setecientos y doze se enterró en esta Yglª en la tercera sepultura del lado de la Epístola de la primera fila como entramos de la Capilla mayor, Domingo Gaitán, marido que fue de Theresa Delgado Vºs que fueron deste lugar. Hizo testamento ante [ilegible] Vº deste lugar y en él mandó se le hiziesen los tres oficios de entierro, honrras y cabo de año con asistencia de dos sacerdotes [ilegible]. [ilegible] Dejó por sus herederos a Luis y [ilegible] y sus nietos [ilegible] y por testamentarios al dicho Luis Gaitán y [ilegible] y lo firmé. Manuel Basilio Barba Santos."
       },
       "baptism": {
@@ -20665,10 +20704,12 @@
       ],
       "burial": {
         "date": "1708-05-12",
+        "place": "Casaseca de las Chanas",
         "transcription": "El día onze de Mayo deste pres.te año de mill sete.os y ocho murió Antº Moreno Vº deste lugar. Recivió todos los Santos Sacram.tos, hizo testamento ante [ilegible] Vº deste lugar y se enterró el día doce dho mes en la sepultura del medio entre las dos pilas del agua bendita desta Yglª. Mandó se le hiciesen los tres oficios de entierro, honrras y cabo de año con la cera que se acostumbra y se le ofrendase año y día con la ofrenda de pan y vino y que se le digan las tres misas de indulgencia y la limosna acostumbrada a las obras pías, y que se digan por su intención catorce misas rezadas. Nombró por testamentarios a Andrés Moreno su hijo y a Jerónimo Hernández y por herederos a Gregoria, Eugenia, Andrés y Manuel Moreno sus hijos y lo firmé [ilegible]."
       },
       "observations": [
-        "El margen de su partida de fallecimiento lo llama marido de María Zamora, con quien casó después de enviudar de Catalina Morales."
+        "El margen de su partida de fallecimiento lo llama marido de María Zamora, con quien casó después de enviudar de Catalina Morales.",
+        "La partida de fallecimiento nombra herederos a sus hijos Gregoria, Eugenia, Andrés y Manuel Moreno, y testamentarios a su hijo Andrés y a Jerónimo Hernández."
       ],
       "baptism": {
         "date": "1642-02-15",
@@ -21105,8 +21146,12 @@
       },
       "burial": {
         "date": "1710-01-15",
+        "place": "Casaseca de las Chanas",
         "transcription": "El día catorze de Enero deste pres.te año de mill setecientos y diez murió Domingo Maíllo Vº deste lugar y marido que fue de Ana Elvira de Herrera, recibió todos los Sanctos Sacramentos y el día quinze de dho mes se enterró en esta Yglª. Hizo testam.to ante Andrés Moreno Vº deste lugar mandó se le hiziesen los tres oficios de entierro honrras y cabo de año y se le ofrendase año y día; dejó por sus herederos a sus hijos [ilegible] María Antª y Theresa Maíllo y por testamentarios a [ilegible] y lo firmé. Manuel Basilio Barba Santos."
-      }
+      },
+      "observations": [
+        "La partida de fallecimiento lo llama marido que fue de Ana Elvira de Herrera y nombra herederos a sus hijos; de la lista se leen «María Antª y Theresa Maíllo»."
+      ]
     },
     {
       "id": "ana-elvira-de-herrera",
@@ -21469,6 +21514,7 @@
       "mother": "catalina-jurado",
       "burial": {
         "date": "1714-02-06",
+        "place": "Casaseca de las Chanas",
         "transcription": "El día seis de Febrero deste presente año de mil setecientos y catorce se enterró en esta Ygla Cathalina Delgado muger que fue de Martín García, V.os que fueron deste lugar. Recibió los santos Sacram.tos, hizo testam.to ante Pedro Calabaza Vº deste lugar y en él mandó se la hiciesen los tres oficios de entierro honras y cabo de año y el primer oficio con diáconos, y en todos ardiesen quatro achas y se pusiese una ochaba de trigo de ofrenda y cera menuda a la costumbre, mandó se la ofrendase año y día con vela blanca y que la enterrasen con el hábito de S.n Fran.co y que la dijesen las tres misas de indulgencia y la bula de difuntos, y mandó la dijesen veinticinco misas rezadas en el convento de S.n Fran.co de Zamora y otras cantadas en el de nra S.ra del [ilegible]. Dejó por herederos a sus hijos [ilegible] y Luis García, y nombró por sus testamentarios a [ilegible] su marido Martín García y al [ilegible] su hijo y lo firmé. Manuel Basilio Barba Santos."
       },
       "baptism": {
@@ -21618,7 +21664,10 @@
         "date": "1667-10-26",
         "place": "Casaseca de las Chanas",
         "transcription": "Emerenciana Martín Asensio.\n\nEn veinte i seis días del mes de octubre de mil seiscientos y sesenta y siete años bapticé y puse los santos óleos a Emerenciana, hixa lexítima de Alonso Martín y de Bárbola Asencio; fueron sus padrinos el Ldo Pedro Pérez y Luisa García, muger de Miguel Esteban; testigos el Ldo Manuel Rodríguez Moreno, [ilegible], Miguel Esteban, Juan Moreno, sacristán, y otros muchos, todos vecinos y estantes en este lugar, [ilegible], y en fe dello lo firmé de mi nombre dicho día, mes y año. Dr Pedro de la Cuesta, el Cura."
-      }
+      },
+      "observations": [
+        "La partida de entierro de su marido (1726) nombra a los hijos de ambos: María, Francisco, Catalina y Manuel Martínez."
+      ]
     },
     {
       "id": "alonso-martin-padre-de-emerenciana-martin-asensio",
@@ -21889,6 +21938,7 @@
       "mother": "isabel-martin-madre-de-isabel-delgado-martin",
       "burial": {
         "date": "1729-10-23",
+        "place": "Casaseca de las Chanas",
         "transcription": "En veinte y tres de octubre año de mill setecientos y veinte y nuebe años se enterró en esta yglesia Isabel Delgado, mujer de Phelipe Moreno. Recibió los santos sacramentos. Hizo su testamento ante Andrés Moreno en ausencia del escribano en nuebe de julio de este presente año en el qual mandó se hagan los tres oficios de entierro, honras y cabo de año con sus vigilias y que a ellos se ponga la cera necesaria y [ilegible] y que sea enterrado su cuerpo con el hábito de N.º P.e San Francisco; que se ofrende su sepultura durante el año de su fallecimiento con dos libras de pan y su cerilla y la ofrenda de [ilegible]. [ilegible] por su alma [ilegible]. Se diga una misa a San Antonio de Padua [ilegible]. Por testamentarios a Phelipe Moreno su marido y a Bernardo Moreno su hijo y por herederos [ilegible] María Moreno su hija y [ilegible] Manuel González su nieto; para que conste lo firmo en dicho día mes y año. Andrés Sánchez."
       },
       "baptism": {
@@ -22032,6 +22082,7 @@
       "mother": "ana-palacios",
       "burial": {
         "date": "1729-11",
+        "place": "Casaseca de las Chanas",
         "transcription": "En [ilegible] de Noviembre año de mil setecientos y veinte y nueve aviendo recibido los santos sacramentos se enterró en esta Yglesia Francisca Franco muger que fue de Agustín Valladolid difunto. Hizo testamento ante Atilano Alonso Vº deste lugar en el qual mandó [ilegible] enterrarse en esta Yglesia y con el hábito de [ilegible] que a su entierro y oficios ardiesen quatro achas y la cera menuda necesaria y que a ellos asistiese el cura de lugar [ilegible] y que se le tome Bulla de difuntos [ilegible]. [ilegible] y para que conste lo firmo en dicho día mes y año. Andrés Sánchez."
       },
       "observations": [
@@ -22089,6 +22140,7 @@
       "mother": "catalina-alonso",
       "burial": {
         "date": "1714-05-07",
+        "place": "Casaseca de las Chanas",
         "transcription": "El día siete de Maio deste pres.te año de mil sete.s y catorce se enterró en esta Ygl.ª en su sepultura dotada que es la quarta sepultura comenzando desde el lado del evangelio de la fila arrimada al presbiterio Fran.co Carvajal marido q.e fue de Josefa Delgado, Vºs q.e fueron deste lugar. Hizo testam.to ante Andrés Moreno Vº deste lugar y mandó se le hiciesen los tres oficios de entierro, honrras y cabo de año con asistencia de dos sacerdotes y una fanega de trigo en cada oficio de ofrenda, y ardiesen quatro achas y la cera menuda la que se acostumbra, item un novenario cantado con vigilias y se ofrendase su sepultura año y día a la costumbre [ilegible]. [ilegible] en el monasterio de Valparaiso, y las tres misas de indulgencia, y la bula de difuntos, y nombró por sus testamentarios a sus yernos [ilegible] y a Jeronimo [ilegible], y por sus herederos a sus hijos Inés, Cathª, Paula, Fran.ca y Fran.co Carbajal y lo firmé. Manuel Basilio Barba Santos."
       },
       "baptism": {
@@ -23836,7 +23888,10 @@
       ],
       "birth": {
         "place": "Fadón"
-      }
+      },
+      "observations": [
+        "La partida de bautismo de su nieta Ana Delgado (Fadón, 04-04-1751) la da por difunta, vecina que fue de Fadón y natural de Gáname."
+      ]
     },
     {
       "id": "agustin-prieto",
@@ -24107,8 +24162,12 @@
       },
       "burial": {
         "date": "1741-05-29",
+        "place": "Morales del Vino",
         "transcription": "En veinte y nueve de Mayo de mil setecientos y quarenta y un años se enterró en esta Yglesia Luisa Portales viuda de Juan Marqués. Murió de su muerte natural, recibió todos los santos sacramentos de penitencia, eucaristía y extremaunción. Hizo testamento ante Gerónimo Gutiérrez escribano del número de Zamora en veinte y nueve de octubre del año de mil setecientos y quarenta. Tomó por su alma mil y quinientos rs vellón. Hizosele entierro, honras y cabo de año y novenario cantado con asistencia [ilegible]. Dejó diferentes mandas y misas [ilegible] como constan de testamento. Fueron sus testamentarios Dn Alonso Marqués su hijo, canónigo de la Santa Iglesia Cathedral de la ciudad de Zamora, y su nieto Dn Joseph Marqués cura de Villaseco y para que conste lo firmé. Dn Anttº Cabrera.\n\nDejó la dicha un aniversario de dos misas rezadas q se han de decir la una el día de S.n Juan de Navidad y la otra el día de S.n Ildefonso de enero con su responso en su sepultura, sobre una viña al camino de [ilegible] ... [ilegible] ... las dos misas han de [ilegible] ... [ilegible] ... y para que conste lo firmé. Dn Anttº Cabrera."
-      }
+      },
+      "observations": [
+        "La partida de entierro nombra testamentarios a su hijo don Alonso Marqués, canónigo de la catedral de Zamora, y a «su nieto Dn Joseph Marqués cura de Villaseco». En 1750, Manuel Marqués Esteban, hijo de Juan Marqués Nieto, dio poder para testar a don Alonso Marqués, canónigo de Zamora, y a don José Marqués, cura de Villaseco: es un indicio de que el Juan Marqués marido de Luisa Portales sea Juan Marqués Nieto, viudo de María Esteban. La identificación queda pendiente."
+      ]
     },
     {
       "id": "luis-delgado-padre-de-pedro-delgado",
@@ -28235,6 +28294,7 @@
       "mother": "maria-nieto",
       "burial": {
         "date": "1752-11-26",
+        "place": "Morales del Vino",
         "transcription": "En veinte y seis de Noviembre de mil setecientos y cinquenta y dos años se enterró en esta Yglesia Luis Martín, marido y conjunta persona que fue de Inés Brioso. Murió de su muerte [ilegible], recibió todos los S.tos Sacramentos, hizo testamento y [ilegible] dijo que se le hiciese el entierro, honras y cabo de año y novenario [ilegible]. Dejó [ilegible] hijos D.n [ilegible] Martín cura de [ilegible], D.n Esteban magistral de Ávila y Alonso [ilegible]. D.n Antº Cabrera."
       },
       "observations": [
@@ -28605,6 +28665,7 @@
       ],
       "burial": {
         "date": "1760-07-01",
+        "place": "Morales del Vino",
         "transcription": "En primero de Julio de mil s.tos y sesenta a.s se enterró en esta Yglesia Manuel Perez marido que fue de Athilana de Luelmo. Murió de su muerte natural. Recivió todos los S.tos Sacramentos de Penitencia, eucharistía y extrema unción. Dio poder para hazer su testamento a su muger. [Hizo?] el entierro, onrras y cabo de año y novenario cantado. Dexó una hija y para q conste lo firmé. Cabrero."
       },
       "baptism": {
@@ -28849,7 +28910,10 @@
         "date": "1731-09-29",
         "place": "Villadepera",
         "transcription": "Manuel Martín.\n\nEn el lugr de Villadepera a veinte y nuebe días del mes de Septe del año de mil setezs y treinta y uno yo el infrascripto Arcipreste y Cura propio del dho lugr enterré en su Ygª Parrochial gradas abajo a Manuel Martín conjunto y marido de Cathª Jorge, el qual aviendo recivido los Stos Sacramtos con el de la extremaunzn, hizo testamto ante Juº Pintado vº del dho lugr y dejó por su ánima nuebe ducados en los que entra entierro y ofrenda. Dejó por hereds a sus hijos Joseph, Andrés, Mª, Cathª y Mª, y por testamentºs a Juº Pintado y a Joseph [ilegible] vºs de este lugr y para que conste lo firmé. Juº Pantoja."
-      }
+      },
+      "observations": [
+        "Su partida de entierro (1731) nombra herederos a «sus hijos Joseph, Andrés, Mª, Cathª y Mª»; la de su mujer (1743), a José, María, Manuel, Teresa y Ana. Andrés y Catalina solo figuran en la primera lista y no se han añadido."
+      ]
     },
     {
       "id": "manuela-de-la-iglesia",
@@ -29221,9 +29285,11 @@
         "Sesma",
         "Crespo"
       ],
+      "father": "alonso-sesma",
       "mother": "isabel-crespo",
       "observations": [
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "La partida de fallecimiento de su madre (Abelón, 22-02-1723) nombra herederos a su marido, Alonso Sesma, y a sus hijos Manuel, Agustín, María e Isabel Sesma."
       ]
     },
     {
@@ -29234,9 +29300,11 @@
         "Sesma",
         "Crespo"
       ],
+      "father": "alonso-sesma",
       "mother": "isabel-crespo",
       "observations": [
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "La partida de fallecimiento de su madre (Abelón, 22-02-1723) nombra herederos a su marido, Alonso Sesma, y a sus hijos Manuel, Agustín, María e Isabel Sesma."
       ]
     },
     {
@@ -29247,9 +29315,11 @@
         "Sesma",
         "Crespo"
       ],
+      "father": "alonso-sesma",
       "mother": "isabel-crespo",
       "observations": [
-        "El apellido materno se atribuye por el parentesco familiar."
+        "El apellido materno se atribuye por el parentesco familiar.",
+        "La partida de fallecimiento de su madre (Abelón, 22-02-1723) nombra herederos a su marido, Alonso Sesma, y a sus hijos Manuel, Agustín, María e Isabel Sesma."
       ]
     },
     {
@@ -31356,12 +31426,14 @@
       "observations": [
         "Relación de hermandad recogida en las observaciones de Alonso García Delgado.",
         "Vecino de San Frontis según la partida de fallecimiento de Alonso.",
-        "Los apellidos adicionales se atribuyen por el parentesco familiar."
+        "Los apellidos adicionales se atribuyen por el parentesco familiar.",
+        "La partida de entierro de Catalina Delgado, mujer de Martín García (Casaseca de las Chanas, 06-02-1714), lo nombra entre sus hijos y herederos; la de Martín (02-01-1721), heredero y testamentario con su hermano Alonso."
       ],
       "siblings": [
         "alonso-garcia"
       ],
-      "father": "martin-garcia"
+      "father": "martin-garcia",
+      "mother": "catalina-delgado"
     },
     {
       "id": "teresa-pozo-hermano-de-angela-pozo-madre-de-maria-anton",
@@ -31439,11 +31511,13 @@
       "observations": [
         "Relación de hermandad recogida en las observaciones de José Zurdo Mayordomo.",
         "Vecino de Fadón según la partida de fallecimiento de José.",
-        "Los apellidos adicionales se atribuyen por el parentesco familiar."
+        "Los apellidos adicionales se atribuyen por el parentesco familiar.",
+        "La partida de entierro de su padre, Atilano Zurdo (Gáname, 17-03-1732), lo nombra entre sus hijos legítimos «y de Sebastiana Maiordomo su primera mujer»."
       ],
       "siblings": [
         "jose-zurdo-mayordomo"
       ],
+      "father": "atilano-zurdo",
       "mother": "sebastiana-mayordomo"
     },
     {
@@ -32051,9 +32125,11 @@
         "Martín"
       ],
       "father": "lucas-calvo-alonso",
+      "mother": "felipa-martin-hernandez",
       "observations": [
         "Nombrado entre los hijos de Lucas Calvo Alonso en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Casaseca de las Chanas, 28-01-1832) y de Felipa Martín (17-10-1834) lo nombran entre los hijos que dejó cada uno."
       ]
     },
     {
@@ -32065,9 +32141,11 @@
         "Martín"
       ],
       "father": "lucas-calvo-alonso",
+      "mother": "felipa-martin-hernandez",
       "observations": [
         "Nombrado entre los hijos de Lucas Calvo Alonso en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Casaseca de las Chanas, 28-01-1832) y de Felipa Martín (17-10-1834) lo nombran entre los hijos que dejó cada uno."
       ]
     },
     {
@@ -32079,9 +32157,11 @@
         "Maíllo"
       ],
       "father": "manuel-mendez-de-paz",
+      "mother": "feliciana-maillo-morales",
       "observations": [
         "Nombrado entre los hijos de Manuel Méndez de Paz en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1870) la nombra entre las cuatro hijas que dejó de su matrimonio con Feliciana Maíllo."
       ]
     },
     {
@@ -32093,10 +32173,12 @@
         "Maíllo"
       ],
       "father": "manuel-mendez-de-paz",
+      "mother": "feliciana-maillo-morales",
       "observations": [
         "Nombrado entre los hijos de Manuel Méndez de Paz en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Probablemente es ella la doña Sebastiana Méndez Maíllo que murió en Zamora el 28 de diciembre de 1923, a los ochenta años, y fue enterrada al día siguiente tras un oficio de difuntos en Santa María de la Horta; su esquela en el Heraldo de Zamora nombra a sus hijos Basilisa, Casimiro, Rafaela, Jerónima, Manuela, Romualdo y Brígida Pérez Méndez: https://archive.org/details/HeraldoDeZamora_19231229_09095"
+        "Probablemente es ella la doña Sebastiana Méndez Maíllo que murió en Zamora el 28 de diciembre de 1923, a los ochenta años, y fue enterrada al día siguiente tras un oficio de difuntos en Santa María de la Horta; su esquela en el Heraldo de Zamora nombra a sus hijos Basilisa, Casimiro, Rafaela, Jerónima, Manuela, Romualdo y Brígida Pérez Méndez: https://archive.org/details/HeraldoDeZamora_19231229_09095",
+        "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1870) la nombra entre las cuatro hijas que dejó de su matrimonio con Feliciana Maíllo."
       ]
     },
     {
@@ -32108,9 +32190,11 @@
         "Maíllo"
       ],
       "father": "manuel-mendez-de-paz",
+      "mother": "feliciana-maillo-morales",
       "observations": [
         "Nombrado entre los hijos de Manuel Méndez de Paz en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1870) la nombra entre las cuatro hijas que dejó de su matrimonio con Feliciana Maíllo."
       ]
     },
     {
@@ -32146,9 +32230,11 @@
         "de Paz"
       ],
       "father": "luis-mendez-de-lera",
+      "mother": "josefa-de-paz-perez",
       "observations": [
         "Nombrado entre los hijos de Luis Méndez de Lera en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Josefa de Paz (Casaseca de las Chanas, 18-11-1860), lo nombra entre los seis hijos de su matrimonio con Luis Méndez."
       ]
     },
     {
@@ -32160,9 +32246,11 @@
         "de Paz"
       ],
       "father": "luis-mendez-de-lera",
+      "mother": "josefa-de-paz-perez",
       "observations": [
         "Nombrado entre los hijos de Luis Méndez de Lera en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Josefa de Paz (Casaseca de las Chanas, 18-11-1860), la nombra entre los seis hijos de su matrimonio con Luis Méndez."
       ]
     },
     {
@@ -32174,9 +32262,11 @@
         "de Paz"
       ],
       "father": "luis-mendez-de-lera",
+      "mother": "josefa-de-paz-perez",
       "observations": [
         "Nombrado entre los hijos de Luis Méndez de Lera en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Josefa de Paz (Casaseca de las Chanas, 18-11-1860), la nombra entre los seis hijos de su matrimonio con Luis Méndez."
       ]
     },
     {
@@ -32188,9 +32278,11 @@
         "de Paz"
       ],
       "father": "luis-mendez-de-lera",
+      "mother": "josefa-de-paz-perez",
       "observations": [
         "Nombrado entre los hijos de Luis Méndez de Lera en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Josefa de Paz (Casaseca de las Chanas, 18-11-1860), lo nombra entre los seis hijos de su matrimonio con Luis Méndez."
       ]
     },
     {
@@ -32202,9 +32294,11 @@
         "de Paz"
       ],
       "father": "luis-mendez-de-lera",
+      "mother": "josefa-de-paz-perez",
       "observations": [
         "Nombrado entre los hijos de Luis Méndez de Lera en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Josefa de Paz (Casaseca de las Chanas, 18-11-1860), lo nombra entre los seis hijos de su matrimonio con Luis Méndez."
       ]
     },
     {
@@ -32215,10 +32309,12 @@
         "Maíllo",
         "Morales"
       ],
+      "father": "fernando-maillo-rodriguez",
       "mother": "maria-morales-valladolid",
       "observations": [
         "Nombrado entre los hijos de María Juana Morales Valladolid en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 14-03-1865) lo nombra entre los tres hijos que dejó de su primer matrimonio, con Fernando Maíllo, y la de este (31-05-1821), entre los dos que dejaba entonces."
       ]
     },
     {
@@ -32229,10 +32325,12 @@
         "Maíllo",
         "Morales"
       ],
+      "father": "fernando-maillo-rodriguez",
       "mother": "maria-morales-valladolid",
       "observations": [
         "Nombrado entre los hijos de María Juana Morales Valladolid en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 14-03-1865) la nombra entre los tres hijos que dejó de su primer matrimonio, con Fernando Maíllo; la de este (31-05-1821) solo nombra a Feliciana y a Nicasio."
       ]
     },
     {
@@ -32300,9 +32398,11 @@
         "Alonso"
       ],
       "father": "baltasar-brioso-martin",
+      "mother": "luisa-alonso-delgado",
       "observations": [
         "Nombrado entre los hijos de Baltasar Eusebio Brioso Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su padre (Morales del Vino, 07-04-1875) la nombra entre «sus cinco hijos del primer matrimonio», con Luisa Alonso, y da a los cinco los apellidos Brioso Alonso."
       ]
     },
     {
@@ -32314,9 +32414,11 @@
         "Alonso"
       ],
       "father": "baltasar-brioso-martin",
+      "mother": "luisa-alonso-delgado",
       "observations": [
         "Nombrado entre los hijos de Baltasar Eusebio Brioso Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su padre (Morales del Vino, 07-04-1875) la nombra entre «sus cinco hijos del primer matrimonio», con Luisa Alonso, y da a los cinco los apellidos Brioso Alonso."
       ]
     },
     {
@@ -32328,9 +32430,11 @@
         "Alonso"
       ],
       "father": "baltasar-brioso-martin",
+      "mother": "luisa-alonso-delgado",
       "observations": [
         "Nombrado entre los hijos de Baltasar Eusebio Brioso Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su padre (Morales del Vino, 07-04-1875) lo nombra entre «sus cinco hijos del primer matrimonio», con Luisa Alonso, y da a los cinco los apellidos Brioso Alonso."
       ]
     },
     {
@@ -32342,9 +32446,11 @@
         "Alonso"
       ],
       "father": "baltasar-brioso-martin",
+      "mother": "luisa-alonso-delgado",
       "observations": [
         "Nombrado entre los hijos de Baltasar Eusebio Brioso Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su padre (Morales del Vino, 07-04-1875) lo nombra entre «sus cinco hijos del primer matrimonio», con Luisa Alonso, y da a los cinco los apellidos Brioso Alonso."
       ]
     },
     {
@@ -32403,10 +32509,12 @@
         "Sánchez",
         "Izquierdo"
       ],
+      "father": "manuel-sanchez-duran",
       "mother": "rosa-izquierdo-terron",
       "observations": [
         "Nombrado entre los hijos de Rosa Izquierdo Terrón en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (El Cubo del Vino, 01-12-1832) lo nombra entre los hijos que dejó de su primer marido, a quien llama Francisco Sánchez; fue Manuel Sánchez Durán, que al morir en 1814 dejó tres hijos."
       ]
     },
     {
@@ -32417,10 +32525,12 @@
         "Sánchez",
         "Izquierdo"
       ],
+      "father": "manuel-sanchez-duran",
       "mother": "rosa-izquierdo-terron",
       "observations": [
         "Nombrado entre los hijos de Rosa Izquierdo Terrón en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (El Cubo del Vino, 01-12-1832) la nombra entre los hijos que dejó de su primer marido, a quien llama Francisco Sánchez; fue Manuel Sánchez Durán, que al morir en 1814 dejó tres hijos."
       ]
     },
     {
@@ -32505,10 +32615,12 @@
         "Méndez",
         "de Lera"
       ],
+      "father": "andres-mendez-martin",
       "mother": "maria-de-lera-rodriguez",
       "observations": [
         "Nombrado entre los hijos de María Josefa de Lera Rodríguez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 02-09-1818) la llama viuda de Andrés Méndez y la nombra entre los cuatro hijos que dejó, con el apellido Méndez."
       ]
     },
     {
@@ -32519,10 +32631,12 @@
         "Méndez",
         "de Lera"
       ],
+      "father": "andres-mendez-martin",
       "mother": "maria-de-lera-rodriguez",
       "observations": [
         "Nombrado entre los hijos de María Josefa de Lera Rodríguez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 02-09-1818) la llama viuda de Andrés Méndez y lo nombra entre los cuatro hijos que dejó, con el apellido Méndez."
       ]
     },
     {
@@ -32533,10 +32647,12 @@
         "Méndez",
         "de Lera"
       ],
+      "father": "andres-mendez-martin",
       "mother": "maria-de-lera-rodriguez",
       "observations": [
         "Nombrado entre los hijos de María Josefa de Lera Rodríguez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 02-09-1818) la llama viuda de Andrés Méndez y la nombra entre los cuatro hijos que dejó, con el apellido Méndez."
       ]
     },
     {
@@ -32562,9 +32678,11 @@
         "Fierro"
       ],
       "father": "casimiro-vega-vega",
+      "mother": "agueda-fierro-blanco",
       "observations": [
         "Nombrado entre los hijos de Casimiro Vega Vega en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Gáname, 25-02-1808) y de Águeda Fierro, su viuda (08-01-1818), la nombran entre sus hijos."
       ]
     },
     {
@@ -32576,9 +32694,11 @@
         "Fierro"
       ],
       "father": "casimiro-vega-vega",
+      "mother": "agueda-fierro-blanco",
       "observations": [
         "Nombrado entre los hijos de Casimiro Vega Vega en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Gáname, 25-02-1808) y de Águeda Fierro, su viuda (08-01-1818), la nombran entre sus hijos."
       ]
     },
     {
@@ -32590,9 +32710,11 @@
         "Fierro"
       ],
       "father": "casimiro-vega-vega",
+      "mother": "agueda-fierro-blanco",
       "observations": [
         "Nombrado entre los hijos de Casimiro Vega Vega en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Gáname, 25-02-1808) y de Águeda Fierro, su viuda (08-01-1818), lo nombran entre sus hijos."
       ]
     },
     {
@@ -32604,9 +32726,11 @@
         "Fierro"
       ],
       "father": "casimiro-vega-vega",
+      "mother": "agueda-fierro-blanco",
       "observations": [
         "Nombrado entre los hijos de Casimiro Vega Vega en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Gáname, 25-02-1808) y de Águeda Fierro, su viuda (08-01-1818), lo nombran entre sus hijos."
       ]
     },
     {
@@ -32662,9 +32786,14 @@
         "Antón"
       ],
       "father": "angel-garrote-garrote",
+      "mother": "micaela-anton-figal",
+      "birth": {
+        "note": "Nació hacia mayo de 1770: la partida de entierro de su madre (13-03-1818) le da cuarenta y siete años y diez meses."
+      },
       "observations": [
         "Nombrado entre los hijos de Ángel Garrote Garrote en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Micaela Antón (Abelón, 13-03-1818), lo nombra entre los seis hijos que dejó de Ángel Garrote."
       ]
     },
     {
@@ -32676,9 +32805,14 @@
         "Antón"
       ],
       "father": "angel-garrote-garrote",
+      "mother": "micaela-anton-figal",
+      "birth": {
+        "note": "Nació hacia noviembre de 1773: la partida de entierro de su madre (13-03-1818) le da cuarenta y cuatro años, tres meses y quince días."
+      },
       "observations": [
         "Nombrado entre los hijos de Ángel Garrote Garrote en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Micaela Antón (Abelón, 13-03-1818), lo nombra entre los seis hijos que dejó de Ángel Garrote."
       ]
     },
     {
@@ -32690,9 +32824,14 @@
         "Antón"
       ],
       "father": "angel-garrote-garrote",
+      "mother": "micaela-anton-figal",
+      "birth": {
+        "note": "Nació hacia febrero de 1776: la partida de entierro de su madre (13-03-1818) le da cuarenta y dos años y un mes."
+      },
       "observations": [
         "Nombrado entre los hijos de Ángel Garrote Garrote en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Micaela Antón (Abelón, 13-03-1818), la nombra entre los seis hijos que dejó de Ángel Garrote."
       ]
     },
     {
@@ -32704,9 +32843,14 @@
         "Antón"
       ],
       "father": "angel-garrote-garrote",
+      "mother": "micaela-anton-figal",
+      "birth": {
+        "note": "Nació hacia octubre de 1783: la partida de entierro de su madre (13-03-1818) le da treinta y cuatro años, cuatro meses y dieciséis días."
+      },
       "observations": [
         "Nombrado entre los hijos de Ángel Garrote Garrote en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Micaela Antón (Abelón, 13-03-1818), la nombra entre los seis hijos que dejó de Ángel Garrote."
       ]
     },
     {
@@ -32718,9 +32862,14 @@
         "Antón"
       ],
       "father": "angel-garrote-garrote",
+      "mother": "micaela-anton-figal",
+      "birth": {
+        "note": "Nació hacia abril de 1789: la partida de entierro de su madre (13-03-1818) le da veintiocho años, diez meses y quince días."
+      },
       "observations": [
         "Nombrado entre los hijos de Ángel Garrote Garrote en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Micaela Antón (Abelón, 13-03-1818), la nombra entre los seis hijos que dejó de Ángel Garrote."
       ]
     },
     {
@@ -32823,9 +32972,11 @@
         "Delgado"
       ],
       "father": "bernardo-alonso-cabrero",
+      "mother": "isabel-delgado-ramos",
       "observations": [
         "Nombrado entre los hijos de Bernardo Mariano Alonso Cabrero en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Moraleja del Vino, 20-05-1822) y de Isabel Delgado, su mujer (30-09-1818), la nombran entre sus hijos y herederos."
       ]
     },
     {
@@ -32837,9 +32988,11 @@
         "Delgado"
       ],
       "father": "bernardo-alonso-cabrero",
+      "mother": "isabel-delgado-ramos",
       "observations": [
         "Nombrado entre los hijos de Bernardo Mariano Alonso Cabrero en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Moraleja del Vino, 20-05-1822) y de Isabel Delgado, su mujer (30-09-1818), la nombran entre sus hijos y herederos."
       ]
     },
     {
@@ -32865,10 +33018,16 @@
         "Domínguez"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "monica-dominguez-martin",
+      "birth": {
+        "place": "Abelón",
+        "note": "Nació hacia septiembre de 1798: la partida de entierro de su madre (02-05-1811) le da doce años, siete meses y dos días y la llama natural de Abelón."
+      },
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Mónica Domínguez."
+        "Su madre es Mónica Domínguez.",
+        "La partida de entierro de su madre (Abelón, 02-05-1811) la nombra entre los tres hijos que dejó de Alonso de las Heras."
       ]
     },
     {
@@ -32880,10 +33039,16 @@
         "Domínguez"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "monica-dominguez-martin",
+      "birth": {
+        "place": "Abelón",
+        "note": "Nació hacia diciembre de 1801: la partida de entierro de su madre (02-05-1811) le da nueve años, cuatro meses y dos días y la llama natural de Abelón."
+      },
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Mónica Domínguez."
+        "Su madre es Mónica Domínguez.",
+        "La partida de entierro de su madre (Abelón, 02-05-1811) la nombra entre los tres hijos que dejó de Alonso de las Heras."
       ]
     },
     {
@@ -32895,10 +33060,12 @@
         "Domínguez"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "monica-dominguez-martin",
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Mónica Domínguez."
+        "Su madre es Mónica Domínguez.",
+        "La partida de entierro de su padre (Abelón, 03-11-1844) la cuenta entre los cuatro hijos que dejó de Mónica Domínguez y la da por difunta; no figura entre los tres que nombra la de su madre (02-05-1811)."
       ]
     },
     {
@@ -32910,6 +33077,7 @@
         "Velasco"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -32925,6 +33093,7 @@
         "Velasco"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -32940,6 +33109,7 @@
         "Velasco"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -32955,6 +33125,7 @@
         "Velasco"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -32970,6 +33141,7 @@
         "Velasco"
       ],
       "father": "alonso-de-las-heras-pozo",
+      "mother": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -32985,9 +33157,11 @@
         "Lorenzo"
       ],
       "father": "atilano-pascual-villar",
+      "mother": "teresa-lorenzo-de-la-iglesia",
       "observations": [
         "Nombrado entre los hijos de Atilano Pascual Villar en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Abelón, 30-09-1844) lo nombra entre los tres hijos que dejó de Teresa Lorenzo, y la de ella (31-08-1853), entre sus tres herederos."
       ]
     },
     {
@@ -32999,9 +33173,11 @@
         "Lorenzo"
       ],
       "father": "atilano-pascual-villar",
+      "mother": "teresa-lorenzo-de-la-iglesia",
       "observations": [
         "Nombrado entre los hijos de Atilano Pascual Villar en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Abelón, 30-09-1844) lo nombra entre los tres hijos que dejó de Teresa Lorenzo, y la de ella (31-08-1853), entre sus tres herederos."
       ]
     },
     {
@@ -33012,10 +33188,12 @@
         "Rabanal",
         "Martínez"
       ],
+      "father": "bernardo-rabanal-fernandez",
       "mother": "vicenta-martinez-juarez",
       "observations": [
         "Nombrado entre los hijos de Manuela Vicenta Antonia Martínez Juárez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Zamora, 05-07-1833) nombra herederos a sus dos hijos, Pedro y José Rabanal, «havidos del primer marido», que fue Bernardo Rabanal."
       ]
     },
     {
@@ -33098,10 +33276,12 @@
         "Carretero",
         "Pérez"
       ],
+      "father": "francisco-carretero-galan",
       "mother": "maria-perez-matos",
       "observations": [
         "Nombrado entre los hijos de María Pérez Matos en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su madre (Peleas de Arriba, 26-01-1847) y de Francisco Carretero, su marido (19-05-1836), lo nombran entre los cuatro hijos que dejó cada uno."
       ]
     },
     {
@@ -33112,10 +33292,12 @@
         "Carretero",
         "Pérez"
       ],
+      "father": "francisco-carretero-galan",
       "mother": "maria-perez-matos",
       "observations": [
         "Nombrado entre los hijos de María Pérez Matos en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Peleas de Arriba, 26-01-1847) la llama viuda de Francisco Carretero y la nombra entre sus cuatro hijos, con el apellido Carretero. La de Francisco (19-05-1836) nombra en su lugar a un «Andrés»."
       ]
     },
     {
@@ -33126,10 +33308,12 @@
         "Carretero",
         "Pérez"
       ],
+      "father": "francisco-carretero-galan",
       "mother": "maria-perez-matos",
       "observations": [
         "Nombrado entre los hijos de María Pérez Matos en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su madre (Peleas de Arriba, 26-01-1847) y de Francisco Carretero, su marido (19-05-1836), la nombran entre los cuatro hijos que dejó cada uno."
       ]
     },
     {
@@ -33140,10 +33324,12 @@
         "Carretero",
         "Pérez"
       ],
+      "father": "francisco-carretero-galan",
       "mother": "maria-perez-matos",
       "observations": [
         "Nombrado entre los hijos de María Pérez Matos en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Peleas de Arriba, 26-01-1847), que la llama viuda de Francisco Carretero, lo da por difunto y nombra a una hija suya, Manuela; no figura entre los cuatro hijos que nombra la de Francisco (19-05-1836)."
       ]
     },
     {
@@ -33225,9 +33411,11 @@
         "Matos"
       ],
       "father": "juan-perez",
+      "mother": "catalina-matos",
       "observations": [
         "Nombrado entre los hijos de Jerónimo Juan Pérez Hernández en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de su padre (fallecido en Peleas de Arriba el 06-02-1790) y de Catalina Matos, su viuda (enterrada el 19-02-1832), la nombran entre sus hijos."
       ]
     },
     {
@@ -33267,9 +33455,11 @@
         "Matos"
       ],
       "father": "juan-perez",
+      "mother": "catalina-matos",
       "observations": [
         "Nombrado entre los hijos de Jerónimo Juan Pérez Hernández en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de su padre (fallecido en Peleas de Arriba el 06-02-1790) y de Catalina Matos, su viuda (enterrada el 19-02-1832), lo nombran entre sus hijos."
       ]
     },
     {
@@ -33309,9 +33499,11 @@
         "Luelmo"
       ],
       "father": "francisco-zamora",
+      "mother": "margarita-de-luelmo",
       "observations": [
         "Nombrado entre los hijos de Francisco Zamora García en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su madre, Margarita Luelmo (Moraleja del Vino, 31-05-1726), la nombra, con Luisa, entre los hijos de su segundo matrimonio."
       ]
     },
     {
@@ -33378,10 +33570,12 @@
         "Ponce",
         "Chico"
       ],
+      "father": "pedro-ponce",
       "mother": "ana-chico",
       "observations": [
         "Nombrado entre los hijos de Ana Chico en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 09-03-1737) la llama mujer de Pedro Ponce y lo nombra entre sus hijos legítimos y herederos; la de Pedro (26-01-1739) dice que dejaba seis hijos, sin nombrarlos."
       ]
     },
     {
@@ -33392,10 +33586,12 @@
         "Ponce",
         "Chico"
       ],
+      "father": "pedro-ponce",
       "mother": "ana-chico",
       "observations": [
         "Nombrado entre los hijos de Ana Chico en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 09-03-1737) la llama mujer de Pedro Ponce y lo nombra entre sus hijos legítimos y herederos; la de Pedro (26-01-1739) dice que dejaba seis hijos, sin nombrarlos."
       ]
     },
     {
@@ -33406,10 +33602,12 @@
         "Ponce",
         "Chico"
       ],
+      "father": "pedro-ponce",
       "mother": "ana-chico",
       "observations": [
         "Nombrado entre los hijos de Ana Chico en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 09-03-1737) la llama mujer de Pedro Ponce y lo nombra entre sus hijos legítimos y herederos; la de Pedro (26-01-1739) dice que dejaba seis hijos, sin nombrarlos."
       ]
     },
     {
@@ -33420,10 +33618,12 @@
         "Ponce",
         "Chico"
       ],
+      "father": "pedro-ponce",
       "mother": "ana-chico",
       "observations": [
         "Nombrado entre los hijos de Ana Chico en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 09-03-1737) la llama mujer de Pedro Ponce y la nombra entre sus hijos legítimos y herederos; la de Pedro (26-01-1739) dice que dejaba seis hijos, sin nombrarlos."
       ]
     },
     {
@@ -33434,10 +33634,12 @@
         "Ponce",
         "Chico"
       ],
+      "father": "pedro-ponce",
       "mother": "ana-chico",
       "observations": [
         "Nombrado entre los hijos de Ana Chico en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Casaseca de las Chanas, 09-03-1737) la llama mujer de Pedro Ponce y la nombra entre sus hijos legítimos y herederos; la de Pedro (26-01-1739) dice que dejaba seis hijos, sin nombrarlos."
       ]
     },
     {
@@ -33449,6 +33651,7 @@
         "Martín"
       ],
       "father": "juan-rodriguez-perez",
+      "mother": "ursula-martin",
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -33464,6 +33667,7 @@
         "Alonso"
       ],
       "father": "juan-rodriguez-perez",
+      "mother": "teodora-alonso",
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -33479,6 +33683,7 @@
         "Alonso"
       ],
       "father": "juan-rodriguez-perez",
+      "mother": "teodora-alonso",
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -33494,6 +33699,7 @@
         "Alonso"
       ],
       "father": "juan-rodriguez-perez",
+      "mother": "teodora-alonso",
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -33509,6 +33715,7 @@
         "Alonso"
       ],
       "father": "juan-rodriguez-perez",
+      "mother": "teodora-alonso",
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -33524,6 +33731,7 @@
         "Alonso"
       ],
       "father": "juan-rodriguez-perez",
+      "mother": "teodora-alonso",
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
@@ -33553,10 +33761,12 @@
         "Sastre",
         "Esteban"
       ],
+      "father": "jose-sastre",
       "mother": "josefa-esteban",
       "observations": [
         "Nombrado entre los hijos de Josefa Esteban Simón en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Gáname, 27-01-1753) la llama viuda de José Sastre y la nombra, con el apellido Sastre, ofrendadera y heredera."
       ]
     },
     {
@@ -33567,10 +33777,12 @@
         "Sastre",
         "Esteban"
       ],
+      "father": "jose-sastre",
       "mother": "josefa-esteban",
       "observations": [
         "Nombrado entre los hijos de Josefa Esteban Simón en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Gáname, 27-01-1753) la llama viuda de José Sastre y la nombra, con el apellido Sastre, ofrendadera y heredera."
       ]
     },
     {
@@ -33581,10 +33793,12 @@
         "Sastre",
         "Esteban"
       ],
+      "father": "jose-sastre",
       "mother": "josefa-esteban",
       "observations": [
         "Nombrado entre los hijos de Josefa Esteban Simón en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Gáname, 27-01-1753), que la llama viuda de José Sastre, lo nombra heredero con su hermano Domingo y sus hermanas Manuela y Catalina Sastre."
       ]
     },
     {
@@ -33595,10 +33809,12 @@
         "Gonzalo",
         "Gaspar"
       ],
+      "father": "juan-gonzalo",
       "mother": "sebastiana-gaspar",
       "observations": [
         "Nombrado entre los hijos de Sebastiana Gaspar Piorno en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Gáname, 07-01-1735) la nombra heredera, con Águeda, como hija suya «y del matrimonio con el suso dho», Juan Gonzalo."
       ]
     },
     {
@@ -33609,10 +33825,12 @@
         "Brioso",
         "Marqués"
       ],
+      "father": "juan-brioso",
       "mother": "maria-marques-madre-de-baltasar-brioso",
       "observations": [
         "Nombrado entre los hijos de María Marqués Esteban en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Morales del Vino, 06-10-1752) nombra testamentarios a su marido, Juan Brioso, y a sus hijos Alonso y Baltasar Brioso; la de Juan (07-04-1759) dice que dejó dos hijos."
       ]
     },
     {
@@ -33743,9 +33961,11 @@
         "Martín"
       ],
       "father": "juan-martinez",
+      "mother": "emerenciana-martin-madre-de-maria-martinez",
       "observations": [
         "Nombrado entre los hijos de Juan Martínez García en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1726) lo nombra entre «sus hijos y de su dha mugr Merenciana Martín»."
       ]
     },
     {
@@ -33777,9 +33997,11 @@
         "Martín"
       ],
       "father": "juan-martinez",
+      "mother": "emerenciana-martin-madre-de-maria-martinez",
       "observations": [
         "Nombrado entre los hijos de Juan Martínez García en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Casaseca de las Chanas, 08-12-1726) lo nombra entre «sus hijos y de su dha mugr Merenciana Martín»."
       ]
     },
     {
@@ -33790,10 +34012,12 @@
         "Carbajal",
         "Delgado"
       ],
+      "father": "francisco-carbajal",
       "mother": "josefa-delgado",
       "observations": [
         "Nombrado entre los hijos de Josefa Delgado Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de su madre (fallecida en Casaseca de las Chanas el 26-03-1709) y de Francisco Carbajal, su marido (enterrado el 07-05-1714), la nombran entre sus hijos y herederos."
       ]
     },
     {
@@ -33804,10 +34028,12 @@
         "Carbajal",
         "Delgado"
       ],
+      "father": "francisco-carbajal",
       "mother": "josefa-delgado",
       "observations": [
         "Nombrado entre los hijos de Josefa Delgado Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de su madre (fallecida en Casaseca de las Chanas el 26-03-1709) y de Francisco Carbajal, su marido (enterrado el 07-05-1714), la nombran entre sus hijos y herederos."
       ]
     },
     {
@@ -33818,10 +34044,12 @@
         "Carbajal",
         "Delgado"
       ],
+      "father": "francisco-carbajal",
       "mother": "josefa-delgado",
       "observations": [
         "Nombrado entre los hijos de Josefa Delgado Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de su madre (fallecida en Casaseca de las Chanas el 26-03-1709) y de Francisco Carbajal, su marido (enterrado el 07-05-1714), la nombran entre sus hijos y herederos."
       ]
     },
     {
@@ -33832,10 +34060,12 @@
         "Carbajal",
         "Delgado"
       ],
+      "father": "francisco-carbajal",
       "mother": "josefa-delgado",
       "observations": [
         "Nombrado entre los hijos de Josefa Delgado Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de su madre (fallecida en Casaseca de las Chanas el 26-03-1709) y de Francisco Carbajal, su marido (enterrado el 07-05-1714), lo nombran entre sus hijos y herederos."
       ]
     },
     {
@@ -33846,10 +34076,12 @@
         "Carbajal",
         "Delgado"
       ],
+      "father": "francisco-carbajal",
       "mother": "josefa-delgado",
       "observations": [
         "Nombrado entre los hijos de Josefa Delgado Martín en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su madre (Casaseca de las Chanas, 26-03-1709) la llama mujer de Francisco Carbajal y lo nombra entre sus hijos y herederos con ese apellido; no figura entre los que nombra la de Francisco (07-05-1714)."
       ]
     },
     {
@@ -33861,9 +34093,11 @@
         "Salvador"
       ],
       "father": "marcos-vega",
+      "mother": "isabel-salvador",
       "observations": [
         "Nombrado entre los hijos de Marcos Vega en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Isabel Salvador (Gáname, 26-07-1738), lo nombra entre sus hijos legítimos «y del matrimonio con el dho», Marcos Vega."
       ]
     },
     {
@@ -33875,9 +34109,11 @@
         "Salvador"
       ],
       "father": "marcos-vega",
+      "mother": "isabel-salvador",
       "observations": [
         "Nombrado entre los hijos de Marcos Vega en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre, Isabel Salvador (Gáname, 26-07-1738), la nombra entre sus hijos legítimos «y del matrimonio con el dho», Marcos Vega."
       ]
     },
     {
@@ -33903,9 +34139,11 @@
         "Pozo"
       ],
       "father": "miguel-anton",
+      "mother": "angela-pozo-madre-de-maria-anton",
       "observations": [
         "Nombrado entre los hijos de Miguel Antón en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "Las partidas de entierro de su padre (Gáname, 05-10-1729) y de Ángela Pozo (marzo de 1724) lo nombran, con María, entre los hijos legítimos del matrimonio de ambos."
       ]
     },
     {
@@ -33917,9 +34155,11 @@
         "Diego"
       ],
       "father": "matias-zurdo",
+      "mother": "manuela-diego",
       "observations": [
         "Nombrado entre los hijos de Matías Zurdo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 13-10-1720) la nombra entre sus hijos legítimos «y del matrimº con la suso dha», Manuela Diego."
       ]
     },
     {
@@ -33931,9 +34171,11 @@
         "Diego"
       ],
       "father": "matias-zurdo",
+      "mother": "manuela-diego",
       "observations": [
         "Nombrado entre los hijos de Matías Zurdo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 13-10-1720) la nombra entre sus hijos legítimos «y del matrimº con la suso dha», Manuela Diego."
       ]
     },
     {
@@ -33945,9 +34187,11 @@
         "Diego"
       ],
       "father": "matias-zurdo",
+      "mother": "manuela-diego",
       "observations": [
         "Nombrado entre los hijos de Matías Zurdo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 13-10-1720) lo nombra entre sus hijos legítimos «y del matrimº con la suso dha», Manuela Diego."
       ]
     },
     {
@@ -33959,9 +34203,11 @@
         "Diego"
       ],
       "father": "matias-zurdo",
+      "mother": "manuela-diego",
       "observations": [
         "Nombrado entre los hijos de Matías Zurdo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 13-10-1720) la nombra entre sus hijos legítimos «y del matrimº con la suso dha», Manuela Diego."
       ]
     },
     {
@@ -33973,9 +34219,11 @@
         "Diego"
       ],
       "father": "matias-zurdo",
+      "mother": "manuela-diego",
       "observations": [
         "Nombrado entre los hijos de Matías Zurdo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 13-10-1720) la nombra entre sus hijos legítimos «y del matrimº con la suso dha», Manuela Diego."
       ]
     },
     {
@@ -34034,10 +34282,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) lo nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34048,10 +34298,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) la nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34062,10 +34314,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) la nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34076,10 +34330,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) lo nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34090,10 +34346,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) lo nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34104,10 +34362,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) lo nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34118,10 +34378,12 @@
         "Martín",
         "Bartolo"
       ],
+      "father": "anton-martin",
       "mother": "maria-bartolo",
       "observations": [
         "Nombrado entre los hijos de María Bartolo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Villadepera, 18-08-1712) lo nombra entre sus hijos legítimos «y de lexítimo matrimonio de el dho Antonio Martín su marido»."
       ]
     },
     {
@@ -34170,10 +34432,12 @@
         "Martín",
         "Nieto"
       ],
+      "father": "pedro-martin-padre-de-maria-martin-nieto",
       "mother": "maria-nieto",
       "observations": [
         "Nombrado entre los hijos de María Nieto Nieto en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Morales del Vino, 24-03-1726) nombra testamentarios a su marido, Pedro Martín, y a sus hijos Luis, Pedro y don Alonso Martín."
       ]
     },
     {
@@ -34184,10 +34448,12 @@
         "Martín",
         "Nieto"
       ],
+      "father": "pedro-martin-padre-de-maria-martin-nieto",
       "mother": "maria-nieto",
       "observations": [
         "Nombrado entre los hijos de María Nieto Nieto en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su madre (Morales del Vino, 24-03-1726) nombra testamentarios a su marido, Pedro Martín, y a sus hijos Luis, Pedro y don Alonso Martín."
       ]
     },
     {
@@ -34198,10 +34464,12 @@
         "Zurdo",
         "Mayordomo"
       ],
+      "father": "atilano-zurdo",
       "mother": "sebastiana-mayordomo",
       "observations": [
         "Nombrado entre los hijos de Sebastiana Mayordomo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre, Atilano Zurdo (Gáname, 17-03-1732), lo nombra entre sus hijos legítimos «y de Sebastiana Maiordomo su primera mujer»."
       ]
     },
     {
@@ -34212,10 +34480,12 @@
         "Zurdo",
         "Mayordomo"
       ],
+      "father": "atilano-zurdo",
       "mother": "sebastiana-mayordomo",
       "observations": [
         "Nombrado entre los hijos de Sebastiana Mayordomo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre, Atilano Zurdo (Gáname, 17-03-1732), la nombra entre sus hijos legítimos «y de Sebastiana Maiordomo su primera mujer»."
       ]
     },
     {
@@ -34227,9 +34497,11 @@
         "Antón"
       ],
       "father": "juan-vega-rodrigo",
+      "mother": "maria-anton",
       "observations": [
         "Nombrado entre los hijos de Juan Vega Rodrigo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 26-11-1742) lo nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón."
       ]
     },
     {
@@ -34241,9 +34513,11 @@
         "Antón"
       ],
       "father": "juan-vega-rodrigo",
+      "mother": "maria-anton",
       "observations": [
         "Nombrado entre los hijos de Juan Vega Rodrigo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 26-11-1742) lo nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón."
       ]
     },
     {
@@ -34255,9 +34529,11 @@
         "Antón"
       ],
       "father": "juan-vega-rodrigo",
+      "mother": "maria-anton",
       "observations": [
         "Nombrado entre los hijos de Juan Vega Rodrigo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 26-11-1742) lo nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón."
       ]
     },
     {
@@ -34269,9 +34545,11 @@
         "Antón"
       ],
       "father": "juan-vega-rodrigo",
+      "mother": "maria-anton",
       "observations": [
         "Nombrado entre los hijos de Juan Vega Rodrigo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 26-11-1742) la nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón."
       ]
     },
     {
@@ -34283,9 +34561,11 @@
         "Antón"
       ],
       "father": "juan-vega-rodrigo",
+      "mother": "maria-anton",
       "observations": [
         "Nombrado entre los hijos de Juan Vega Rodrigo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 26-11-1742) la nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón."
       ]
     },
     {
@@ -34297,9 +34577,11 @@
         "Antón"
       ],
       "father": "juan-vega-rodrigo",
+      "mother": "maria-anton",
       "observations": [
         "Nombrado entre los hijos de Juan Vega Rodrigo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de entierro de su padre (Gáname, 26-11-1742) la nombra entre sus hijos legítimos «y del matrimonio con la dha», María Antón."
       ]
     },
     {
@@ -34310,10 +34592,12 @@
         "Mayordomo",
         "Gaspar"
       ],
+      "father": "juan-mayordomo",
       "mother": "manuela-gaspar",
       "observations": [
         "Nombrado entre los hijos de Manuela Gaspar en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su madre (Gáname, 15-01-1715) la llama «muger que fue de Juº Maiordomo» y la nombra entre sus hijas y herederas con ese apellido."
       ]
     },
     {
@@ -34324,10 +34608,12 @@
         "Mayordomo",
         "Gaspar"
       ],
+      "father": "juan-mayordomo",
       "mother": "manuela-gaspar",
       "observations": [
         "Nombrado entre los hijos de Manuela Gaspar en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su madre (Gáname, 15-01-1715) la llama «muger que fue de Juº Maiordomo» y la nombra entre sus hijas y herederas con ese apellido."
       ]
     },
     {
@@ -34338,10 +34624,12 @@
         "Mayordomo",
         "Gaspar"
       ],
+      "father": "juan-mayordomo",
       "mother": "manuela-gaspar",
       "observations": [
         "Nombrado entre los hijos de Manuela Gaspar en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
-        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
+        "La partida de fallecimiento de su madre (Gáname, 15-01-1715) la llama «muger que fue de Juº Maiordomo» y la nombra entre sus hijas y herederas con ese apellido."
       ]
     },
     {
@@ -40581,6 +40869,956 @@
       "mother": "jeronima-martin-rodriguez",
       "observations": [
         "La ejecutoria de la Real Chancillería de Valladolid de 14 de noviembre de 1778 lo cuenta entre los tres hijos del segundo matrimonio de Santiago Valladolid con Gerónima Martín (José, Blas y Francisca) y dice que vivía al morir su madre y murió después, todavía en edad pupilar. No constan su nacimiento ni la fecha o el lugar de su muerte: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
+      ]
+    },
+    {
+      "id": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
+      "name": "Lucía Velasco",
+      "givenNames": "Lucía",
+      "surnames": [
+        "Velasco"
+      ],
+      "birth": {
+        "place": "Villadepera"
+      },
+      "observations": [
+        "La partida de entierro de su marido, Alonso de las Heras (Abelón, 03-11-1844), la llama su tercera mujer, natural de Villadepera, y dice que dejó de ella cinco hijos: Juliana, Ramón, José, Gabriel y Atilano."
+      ],
+      "marriages": [
+        {
+          "spouse": "alonso-de-las-heras-pozo",
+          "note": "La partida de entierro de él (03-11-1844) la llama su tercera mujer; no consta la boda."
+        }
+      ]
+    },
+    {
+      "id": "bernardo-martin-marido-de-rosa-izquierdo-terron",
+      "name": "Bernardo Martín",
+      "givenNames": "Bernardo",
+      "surnames": [
+        "Martín"
+      ],
+      "observations": [
+        "La partida de entierro de su mujer, Rosa Izquierdo (El Cubo del Vino, 01-12-1832), lo llama su marido en segundas nupcias y dice que dejó de él dos hijas, Sebastiana y Prudencia."
+      ],
+      "marriages": [
+        {
+          "spouse": "rosa-izquierdo-terron",
+          "note": "La partida de entierro de ella (01-12-1832) lo llama su marido en segundas nupcias; no consta la boda."
+        }
+      ]
+    },
+    {
+      "id": "sebastiana-hijo-de-rosa-izquierdo-terron",
+      "name": "Sebastiana Martín Izquierdo",
+      "givenNames": "Sebastiana",
+      "surnames": [
+        "Martín",
+        "Izquierdo"
+      ],
+      "father": "bernardo-martin-marido-de-rosa-izquierdo-terron",
+      "mother": "rosa-izquierdo-terron",
+      "observations": [
+        "Nombrada, con su hermana Prudencia, entre las hijas que Rosa Izquierdo dejó de su segundo marido, Bernardo Martín, en su partida de entierro (1832).",
+        "Apellidos deducidos por el parentesco familiar; la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "prudencia-hijo-de-rosa-izquierdo-terron",
+      "name": "Prudencia Martín Izquierdo",
+      "givenNames": "Prudencia",
+      "surnames": [
+        "Martín",
+        "Izquierdo"
+      ],
+      "father": "bernardo-martin-marido-de-rosa-izquierdo-terron",
+      "mother": "rosa-izquierdo-terron",
+      "observations": [
+        "Nombrada, con su hermana Sebastiana, entre las hijas que Rosa Izquierdo dejó de su segundo marido, Bernardo Martín, en su partida de entierro (1832).",
+        "Apellidos deducidos por el parentesco familiar; la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "aniceto-sevillano-marido-de-maria-morales-valladolid",
+      "name": "Aniceto Sevillano",
+      "givenNames": "Aniceto",
+      "surnames": [
+        "Sevillano"
+      ],
+      "occupations": [
+        {
+          "name": "Labrador",
+          "date": "1865",
+          "note": "Así consta en la partida de entierro de su mujer."
+        }
+      ],
+      "observations": [
+        "La partida de entierro de su mujer, María Morales (Casaseca de las Chanas, 14-03-1865), la llama casada con él en segundo matrimonio, lo da por vecino de Casaseca y labrador, y dice que dejó de él un hijo casado, Bernardo Sevillano."
+      ],
+      "marriages": [
+        {
+          "spouse": "maria-morales-valladolid",
+          "note": "La partida de entierro de ella (14-03-1865) lo llama su marido en segundo matrimonio; no consta la boda."
+        }
+      ]
+    },
+    {
+      "id": "bernardo-hijo-de-maria-morales-valladolid",
+      "name": "Bernardo Sevillano Morales",
+      "givenNames": "Bernardo",
+      "surnames": [
+        "Sevillano",
+        "Morales"
+      ],
+      "father": "aniceto-sevillano-marido-de-maria-morales-valladolid",
+      "mother": "maria-morales-valladolid",
+      "observations": [
+        "La partida de entierro de su madre, María Morales (1865), lo nombra como el hijo, ya casado, que dejó de su segundo marido, Aniceto Sevillano.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "manuel-de-almancaya-marido-de-margarita-de-luelmo",
+      "name": "Manuel de Almancaya",
+      "givenNames": "Manuel",
+      "surnames": [
+        "de Almancaya"
+      ],
+      "death": {
+        "note": "Había muerto ya en noviembre de 1695, cuando su viuda volvió a casar."
+      },
+      "observations": [
+        "La partida del matrimonio de Margarita Luelmo con Francisco Zamora (Moraleja del Vino, 20-11-1695) la llama viuda de Manuel Almancaya; la de fallecimiento de ella (31-05-1726) nombra a los dos hijos de ese primer matrimonio, Margarita y Luis."
+      ],
+      "marriages": [
+        {
+          "spouse": "margarita-de-luelmo",
+          "note": "Primer matrimonio de ella, anterior a 1695; no consta la boda."
+        }
+      ]
+    },
+    {
+      "id": "margarita-hijo-de-margarita-de-luelmo",
+      "name": "Margarita de Almancaya Luelmo",
+      "givenNames": "Margarita",
+      "surnames": [
+        "de Almancaya",
+        "Luelmo"
+      ],
+      "father": "manuel-de-almancaya-marido-de-margarita-de-luelmo",
+      "mother": "margarita-de-luelmo",
+      "observations": [
+        "La partida de fallecimiento de su madre (Moraleja del Vino, 31-05-1726) la nombra heredera, con su hermano Luis, como hija de su primer matrimonio, y la llama doña Margarita.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "luis-hijo-de-margarita-de-luelmo",
+      "name": "Luis de Almancaya Luelmo",
+      "givenNames": "Luis",
+      "surnames": [
+        "de Almancaya",
+        "Luelmo"
+      ],
+      "father": "manuel-de-almancaya-marido-de-margarita-de-luelmo",
+      "mother": "margarita-de-luelmo",
+      "observations": [
+        "La partida de fallecimiento de su madre (Moraleja del Vino, 31-05-1726) lo nombra heredero, con su hermana Margarita, como hijo de su primer matrimonio.",
+        "La partida de fallecimiento de su padrastro, Francisco Zamora (03-12-1723), lo nombra testamentario y lo llama «Dn Luis de Almancaya familiar del Sto Ofizio, su entenado».",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "teresa-hijo-de-atilano-carretero",
+      "name": "Teresa Carretero Galán",
+      "givenNames": "Teresa",
+      "surnames": [
+        "Carretero",
+        "Galán"
+      ],
+      "father": "atilano-carretero",
+      "mother": "engracia-galan",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Atilano Carretero y de Engracia Galán en las partidas de entierro de ambos (1801 y 1802).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "mateo-hijo-de-atilano-carretero",
+      "name": "Mateo Carretero Galán",
+      "givenNames": "Mateo",
+      "surnames": [
+        "Carretero",
+        "Galán"
+      ],
+      "father": "atilano-carretero",
+      "mother": "engracia-galan",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Atilano Carretero y de Engracia Galán en las partidas de entierro de ambos (1801 y 1802); fue albacea de los dos.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "esteban-hijo-de-luis-martin",
+      "name": "Esteban Martín Brioso",
+      "givenNames": "Esteban",
+      "surnames": [
+        "Martín",
+        "Brioso"
+      ],
+      "father": "luis-martin",
+      "mother": "ines-brioso",
+      "occupations": [
+        {
+          "name": "Canónigo magistral de la catedral de Ávila",
+          "date": "1752"
+        }
+      ],
+      "observations": [
+        "Las partidas de entierro de sus padres, Luis Martín (26-11-1752) e Inés Brioso (15-12-1752), lo nombran entre sus hijos y lo llaman don Esteban, magistral de Ávila.",
+        "Las mismas partidas nombran a otro hijo eclesiástico, cura de Arcenillas, cuyo nombre no se lee.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-bernardo-alonso-cabrero",
+      "name": "María Alonso Delgado",
+      "givenNames": "María",
+      "surnames": [
+        "Alonso",
+        "Delgado"
+      ],
+      "father": "bernardo-alonso-cabrero",
+      "mother": "isabel-delgado-ramos",
+      "observations": [
+        "Las partidas de entierro de sus padres, Isabel Delgado (30-09-1818) y Bernardo Alonso (20-05-1822), la nombran entre sus hijos y herederos y la llaman mujer de Pedro Calvo, vecino de Gema.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-manuela-de-las-infantas",
+      "name": "María Fierro de las Infantas",
+      "givenNames": "María",
+      "surnames": [
+        "Fierro",
+        "de las Infantas"
+      ],
+      "father": "domingo-fierro",
+      "mother": "manuela-de-las-infantas",
+      "observations": [
+        "Nombrada entre los hijos legítimos y herederos de Manuela de las Infantas «y del matrimonio con el dho», Domingo Fierro, en la partida de entierro de ella (1729).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "angela-hijo-de-manuela-de-las-infantas",
+      "name": "Ángela Fierro de las Infantas",
+      "givenNames": "Ángela",
+      "surnames": [
+        "Fierro",
+        "de las Infantas"
+      ],
+      "father": "domingo-fierro",
+      "mother": "manuela-de-las-infantas",
+      "observations": [
+        "Nombrada entre los hijos legítimos y herederos de Manuela de las Infantas «y del matrimonio con el dho», Domingo Fierro, en la partida de entierro de ella (1729).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "micaela-hijo-de-manuela-de-las-infantas",
+      "name": "Micaela Fierro de las Infantas",
+      "givenNames": "Micaela",
+      "surnames": [
+        "Fierro",
+        "de las Infantas"
+      ],
+      "father": "domingo-fierro",
+      "mother": "manuela-de-las-infantas",
+      "observations": [
+        "Nombrada entre los hijos legítimos y herederos de Manuela de las Infantas «y del matrimonio con el dho», Domingo Fierro, en la partida de entierro de ella (1729).",
+        "La lectura de su nombre en la partida es dudosa.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "domingo-hijo-de-manuela-de-las-infantas",
+      "name": "Domingo Fierro de las Infantas",
+      "givenNames": "Domingo",
+      "surnames": [
+        "Fierro",
+        "de las Infantas"
+      ],
+      "father": "domingo-fierro",
+      "mother": "manuela-de-las-infantas",
+      "observations": [
+        "Nombrado entre los hijos legítimos y herederos de Manuela de las Infantas «y del matrimonio con el dho», Domingo Fierro, en la partida de entierro de ella (1729).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "teresa-hijo-de-manuela-de-las-infantas",
+      "name": "Teresa Fierro de las Infantas",
+      "givenNames": "Teresa",
+      "surnames": [
+        "Fierro",
+        "de las Infantas"
+      ],
+      "father": "domingo-fierro",
+      "mother": "manuela-de-las-infantas",
+      "observations": [
+        "Nombrada entre los hijos legítimos y herederos de Manuela de las Infantas «y del matrimonio con el dho», Domingo Fierro, en la partida de entierro de ella (1729).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "manuel-hijo-de-emerenciana-diego",
+      "name": "Manuel Gonzalo Diego",
+      "givenNames": "Manuel",
+      "surnames": [
+        "Gonzalo",
+        "Diego"
+      ],
+      "father": "blas-gonzalo",
+      "mother": "emerenciana-diego",
+      "observations": [
+        "Nombrado entre los hijos legítimos y herederos de Emerenciana Diego «y del matrimonio con el dho», Blas Gonzalo, en la partida de entierro de ella (1721).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "miguel-hijo-de-emerenciana-diego",
+      "name": "Miguel Gonzalo Diego",
+      "givenNames": "Miguel",
+      "surnames": [
+        "Gonzalo",
+        "Diego"
+      ],
+      "father": "blas-gonzalo",
+      "mother": "emerenciana-diego",
+      "observations": [
+        "Nombrado entre los hijos legítimos y herederos de Emerenciana Diego «y del matrimonio con el dho», Blas Gonzalo, en la partida de entierro de ella (1721).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "catalina-hijo-de-emerenciana-diego",
+      "name": "Catalina Gonzalo Diego",
+      "givenNames": "Catalina",
+      "surnames": [
+        "Gonzalo",
+        "Diego"
+      ],
+      "father": "blas-gonzalo",
+      "mother": "emerenciana-diego",
+      "observations": [
+        "Nombrada entre los hijos legítimos y herederos de Emerenciana Diego «y del matrimonio con el dho», Blas Gonzalo, en la partida de entierro de ella (1721).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-emerenciana-diego",
+      "name": "María Gonzalo Diego",
+      "givenNames": "María",
+      "surnames": [
+        "Gonzalo",
+        "Diego"
+      ],
+      "father": "blas-gonzalo",
+      "mother": "emerenciana-diego",
+      "observations": [
+        "Nombrada entre los hijos legítimos y herederos de Emerenciana Diego «y del matrimonio con el dho», Blas Gonzalo, en la partida de entierro de ella (1721).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "jose-hijo-de-catalina-jorge",
+      "name": "José Martín Jorge",
+      "givenNames": "José",
+      "surnames": [
+        "Martín",
+        "Jorge"
+      ],
+      "father": "manuel-martin-padre-de-teresa-martin",
+      "mother": "catalina-jorge",
+      "observations": [
+        "Nombrado entre los hijos que Catalina Jorge «hubo del dho su marido Manuel Martín» en su partida de entierro (1743); figura también entre los herederos de su padre en la partida de entierro de este (1731).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-catalina-jorge",
+      "name": "María Martín Jorge",
+      "givenNames": "María",
+      "surnames": [
+        "Martín",
+        "Jorge"
+      ],
+      "father": "manuel-martin-padre-de-teresa-martin",
+      "mother": "catalina-jorge",
+      "observations": [
+        "Nombrada entre los hijos que Catalina Jorge «hubo del dho su marido Manuel Martín» en su partida de entierro (1743); figura también entre los herederos de su padre en la partida de entierro de este (1731).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "manuel-hijo-de-catalina-jorge",
+      "name": "Manuel Martín Jorge",
+      "givenNames": "Manuel",
+      "surnames": [
+        "Martín",
+        "Jorge"
+      ],
+      "father": "manuel-martin-padre-de-teresa-martin",
+      "mother": "catalina-jorge",
+      "observations": [
+        "Nombrado entre los hijos que Catalina Jorge «hubo del dho su marido Manuel Martín» en su partida de entierro (1743).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "ana-hijo-de-catalina-jorge",
+      "name": "Ana Martín Jorge",
+      "givenNames": "Ana",
+      "surnames": [
+        "Martín",
+        "Jorge"
+      ],
+      "father": "manuel-martin-padre-de-teresa-martin",
+      "mother": "catalina-jorge",
+      "observations": [
+        "Nombrada entre los hijos que Catalina Jorge «hubo del dho su marido Manuel Martín» en su partida de entierro (1743).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-maria-vega",
+      "name": "María Zurdo Vega",
+      "givenNames": "María",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763), que la nombra también, con su hermana Josefa, para alumbrar y ofrendar su sepultura.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "josefa-hijo-de-maria-vega",
+      "name": "Josefa Zurdo Vega",
+      "givenNames": "Josefa",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763), que la nombra también, con su hermana María, para alumbrar y ofrendar su sepultura.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "barbara-hijo-de-maria-vega",
+      "name": "Bárbara Zurdo Vega",
+      "givenNames": "Bárbara",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "teresa-hijo-de-maria-vega",
+      "name": "Teresa Zurdo Vega",
+      "givenNames": "Teresa",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "clara-hijo-de-maria-vega",
+      "name": "Clara Zurdo Vega",
+      "givenNames": "Clara",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "micaela-hijo-de-maria-vega",
+      "name": "Micaela Zurdo Vega",
+      "givenNames": "Micaela",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "atilana-hijo-de-maria-vega",
+      "name": "Atilana Zurdo Vega",
+      "givenNames": "Atilana",
+      "surnames": [
+        "Zurdo",
+        "Vega"
+      ],
+      "father": "jose-zurdo-mayordomo",
+      "mother": "maria-vega",
+      "observations": [
+        "Nombrada entre las hijas y herederas de María Vega, viuda de José Zurdo, en su partida de entierro (1763).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "luis-hijo-de-luisa-montalvo",
+      "name": "Luis Ramos Montalvo",
+      "givenNames": "Luis",
+      "surnames": [
+        "Ramos",
+        "Montalvo"
+      ],
+      "father": "luis-ramos",
+      "mother": "luisa-montalvo",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Luisa Montalvo, mujer que fue de Luis Ramos, en su partida de entierro (1761), que lo llama don Luis Ramos.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "bernardo-hijo-de-luisa-montalvo",
+      "name": "Bernardo Ramos Montalvo",
+      "givenNames": "Bernardo",
+      "surnames": [
+        "Ramos",
+        "Montalvo"
+      ],
+      "father": "luis-ramos",
+      "mother": "luisa-montalvo",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Luisa Montalvo, mujer que fue de Luis Ramos, en su partida de entierro (1761); fue su testamentario.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "feliciano-hijo-de-luisa-montalvo",
+      "name": "Feliciano Ramos Montalvo",
+      "givenNames": "Feliciano",
+      "surnames": [
+        "Ramos",
+        "Montalvo"
+      ],
+      "father": "luis-ramos",
+      "mother": "luisa-montalvo",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Luisa Montalvo, mujer que fue de Luis Ramos, en su partida de entierro (1761).",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-magdalena-rodrigo",
+      "name": "María Vega Rodrigo",
+      "givenNames": "María",
+      "surnames": [
+        "Vega",
+        "Rodrigo"
+      ],
+      "father": "juan-vega-padre-de-juan-vega-rodrigo",
+      "mother": "magdalena-rodrigo",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Magdalena Rodrigo, viuda de Juan Vega, en su partida de fallecimiento (1710), que les da el apellido Vega.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "manuela-hijo-de-magdalena-rodrigo",
+      "name": "Manuela Vega Rodrigo",
+      "givenNames": "Manuela",
+      "surnames": [
+        "Vega",
+        "Rodrigo"
+      ],
+      "father": "juan-vega-padre-de-juan-vega-rodrigo",
+      "mother": "magdalena-rodrigo",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Magdalena Rodrigo, viuda de Juan Vega, en su partida de fallecimiento (1710), que les da el apellido Vega.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "catalina-hijo-de-magdalena-rodrigo",
+      "name": "Catalina Vega Rodrigo",
+      "givenNames": "Catalina",
+      "surnames": [
+        "Vega",
+        "Rodrigo"
+      ],
+      "father": "juan-vega-padre-de-juan-vega-rodrigo",
+      "mother": "magdalena-rodrigo",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Magdalena Rodrigo, viuda de Juan Vega, en su partida de fallecimiento (1710), que les da el apellido Vega.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "vicente-hijo-de-francisco-de-mena-roman",
+      "name": "Vicente de Mena Martín",
+      "givenNames": "Vicente",
+      "surnames": [
+        "de Mena",
+        "Martín"
+      ],
+      "father": "francisco-de-mena-roman",
+      "observations": [
+        "Nombrado entre los hijos de Francisco de Mena Román en su partida de entierro (1831).",
+        "Apellidos deducidos por el parentesco familiar (su padre estaba casado con Francisca Martín); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "andres-hijo-de-francisco-de-mena-roman",
+      "name": "Andrés de Mena Martín",
+      "givenNames": "Andrés",
+      "surnames": [
+        "de Mena",
+        "Martín"
+      ],
+      "father": "francisco-de-mena-roman",
+      "observations": [
+        "Nombrado entre los hijos de Francisco de Mena Román en su partida de entierro (1831).",
+        "Apellidos deducidos por el parentesco familiar (su padre estaba casado con Francisca Martín); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "maria-hijo-de-francisco-de-mena-roman",
+      "name": "María de Mena Martín",
+      "givenNames": "María",
+      "surnames": [
+        "de Mena",
+        "Martín"
+      ],
+      "father": "francisco-de-mena-roman",
+      "observations": [
+        "Nombrada entre los hijos de Francisco de Mena Román en su partida de entierro (1831).",
+        "Apellidos deducidos por el parentesco familiar (su padre estaba casado con Francisca Martín); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "jose-hijo-de-francisco-de-mena-roman",
+      "name": "José de Mena Martín",
+      "givenNames": "José",
+      "surnames": [
+        "de Mena",
+        "Martín"
+      ],
+      "father": "francisco-de-mena-roman",
+      "observations": [
+        "Nombrado entre los hijos de Francisco de Mena Román en su partida de entierro (1831).",
+        "Apellidos deducidos por el parentesco familiar (su padre estaba casado con Francisca Martín); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "alonso-hijo-de-francisco-de-mena-roman",
+      "name": "Alonso de Mena Martín",
+      "givenNames": "Alonso",
+      "surnames": [
+        "de Mena",
+        "Martín"
+      ],
+      "father": "francisco-de-mena-roman",
+      "observations": [
+        "Nombrado entre los hijos de Francisco de Mena Román en su partida de entierro (1831).",
+        "Apellidos deducidos por el parentesco familiar (su padre estaba casado con Francisca Martín); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "josefa-hijo-de-francisco-bragado",
+      "name": "Josefa Bragado Macías",
+      "givenNames": "Josefa",
+      "surnames": [
+        "Bragado",
+        "Macías"
+      ],
+      "father": "francisco-bragado",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+        "Apellidos deducidos por el parentesco familiar (su padre era viudo de Ángela Macías); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "manuel-hijo-de-francisco-bragado",
+      "name": "Manuel Bragado Macías",
+      "givenNames": "Manuel",
+      "surnames": [
+        "Bragado",
+        "Macías"
+      ],
+      "father": "francisco-bragado",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+        "Apellidos deducidos por el parentesco familiar (su padre era viudo de Ángela Macías); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "rosa-hijo-de-francisco-bragado",
+      "name": "Rosa Bragado Macías",
+      "givenNames": "Rosa",
+      "surnames": [
+        "Bragado",
+        "Macías"
+      ],
+      "father": "francisco-bragado",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+        "Apellidos deducidos por el parentesco familiar (su padre era viudo de Ángela Macías); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "baltasar-hijo-de-francisco-bragado",
+      "name": "Baltasar Bragado Macías",
+      "givenNames": "Baltasar",
+      "surnames": [
+        "Bragado",
+        "Macías"
+      ],
+      "father": "francisco-bragado",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+        "Apellidos deducidos por el parentesco familiar (su padre era viudo de Ángela Macías); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "isabel-hijo-de-francisco-bragado",
+      "name": "Isabel Bragado Macías",
+      "givenNames": "Isabel",
+      "surnames": [
+        "Bragado",
+        "Macías"
+      ],
+      "father": "francisco-bragado",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+        "Apellidos deducidos por el parentesco familiar (su padre era viudo de Ángela Macías); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "angela-hijo-de-francisco-bragado",
+      "name": "Ángela Bragado Macías",
+      "givenNames": "Ángela",
+      "surnames": [
+        "Bragado",
+        "Macías"
+      ],
+      "father": "francisco-bragado",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Francisco Bragado en su partida de entierro (1800).",
+        "Apellidos deducidos por el parentesco familiar (su padre era viudo de Ángela Macías); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "santiago-hijo-de-antonia-valladolid-ocampo",
+      "name": "Santiago Morales Valladolid",
+      "givenNames": "Santiago",
+      "surnames": [
+        "Morales",
+        "Valladolid"
+      ],
+      "mother": "antonia-valladolid-ocampo",
+      "observations": [
+        "Nombrado entre los cuatro hijos casados que dejó Antonia Valladolid en su partida de entierro (1824), que nombra además testamentario a Santiago Morales.",
+        "Apellidos deducidos por el parentesco familiar (su madre era viuda de Bernardo Morales); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "anacleto-hijo-de-antonia-valladolid-ocampo",
+      "name": "Anacleto Morales Valladolid",
+      "givenNames": "Anacleto",
+      "surnames": [
+        "Morales",
+        "Valladolid"
+      ],
+      "mother": "antonia-valladolid-ocampo",
+      "observations": [
+        "Nombrado entre los cuatro hijos casados que dejó Antonia Valladolid en su partida de entierro (1824).",
+        "Apellidos deducidos por el parentesco familiar (su madre era viuda de Bernardo Morales); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "juana-hijo-de-antonia-valladolid-ocampo",
+      "name": "Juana Morales Valladolid",
+      "givenNames": "Juana",
+      "surnames": [
+        "Morales",
+        "Valladolid"
+      ],
+      "mother": "antonia-valladolid-ocampo",
+      "observations": [
+        "Nombrada entre los cuatro hijos casados que dejó Antonia Valladolid en su partida de entierro (1824), junto a María: es una hermana distinta de María Juana Morales Valladolid, bautizada en 1791.",
+        "Apellidos deducidos por el parentesco familiar (su madre era viuda de Bernardo Morales); la partida recoge solo el nombre de pila."
+      ]
+    },
+    {
+      "id": "fernando-hijo-de-casilda-hernandez",
+      "name": "Fernando Pérez Hernández",
+      "givenNames": "Fernando",
+      "surnames": [
+        "Pérez",
+        "Hernández"
+      ],
+      "mother": "casilda-hernandez",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Casilda Hernández en su partida de entierro (1780), que le da el apellido Pérez y la llama a ella viuda de Lorenzo Gutiérrez.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "francisca-hijo-de-casilda-hernandez",
+      "name": "Francisca Pérez Hernández",
+      "givenNames": "Francisca",
+      "surnames": [
+        "Pérez",
+        "Hernández"
+      ],
+      "mother": "casilda-hernandez",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Casilda Hernández en su partida de entierro (1780), que le da el apellido Pérez y la llama a ella viuda de Lorenzo Gutiérrez.",
+        "Segundo apellido deducido del de su madre."
+      ]
+    },
+    {
+      "id": "eugenia-hijo-de-antonio-moreno",
+      "name": "Eugenia Moreno",
+      "givenNames": "Eugenia",
+      "surnames": [
+        "Moreno"
+      ],
+      "father": "antonio-moreno",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Antonio Moreno en su partida de fallecimiento (1708).",
+        "Su padre casó dos veces, con Catalina Morales y con María Zamora; la partida no dice de cuál de los dos matrimonios nació, y por eso se conserva solo el primer apellido."
+      ]
+    },
+    {
+      "id": "andres-hijo-de-antonio-moreno",
+      "name": "Andrés Moreno",
+      "givenNames": "Andrés",
+      "surnames": [
+        "Moreno"
+      ],
+      "father": "antonio-moreno",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Antonio Moreno en su partida de fallecimiento (1708); fue su testamentario.",
+        "Su padre casó dos veces, con Catalina Morales y con María Zamora; la partida no dice de cuál de los dos matrimonios nació, y por eso se conserva solo el primer apellido."
+      ]
+    },
+    {
+      "id": "manuel-hijo-de-antonio-moreno",
+      "name": "Manuel Moreno",
+      "givenNames": "Manuel",
+      "surnames": [
+        "Moreno"
+      ],
+      "father": "antonio-moreno",
+      "observations": [
+        "Nombrado entre los hijos y herederos de Antonio Moreno en su partida de fallecimiento (1708).",
+        "Su padre casó dos veces, con Catalina Morales y con María Zamora; la partida no dice de cuál de los dos matrimonios nació, y por eso se conserva solo el primer apellido."
+      ]
+    },
+    {
+      "id": "maria-antonia-hijo-de-domingo-maillo",
+      "name": "María Antonia Maíllo de Herrera",
+      "givenNames": "María Antonia",
+      "surnames": [
+        "Maíllo",
+        "de Herrera"
+      ],
+      "father": "domingo-maillo",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Domingo Maíllo en su partida de fallecimiento (1710), que escribe «María Antª»; parte de la lista es ilegible.",
+        "Segundo apellido deducido del de la mujer de su padre, Ana Elvira de Herrera."
+      ]
+    },
+    {
+      "id": "teresa-hijo-de-domingo-maillo",
+      "name": "Teresa Maíllo de Herrera",
+      "givenNames": "Teresa",
+      "surnames": [
+        "Maíllo",
+        "de Herrera"
+      ],
+      "father": "domingo-maillo",
+      "observations": [
+        "Nombrada entre los hijos y herederos de Domingo Maíllo en su partida de fallecimiento (1710); parte de la lista es ilegible.",
+        "Segundo apellido deducido del de la mujer de su padre, Ana Elvira de Herrera."
+      ]
+    },
+    {
+      "id": "juan-hijo-de-matias-zurdo",
+      "name": "Juan Zurdo",
+      "givenNames": "Juan",
+      "surnames": [
+        "Zurdo"
+      ],
+      "father": "matias-zurdo",
+      "death": {
+        "note": "Había muerto ya cuando se enterró a su padre, el 13 de octubre de 1720."
+      },
+      "observations": [
+        "La partida de entierro de su padre, Matías Zurdo (Gáname, 13-10-1720), nombra heredera a su nieta María Zurdo, «hixa lexma de Juº Zurdo difunto, y de María Ramírez vezª de Fadón».",
+        "La partida no dice si nació del matrimonio de su padre con Manuela Diego; por eso se conserva solo el primer apellido."
+      ]
+    },
+    {
+      "id": "domingo-hijo-de-atilano-zurdo",
+      "name": "Domingo Zurdo",
+      "givenNames": "Domingo",
+      "surnames": [
+        "Zurdo"
+      ],
+      "father": "atilano-zurdo",
+      "observations": [
+        "Nombrado heredero de Atilano Zurdo en su partida de entierro (Gáname, 17-03-1732), que lo llama hijo «de la otra Sebastiana su última mujer»; el apellido de ella no se lee en la partida."
+      ]
+    },
+    {
+      "id": "bernardo-hijo-de-pedro-calvo-perez",
+      "name": "Bernardo Calvo Salvador",
+      "givenNames": "Bernardo",
+      "surnames": [
+        "Calvo",
+        "Salvador"
+      ],
+      "father": "pedro-calvo-perez",
+      "observations": [
+        "La partida de entierro de su padre, Pedro Calvo (Villalazán, 29-01-1789), lo llama «su hijo Bernardo Calvo» y lo nombra testamentario, con don José Boza, dignidad de la catedral de Zamora.",
+        "Fue padrino de bautismo de su sobrino Lucas Calvo Alonso (Casaseca de las Chanas, 18-10-1788); la partida lo llama tío del bautizado y vecino de Casaseca.",
+        "Será el Bernardo, de 12 años, que su padre declara en Villalazán para el Catastro de Ensenada en 1751.",
+        "Segundo apellido deducido del de la mujer de su padre, María Salvador."
       ]
     }
   ]
