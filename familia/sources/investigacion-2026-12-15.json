@@ -8,7 +8,8 @@
     "Las personas nuevas son hermanos y cónyuges nombrados en partidas que el árbol ya transcribía. No se añade ningún progenitor nuevo ni ninguna persona tomada de una fuente en línea.",
     "Continuación en línea. Barrido del texto completo del Internet Archive: 852 consultas de nombre y apellidos (en los dos órdenes) para las 392 personas del árbol con dos apellidos y nacimiento estimado entre 1755 y 1925, y los 146 pares de apellidos de esas personas en cuatro colecciones (Boletín Oficial de Zamora, Heraldo de Zamora, Boletín Oficial de Orense y Boletín Eclesiástico del Obispado de Astorga). Cada hallazgo aplicado se leyó en el texto OCR del número completo, no solo en el extracto del buscador, y después un guion volvió a buscar en ese texto las frases citadas. Las tres excepciones, de libros que el Internet Archive solo deja buscar, llevan en la observación la advertencia «leído solo en los extractos de búsqueda».",
     "Regla de identificación del README: nombre y dos apellidos más pueblo y época, seguro; nombre y un apellido, probable, y entonces la observación empieza por «Probablemente es él» o «Probablemente es ella» y no se fija ningún hecho. Solo se fijaron tres defunciones: la de Tomás Brioso de Mena (febrero de 1941) y dos sin fecha exacta, acotadas por el boletín: Florencio Brioso Alonso, entre diciembre de 1898 y 1902, y Alejo Girón Alonso, antes de diciembre de 1883.",
-    "No se buscó a Arturo ni a sus padres, ni a los parientes que pueden vivir."
+    "No se buscó a Arturo ni a sus padres, ni a los parientes que pueden vivir.",
+    "Generaciones anteriores a 1755. Segundo barrido del texto completo del Internet Archive con el nombre y los apellidos, en los dos órdenes, de las 851 personas del árbol con dos apellidos y nacimiento estimado anterior a 1755 (1.770 consultas), y búsqueda por pueblo, excluidos los periódicos y boletines, para 34 pueblos del árbol. Los tres hallazgos aplicados se leyeron en el texto OCR completo de cada obra y un guion volvió a buscar en él las frases citadas."
   ],
   "summary": {
     "peopleBefore": 1821,
@@ -16,7 +17,7 @@
     "secondParentLinks": 106,
     "newPeople": 63,
     "otherFixes": 39,
-    "peopleWithOnlineFindings": 22
+    "peopleWithOnlineFindings": 25
   },
   "coverage": [
     "Internet Archive, texto completo: 1.436 consultas distintas. De las 852 de persona, 155 dieron resultados; se leyeron los extractos de las 63 personas con alguna coincidencia verosímil. De las 584 de pares de apellidos (146 pares en cuatro colecciones), 256 dieron resultados: Boletín Oficial de Zamora 103, Heraldo de Zamora 89, Boletín Oficial de Orense 45 y Boletín Eclesiástico de Astorga 19.",
@@ -27,7 +28,11 @@
     "Dialnet: accesible; sin resultados nuevos para las personas del árbol.",
     "PARES, la Biblioteca Virtual de Prensa Histórica y la Hemeroteca Digital de la BNE devuelven un error 403 a las peticiones automáticas de esta sesión, y la Biblioteca Digital de Castilla y León corta la conexión. No se ha intentado sortearlo. Dokuklik redirige a www.artxibo.euskadi.eus, que la red de la sesión no permite.",
     "FamilySearch, Geneanet y MyHeritage necesitan la sesión de la familia o una verificación humana; no se han consultado en esta tanda.",
-    "Catálogo del Archivo Municipal de Zamora de M.ª del Carmen Pescador del Hoyo (1948), en el Internet Archive: se buscó en su texto por los pueblos y apellidos del árbol. Morales del Vino no aparece por su nombre; de Casaseca de las Chanas, Tardobispo, Sanzoles, Roales, Villalazán y Argujillo hay sobre todo pleitos de términos de los siglos XIV a XVI."
+    "Catálogo del Archivo Municipal de Zamora de M.ª del Carmen Pescador del Hoyo (1948), en el Internet Archive: se buscó en su texto por los pueblos y apellidos del árbol. Morales del Vino no aparece por su nombre; de Casaseca de las Chanas, Tardobispo, Sanzoles, Roales, Villalazán y Argujillo hay sobre todo pleitos de términos de los siglos XIV a XVI.",
+    "Barrido de las generaciones anteriores a 1755: de las 1.770 consultas de nombre y apellidos, 414 dieron resultados y ninguna falló. Fuera de dos asientos que el árbol ya recogía (Alonso Martín Brioso en el catálogo del Archivo Municipal de Zamora y Esteban Martín Brioso en el del Colegio de España), todo son homónimos: pasajeros a Indias, pleitos y genealogías americanas y autores modernos.",
+    "Búsqueda por pueblo en los libros del Internet Archive, sin periódicos ni boletines: Casaseca de las Chanas, Morales del Vino, Tardobispo, Villardeciervos, Abelón, Gáname, Moraleja del Vino, Peleas de Arriba, Cubo del Vino, Sanzoles, Fadón, Malillos, Fresnadillo, Pereruela, Roales, Arcenillas, Villadepera, Villalazán, Sogo, El Perdigón, Muga de Alba, Villanueva de Campeán, Moral de Sayago, Torregamones, Vegalatrave, Villamor de la Ladre, Villardiegua, Moralina, Torrefrades, Venialbo, Argujillo, Tudera, Piñuel y Cional. De cada pueblo se leyeron solo los cien primeros resultados del buscador, y de ellos los extractos de las obras antiguas y de los catálogos de archivo; los pueblos con más de cien resultados no están agotados.",
+    "Del catálogo oficial de la Exposición Internacional de Londres de 1862 se leyó la lista completa de los 44 expositores de la provincia de Zamora: solo el de Casaseca de las Chanas toca a un apellido y pueblo del árbol.",
+    "Dialnet: del catálogo de colegiales del Colegio Mayor de Oviedo solo está la parte del siglo XVI; la del siglo XVIII, donde figuraría el obispo Luelmo y Pinto, se publicó en una revista de la Universidad de Salamanca cuyo servidor la red de esta sesión no permite. Wikipedia en español no tiene artículo del obispo."
   ],
   "applied": [
     {
@@ -858,6 +863,24 @@
     },
     {
       "part": "en línea",
+      "person": "lorenzo-roncero-herrero",
+      "change": "1 observación con enlace.",
+      "evidence": "Probablemente es él el Lorenzo Roncero que en 1765 acudió al Consejo de Castilla con Juan Roncero «y otros consortes, vecinos del Lugar de Tardobispo» y con las franciscas descalzas del convento de Corpus Christi de Zamora, que les habían arrendado su dehesa de pasto y labor de Campeán, «rayana» al pueblo. El arrendatario saliente, José Rivera, vecino de Pereruela, les había puesto pleito ante la justicia real de Zamora alegando el derecho de tanteo de los vecinos de Sayago; el Consejo pidió informe al alcalde mayor de Zamora el 28 de abril de 1766 y no consta cómo terminó. Lo resume el memorial impreso en 1784 para el expediente de la Ley Agraria (números 31 a 34). Los dos nombres juntos casan con los de los hermanos Lorenzo y Juan, herederos de Manuel Roncero en 1738",
+      "urls": [
+        "https://archive.org/details/memorial-ley-agraria-1784"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "jeronimo-de-luelmo",
+      "change": "1 observación con enlace.",
+      "evidence": "De su misma familia debía de ser Juan de Luelmo y Pinto, obispo de Calahorra y La Calzada, nacido en Morales del Vino el 11 de enero de 1706 y bautizado el 3 de febrero en Santa María de los Ángeles; sus padres fueron Juan de Luelmo y Pérez y Luisa Pinto, según el artículo biográfico de Casimiro de Erro, canónigo magistral de Zamora, que consultó la partida en la década de 1880. Colegial del mayor de Oviedo en Salamanca y canónigo penitenciario de Palencia desde 1741, fue obispo desde 1764 hasta su muerte en abril de 1784; fundó el seminario de su diócesis y, en la iglesia de Morales, la capilla de Nuestra Señora del Rosario, y levantó en el pueblo una casa para su familia. Lleva los dos apellidos que usaron Jerónimo y su hijo José, pero sus padres son otro matrimonio y el parentesco, probable, no consta. El Heraldo de Zamora reimprimió el artículo el 19 de mayo de 1928",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19280519_10371"
+      ]
+    },
+    {
+      "part": "en línea",
       "person": "alonso-martin-brioso",
       "change": "Oficio añadido (procurador del partido de la Tierra del Vino); 2 observaciones con enlace.",
       "evidence": "Había sido procurador del partido de la Tierra del Vino: el 25 de noviembre de 1746 se repartieron en Zamora, entre los pueblos del partido, 2.000 reales «de alcance de Alonso Martín Brioso, Procurador que fué de dicho partido». Lo recoge M.ª del Carmen Pescador del Hoyo en su catálogo del Archivo Municipal de Zamora (1948), legajo XXIV, n.º 38 La Gaceta de Madrid del 15 de febrero de 1805 publica el nombramiento de un don Alonso Martín Marqués Brioso para el corregimiento de letras de la villa de Tordesillas. Lleva los apellidos de los canónigos Luis y Bernardo, de modo que será de esta familia: quizá el Alonso que en 1751 tenía 13 años y vivía en casa de su abuelo Luis Martín Nieto, que en 1805 tendría 67, o un sobrino del mismo nombre; no consta su filiación",
@@ -874,6 +897,15 @@
       "urls": [
         "https://archive.org/details/BoletinOficialZamora_18400114",
         "https://archive.org/details/BoletinOficialZamora_18440518"
+      ]
+    },
+    {
+      "part": "en línea",
+      "person": "juan-hijo-de-manuel-roncero",
+      "change": "1 observación con enlace.",
+      "evidence": "Probablemente es él el Juan Roncero que en 1765, con Lorenzo Roncero «y otros consortes, vecinos del Lugar de Tardobispo», tenía arrendada la dehesa de Campeán, del convento de Corpus Christi de Zamora, y defendió el arriendo ante el Consejo de Castilla frente al arrendatario anterior, vecino de Pereruela. Lo resume el memorial impreso en 1784 para el expediente de la Ley Agraria (números 31 a 34)",
+      "urls": [
+        "https://archive.org/details/memorial-ley-agraria-1784"
       ]
     },
     {
@@ -1071,6 +1103,28 @@
       "urls": [
         "https://archive.org/details/BoletinOficialZamora_18640914"
       ]
+    },
+    {
+      "person": "jeronimo-de-luelmo",
+      "question": "¿Qué parentesco tiene con la familia el obispo Juan de Luelmo y Pinto (Morales del Vino, 1706 – 1784)? Sus padres, Juan de Luelmo y Pérez y Luisa Pinto, no son los de Jerónimo (Juan de Luelmo y María Pinto, difuntos ya en 1714). Tres comprobaciones lo aclararían: el bautismo del 3 de febrero de 1706 en el libro de Morales, que puede nombrar a los abuelos; los padrinos del bautismo de Jerónimo en 1691, hoy leídos «Ju.o de [ilegible] y [ilegible] Pinto su muger», que podrían ser Juan de Luelmo y Luisa Pinto; y la ejecutoria de 1830 sobre el vínculo familiar, que copia el testamento de José Luelmo Pinto (1781) y puede nombrar al obispo o a la casa que levantó en el pueblo para su familia.",
+      "urls": [
+        "https://archive.org/details/HeraldoDeZamora_19280519_10371",
+        "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5800691"
+      ]
+    },
+    {
+      "person": "jeronimo-de-luelmo",
+      "question": "Entre el matrimonio de Juan de Luelmo y María Pinto (2 de febrero de 1664) y el bautismo de Jerónimo (30 de agosto de 1691) pasan veintisiete años y medio. La familia confirmó el enlace; la existencia de un segundo matrimonio Luelmo–Pinto en el pueblo una generación después (los padres del obispo) aconseja comprobar en el libro de bautismos si hay hermanos de Jerónimo entre 1665 y 1690 o si sus padres son otra pareja del mismo nombre.",
+      "urls": []
+    },
+    {
+      "person": "nicanor-calvo-martin",
+      "question": "¿Quién era el Ramón Calvo de Casaseca de las Chanas que envió alubias y garbanzos a la Exposición Internacional de Londres de 1862 y figura en el pueblo como elector en 1860 y como contribuyente en 1877? No es hijo de Lucas Calvo Alonso, cuya partida de entierro nombra a sus cuatro hijos (Diego, Nicanor, Secundino y José); pudo serlo de su hermano Ignacio.",
+      "urls": [
+        "https://archive.org/details/officialcatalogu04lond",
+        "https://archive.org/details/BoletinOficialZamora_18600604",
+        "https://archive.org/details/BoletinOficialZamora_18770915"
+      ]
     }
   ],
   "discarded": [
@@ -1081,7 +1135,10 @@
     "Constantino Brioso Alonso (1883-1896): no figura entre los hijos de Baltasar Brioso Martín y Luisa Alonso.",
     "Manuel Prada Carretero, de Moral (1903 y 1923), y las coincidencias de Antonio Fernández Romero y Antonio Pérez Sánchez fuera de la provincia de Zamora: homónimos.",
     "Los «Martín Brioso» de Uruguay (1952-1953 y 2007) y de la prensa deportiva de 2000.",
-    "El Isidro Bernardo Martín Marqués que imprime en Toledo no tiene relación conocida con Bernardo Martín Marqués Brioso, canónigo de Zamora."
+    "El Isidro Bernardo Martín Marqués que imprime en Toledo no tiene relación conocida con Bernardo Martín Marqués Brioso, canónigo de Zamora.",
+    "Barrido de las generaciones anteriores a 1755: el «Juan Martín Hernández» de un memorial ajustado de 1727 es parte en un pleito de la Real Audiencia de México (Celaya y Yuririapúndaro), no el de la Tierra del Vino; el resto de coincidencias son pasajeros a Indias, genealogías americanas y autores modernos.",
+    "Pobladores zamoranos del Río de la Plata (1778-1783) en la obra de Aníbal Barrios Pintos sobre Minas: Manuel Garrote, de Pereruela, no es de los Garrote de Abelón, y Antonio Saura, vecino de Zamora casado con Teresa Martínez, «oriunda de Manillos», no figura en el árbol.",
+    "Juan Núñez Pérez, natural de Torregamones, casado en Buenos Aires en 1690; Pedro Redondo, de Pereruela, estudiante en una universidad de Estados Unidos en 1857, y Felipa Prieto, natural de Villalazán: sin relación con las familias del árbol en esos pueblos."
   ],
   "leads": [
     {
@@ -1220,6 +1277,46 @@
       "note": "El mismo catálogo del Archivo Municipal de Zamora recoge una cédula del 20 de octubre de 1780 que prohíbe la entrada de ganados en los olivares y viñas del partido de la Tierra del Vino, «sobre lo que se producían constantes querellas»: es el contexto de la prisión de Bernardo Calvo en 1783. El expediente (legajo XXVI, n.º 64, 7 folios) está en el Archivo Histórico Provincial de Zamora.",
       "urls": [
         "https://archive.org/details/documentos-hstoricos-archivo-provincial-de-zamora"
+      ]
+    },
+    {
+      "person": "jeronimo-de-luelmo",
+      "note": "Un «Don Francisco de Luelmo y Pinto» recibió del obispo Jacinto de Arana, por nombramiento del cabildo, una canonjía de la catedral de Zamora con título del 13 de diciembre de 1736 (Real carta ejecutoria del cabildo de Zamora, 1816). Del obispo Juan de Luelmo y Pinto tratan también Casimiro de Erro (Zamora Ilustrada, 16 de noviembre de 1881, según la bibliografía de Fernández Duro) y un estudio de 2021 sobre el cabildo de Palencia, que lo da por nacido en 1706, penitenciario en diciembre de 1741, propuesto para Calahorra en 1764, consagrado en la catedral de Palencia el 21 de abril de 1765 y muerto en 1784 (lo llama, por error, oriundo de Morales de Toro). El Heraldo imprime «17 de abril de 1748» por 1784. El expediente de colegial del Colegio Mayor de Oviedo, en el Archivo de la Universidad de Salamanca, tendrá su genealogía.",
+      "urls": [
+        "https://archive.org/details/BRes111706",
+        "https://archive.org/details/coleccinbibli00fern",
+        "https://archive.org/details/aa.-vv.-a-la-sombra-de-las-catedrales.-cultura-poder-y-guerra-en-la-edad-moderna-2021"
+      ]
+    },
+    {
+      "person": "nicanor-calvo-martin",
+      "note": "«Calvo, R. Casaseca de las Chanas, Zamora — Haricot beans, chick peas» (n.º 388 del catálogo oficial de la Exposición Internacional de Londres de 1862; en otra edición, n.º 266, «Pease, French beans»). Un Ramón Calvo figura en Casaseca de las Chanas en la lista electoral del boletín del 4 de junio de 1860 y entre los contribuyentes del distrito en el del 15 de septiembre de 1877. No está en el árbol.",
+      "urls": [
+        "https://archive.org/details/officialcatalogu04lond",
+        "https://archive.org/details/bub_gb_z7MpAAAAYAAJ",
+        "https://archive.org/details/BoletinOficialZamora_18600604",
+        "https://archive.org/details/BoletinOficialZamora_18770915"
+      ]
+    },
+    {
+      "person": "lorenzo-roncero-herrero",
+      "note": "El pleito de 1765-1766 por la dehesa de Campeán se vio en el Consejo de Castilla y pasó al expediente de la Ley Agraria; el memorial de 1784 cita las piezas por sus folios. La provisión del Consejo es del 21 de junio de 1766 y la recibió el procurador Narciso Francisco Blázquez. Los autos ante la justicia real de Zamora pueden estar en el Archivo Histórico Provincial; es el segundo pleito de pastos de Lorenzo Roncero con vecinos de Pereruela, tras el de 1757.",
+      "urls": [
+        "https://archive.org/details/memorial-ley-agraria-1784"
+      ]
+    },
+    {
+      "person": "nicanor-calvo-martin",
+      "note": "Casaseca de las Chanas, 1588: Juan Francisco Blanco («Brujería y otros oficios populares de la magia», 1992) cita la causa criminal que se siguió ese año «contra unas vecinas de Casaseca de las Chanas» por curar enfermedades de personas y ganados. El libro solo se deja buscar y el extracto no da nombres ni archivo; es contexto del pueblo, anterior a las primeras partidas del árbol.",
+      "urls": [
+        "https://archive.org/details/brujeriayotrosof0000blan"
+      ]
+    },
+    {
+      "person": "andres-perez",
+      "note": "Peleas de Arriba, 1783: Pedro Sánchez, vecino del pueblo, labrador de 50 años, pasó como poblador al Río de la Plata con su mujer, Bernarda Pérez, natural del mismo lugar, de 40, y sus hijos Francisca (20) y Santiago (10); ella murió viuda en Casupá (Uruguay) en 1805. No se ha podido situar a Bernarda entre los Pérez de Peleas de Arriba del árbol.",
+      "urls": [
+        "https://archive.org/details/minas-dos-siglos-de-su-historia-tomo-i-anibal-barrios-pintos"
       ]
     }
   ]
