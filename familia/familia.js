@@ -1,11 +1,12 @@
 import { lifespan } from './lifespan.mjs?v=2';
-import { collectTree, layoutTree, collectSiblings } from './tree-layout.mjs?v=7';
+import { collectTree, layoutTree, collectSiblings } from './tree-layout.mjs?v=8';
 import { splitLinks } from './links.mjs?v=1';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PAGE_SIZE = 40;
+const MISSING_PERSON = 'Esta persona no está en el árbol.';
 const recordCache = new Map();
 let catalog;
 let directoryPromise;
@@ -74,7 +75,7 @@ function dateLabel(value) {
 
 async function readJSON(path) {
   const response = await fetch(new URL(path, import.meta.url), { cache: 'no-cache' });
-  if (!response.ok) throw new Error(`No se pudo cargar ${path} (${response.status}).`);
+  if (!response.ok) throw Object.assign(new Error(`No se pudo cargar ${path} (${response.status}).`), { status: response.status });
   return response.json();
 }
 
@@ -91,6 +92,8 @@ function getPerson(id) {
     return person;
   }).catch(error => {
     recordCache.delete(id);
+    // Not everyone in the family records is published, and old links may name them.
+    if (error.status === 404) error.missingPerson = id;
     throw error;
   });
   recordCache.set(id, request);
@@ -242,6 +245,10 @@ async function renderTree() {
     centerTree();
   } catch (error) {
     if (request !== treeRequest) return;
+    if (error.missingPerson === activeId) {
+      canvas.replaceChildren(missingPersonMessage());
+      return;
+    }
     canvas.replaceChildren(errorMessage('No hemos podido cargar esta rama.', renderTree));
     announce('No se ha podido cargar la rama. Puedes volver a intentarlo.');
   } finally {
@@ -275,6 +282,13 @@ function centerTree() {
 function errorMessage(text, retry) {
   const box = element('div', 'error-state');
   box.append(element('p', '', text), button('Volver a intentar', 'button button-secondary retry-button', retry));
+  return box;
+}
+
+// Trying again cannot help when the address names someone who is not published.
+function missingPersonMessage() {
+  const box = element('div', 'error-state');
+  box.append(element('p', '', MISSING_PERSON), button('Ir al inicio del árbol', 'button button-secondary retry-button', () => navigate(catalog.defaultPerson, { remember: false })));
   return box;
 }
 
@@ -376,8 +390,10 @@ async function renderProfile(id, focus = false) {
       const siblings = element('section', 'profile-section');
       siblings.append(element('h3', '', 'Hermanos y hermanas'));
       siblingList.forEach(sibling => {
-        const label = !sibling.sharedParents.length ? 'Hermano/a'
-          : sibling.sharedParents.length > 1 ? 'Padres en común'
+        // A parent who is not published still counts as a shared one.
+        const shared = sibling.sharedParents.length + (sibling.sharesUnpublishedParent ? 1 : 0);
+        const label = !shared ? 'Hermano/a'
+          : shared > 1 ? 'Padres en común'
           : sibling.sharedParents[0] === person.father ? 'Padre en común' : 'Madre en común';
         siblings.append(relationLink(sibling, label));
       });
@@ -434,6 +450,11 @@ async function renderProfile(id, focus = false) {
     if (focus) heading.focus({ preventScroll: true });
   } catch (error) {
     if (request !== profileRequest) return;
+    if (error.missingPerson === id) {
+      panel.replaceChildren(missingPersonMessage());
+      announce(MISSING_PERSON);
+      return;
+    }
     panel.replaceChildren(errorMessage('No hemos podido cargar esta ficha.', () => renderProfile(id, focus)));
     announce('No se ha podido cargar la ficha. Puedes volver a intentarlo.');
   } finally {

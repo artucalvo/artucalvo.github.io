@@ -2305,7 +2305,7 @@
         },
         {
           "spouse": "francisca-rodriguez-mujer-de-manuel-unzueta",
-          "note": "Segundo matrimonio, con Francisca Rodríguez, madre de sus cinco hijos bautizados en Villardeciervos entre 1806 y 1820; no constan fecha ni lugar."
+          "note": "Segundo matrimonio, con Francisca Rodríguez, con quien tuvo cinco hijos, bautizados en Villardeciervos entre 1806 y 1820; no constan fecha ni lugar."
         }
       ],
       "father": "francisco-antonio-unzueta-ormacho",
@@ -2343,7 +2343,10 @@
       "baptism": {
         "date": "1806-10-25",
         "place": "Villardeciervos"
-      }
+      },
+      "observations": [
+        "Su madre es Francisca Rodríguez; los hijos de Manuela Junquera eran sus medios hermanos."
+      ]
     },
     {
       "id": "dominga-unzueta-rodriguez",
@@ -2358,7 +2361,10 @@
       "baptism": {
         "date": "1810-07-29",
         "place": "Villardeciervos"
-      }
+      },
+      "observations": [
+        "Su madre es Francisca Rodríguez; los hijos de Manuela Junquera eran sus medios hermanos."
+      ]
     },
     {
       "id": "francisca-unzueta-rodriguez",
@@ -2373,7 +2379,10 @@
       "baptism": {
         "date": "1813-02-07",
         "place": "Villardeciervos"
-      }
+      },
+      "observations": [
+        "Su madre es Francisca Rodríguez; los hijos de Manuela Junquera eran sus medios hermanos."
+      ]
     },
     {
       "id": "maria-unzueta-rodriguez",
@@ -2388,7 +2397,10 @@
       "baptism": {
         "date": "1816-10-06",
         "place": "Villardeciervos"
-      }
+      },
+      "observations": [
+        "Su madre es Francisca Rodríguez; los hijos de Manuela Junquera eran sus medios hermanos."
+      ]
     },
     {
       "id": "bartolome-unzueta-rodriguez",
@@ -2403,7 +2415,10 @@
       "baptism": {
         "date": "1820-04-09",
         "place": "Villardeciervos"
-      }
+      },
+      "observations": [
+        "Su madre es Francisca Rodríguez; los hijos de Manuela Junquera eran sus medios hermanos."
+      ]
     },
     {
       "id": "manuel-unzueta-junquera",
@@ -3017,7 +3032,7 @@
       "marriages": [
         {
           "spouse": "julian-garrote-lorenzo",
-          "note": "Primer matrimonio, con Julián Garrote Lorenzo, natural de Luelmo, anterior a 1868, cuando nació su primera hija, Manuela; en 1877, ya viuda, se casó con Enrique Brioso de Mena."
+          "note": "Primer matrimonio, con Julián Garrote Lorenzo, natural de Luelmo, anterior a junio de 1868, cuando nació su primera hija, Manuela; no constan fecha ni lugar. En 1877, ya viuda, se casó con Enrique Brioso de Mena."
         },
         {
           "spouse": "enrique-brioso-mena",
@@ -3243,7 +3258,7 @@
         },
         {
           "spouse": "mariano-hernandez",
-          "note": "Segundas nupcias."
+          "note": "Segundas nupcias, con Mariano Hernández, según la partida de entierro de Felipa (17-10-1834); no constan fecha ni lugar."
         }
       ],
       "death": {
@@ -3815,7 +3830,7 @@
         },
         {
           "spouse": "luciano-crespo",
-          "note": "Segundas nupcias."
+          "note": "Segundas nupcias, con Luciano Crespo, de quien también enviudó, según la partida de entierro de Manuela (11-12-1918); no constan fecha ni lugar."
         }
       ],
       "death": {
@@ -4137,7 +4152,7 @@
         },
         {
           "spouse": "aniceto-sevillano-marido-de-maria-morales-valladolid",
-          "note": "Segundo matrimonio, con Aniceto Sevillano, después de enviudar en 1821, según su partida de entierro; no constan fecha ni lugar."
+          "note": "Segundo matrimonio, después de enviudar en 1821, con Aniceto Sevillano, del que dejó un hijo, Bernardo, según la partida de entierro de María (14-03-1865); no constan fecha ni lugar."
         }
       ],
       "death": {
@@ -4642,7 +4657,7 @@
       "marriages": [
         {
           "spouse": "felix-alonso-roncero",
-          "note": "Primer matrimonio, con Félix Alonso Roncero, natural de Tardobispo, anterior a noviembre de 1823, cuando nacieron sus hijos gemelos, Carlos y José; después se casó con Tomás de Mena."
+          "note": "Primer matrimonio, con Félix Alonso Roncero, natural de Tardobispo, anterior a noviembre de 1823, cuando nacieron sus hijos gemelos, Carlos y José; no constan fecha ni lugar. Después se casó con Tomás de Mena."
         }
       ]
     },
@@ -5453,18 +5468,18 @@
       },
       "marriages": [
         {
+          "spouse": "ines-garcia-mujer-de-manuel-hernandez-gaitan",
+          "date": "1750-04-01",
+          "place": "Casaseca de las Chanas",
+          "note": "Primer matrimonio, con Inés García, viuda. Iglesia de San Juan Bautista.",
+          "transcription": "Manuel Hernández y Ynés García.\n\nEn primero de Abril de mil setezientos y cinquenta yo el infrascripto cura propio de la Iglesia de San Juan Baptista parroquial deste lugar de Casaseca de las Chanas, haviendo precedido en ella en debida forma las tres proclamas, y no resultado notizia de impedimento alguno del Santo matrimonio, asistí al que por palabras de presente celebraron Manuel Hernández mozo soltero hixo legítimo de Francisco Hernández y Theresa Gaytán ia difuntos vecinos que fueron deste lugar y Ynés García, viuda de Manuel Enr[ilegible], siendo testigos Joseph Rodríguez, Basilio García y otros vecinos deste lugar donde para que conste lo firmo dhos día, mes y año. Br. Thomás Ventura de Martas."
+        },
+        {
           "spouse": "ines-martin-carrascal",
           "date": "1775-05-10",
           "note": "Ermita del Cristo de Morales. La partida se asentó en la parroquial de San Juan Bautista de Casaseca de las Chanas. Velados en la misma ceremonia.",
           "place": "Morales del Vino",
           "transcription": "Manuel Hernández y Ynés Martín.\n\nEn diez días de el mes de Maio de el año de mil setecientos setenta y cinco, yo el infraescripto Cura propio de la Parroquial de San Juan Bauptista de este Lugar de Casaseca de las Chanas, haviendo precedido en esta Yglesia las tres canónicas amonestaciones que dispone el Santo Concilio de Trento para el Matrimonio que intentan contraher Manuel Hernández, viudo de Ynés García, vecinos que ella fue y él es natural de este Lugar, y Ynés Martín, moza soltera, hija lexítima de Alonso Martín, natural de éste, y Gerónima Carrascal, natural de Morales de Zamora, y vecinos de este Lugar; y no haviendo resultado impedimento alguno, los desposé y velé en la Hermita de el Santo Christo de Morales, con licencia de el Sr Cura propio de él, por palabras de presente, qe hazen verdadero Matrimonio, siendo testigos Juan Juárez, Fernando Martínez y Manuel Mulas, vecinos de ésta, y para qe conste lo firmo ut supra. Dn Alonso Rodríguez."
-        },
-        {
-          "spouse": "ines-garcia-mujer-de-manuel-hernandez-gaitan",
-          "date": "1750-04-01",
-          "place": "Casaseca de las Chanas",
-          "note": "Iglesia de San Juan Bautista.",
-          "transcription": "Manuel Hernández y Ynés García.\n\nEn primero de Abril de mil setezientos y cinquenta yo el infrascripto cura propio de la Iglesia de San Juan Baptista parroquial deste lugar de Casaseca de las Chanas, haviendo precedido en ella en debida forma las tres proclamas, y no resultado notizia de impedimento alguno del Santo matrimonio, asistí al que por palabras de presente celebraron Manuel Hernández mozo soltero hixo legítimo de Francisco Hernández y Theresa Gaytán ia difuntos vecinos que fueron deste lugar y Ynés García, viuda de Manuel Enr[ilegible], siendo testigos Joseph Rodríguez, Basilio García y otros vecinos deste lugar donde para que conste lo firmo dhos día, mes y año. Br. Thomás Ventura de Martas."
         }
       ],
       "death": {
@@ -7161,7 +7176,7 @@
         },
         {
           "spouse": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
-          "note": "Terceras nupcias, con Lucía Velasco, natural de Villadepera, según su partida de entierro; no constan fecha ni lugar."
+          "note": "Terceras nupcias, con Lucía Velasco, natural de Villadepera, según la partida de entierro de Alonso (03-11-1844); no constan fecha ni lugar."
         }
       ],
       "burial": {
@@ -7532,7 +7547,7 @@
         },
         {
           "spouse": "maria-alonso-mujer-de-fernando-giron",
-          "note": "Segundas nupcias, con María Alonso, después de enviudar en 1806; su partida de entierro (27-03-1832) lo llama marido de ella."
+          "note": "Segundas nupcias, con María Alonso, después de enviudar en 1806: la partida de entierro de Fernando (27-03-1832) lo llama su marido; no consta la boda."
         }
       ],
       "burial": {
@@ -9020,7 +9035,7 @@
         "La partida de entierro dice que hizo testamento el 11 de enero de 1799; dejó por únicas herederas a sus dos hijas, Antonia y Josefa, y nombró testamentarios a su hijo fray Santiago Valladolid, a Pedro Palacios y a Manuel Jambrina, vecino de Pontejos.",
         "El Registro de Ejecutorias de la Real Chancillería de Valladolid guarda la del pleito que siguió, como vecino de Casaseca de las Chanas, con Luis Fernández, vecino de Zamora, sobre la partición de los bienes que dejó Santiago Valladolid (noviembre de 1778): https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006",
         "Figura, con 18 años y como único hijo, en la declaración que su padre, Santiago Valladolid, hizo para el Catastro de Ensenada en Casaseca de las Chanas el 3 de julio de 1751: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGJ-Z9NC-J",
-        "La ejecutoria explica el pleito: su padre había vuelto a casar con Gerónima Martín, y Luis Fernández, marido de su medio hermana Francisca Valladolid Martín, quería reservar para ella lo que el padre heredó de dos hijos de ese matrimonio muertos niños. La Chancillería dio la razón a Francisco el 14 de octubre de 1778 y lo confirmó el 6 de noviembre: todo se partiría por igual: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
+        "La ejecutoria explica el pleito: su padre había vuelto a casar con Gerónima Martín, y Luis Fernández, marido de su media hermana Francisca Valladolid Martín, quería reservar para ella lo que el padre heredó de dos hijos de ese matrimonio muertos niños. La Chancillería dio la razón a Francisco el 14 de octubre de 1778 y lo confirmó el 6 de noviembre: todo se partiría por igual: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
       ]
     },
     {
@@ -13646,7 +13661,7 @@
         },
         {
           "spouse": "teresa-calvo-mujer-de-luis-gaitan",
-          "note": "Con Teresa Calvo, a quien su partida de entierro llama su última mujer; no constan fecha ni lugar."
+          "note": "Con Teresa Calvo, a quien la partida de entierro de Luis (11-02-1729) llama su última mujer; no constan fecha ni lugar."
         }
       ],
       "father": "domingo-gaitan",
@@ -20443,7 +20458,11 @@
       },
       "marriages": [
         {
-          "spouse": "maria-linares-mujer-de-francisco-gonzalez"
+          "spouse": "isabel-vara-madre-de-francisca-gonzalez"
+        },
+        {
+          "spouse": "maria-linares-mujer-de-francisco-gonzalez",
+          "note": "Segundo matrimonio, con María Linares, que murió antes que él, según la partida de entierro de Francisco (26-03-1725); no constan fecha ni lugar."
         }
       ],
       "baptism": {
@@ -20474,7 +20493,12 @@
         "date": "1650-10-26",
         "place": "Casaseca de las Chanas",
         "transcription": "Ysabel.\n\nEn veinte y seis de otubre de cinquenta bauticé a Ysabel Bara, hija de Ysabel Nieta y Antón Bara; fue su padrino el Bachiller Josephe López; testigos Juº Cabrero y Domingo Bueno, sacristán. Moreno, cura."
-      }
+      },
+      "marriages": [
+        {
+          "spouse": "francisco-gonzalez"
+        }
+      ]
     },
     {
       "id": "anton-vara",
@@ -26240,7 +26264,7 @@
         },
         {
           "spouse": "maria-vicente-mujer-de-martin-ortizo",
-          "note": "Segundo matrimonio, con María Vicente, después de enviudar en 1711: la partida de entierro de su hija Teresa (11-06-1714) la llama su mujer; no consta la boda."
+          "note": "Segundo matrimonio, con María Vicente, después de enviudar en 1711: la partida de fallecimiento de su hija Teresa (11-06-1714) la llama su mujer; no consta la boda."
         }
       ],
       "baptism": {
@@ -28526,7 +28550,12 @@
         "place": "Pontejos",
         "note": "La página está rota: el mes y el año se pierden; la fecha es la de los resúmenes familiares, que concuerda con el día que se lee.",
         "transcription": "Juan.\n\nEn ocho días del m[es de] [...] de mil seis cientos [...] Pérez, Capellán de [...] solemnemente y puse los santos [óleos] [...] hijo de Manuel Martín y de Ana María, su muger; fueron sus padrinos Gerónimo Alonso y Ana Esteban, vecinos de Pontejos, a quienes avisé del parentesco spiritual, y lo firmé en dicho día. Juan Pérez."
-      }
+      },
+      "marriages": [
+        {
+          "spouse": "jeronima-martin-rodriguez"
+        }
+      ]
     },
     {
       "id": "jeronima-martin-rodriguez",
@@ -28555,6 +28584,9 @@
         }
       ],
       "marriages": [
+        {
+          "spouse": "juan-martin-bambon"
+        },
         {
           "spouse": "santiago-valladolid",
           "note": "Segundo matrimonio de ambos, después de 1751; no constan fecha ni lugar."
@@ -29216,7 +29248,7 @@
         },
         {
           "spouse": "miguel-gonzalo-marido-de-micaela-hernandez",
-          "note": "Segundo matrimonio, con Miguel Gonzalo, a quien su partida de fallecimiento (09-02-1733) llama su marido; no consta la boda."
+          "note": "Segundo matrimonio, con Miguel Gonzalo, a quien la partida de fallecimiento de Micaela (09-02-1733) llama su marido; no consta la boda."
         }
       ],
       "birth": {
@@ -29844,7 +29876,8 @@
       "father": "luis-gaitan",
       "mother": "teresa-calvo-mujer-de-luis-gaitan",
       "observations": [
-        "Casó en Casaseca de las Chanas hacia 1737 con un hijo de Beatriz Alonso; la partida, de la que solo se ha fotografiado el final, la llama moza soltera, hija de Luis Gaitán, ya difunto, y de Teresa Calvo."
+        "Casó en Casaseca de las Chanas hacia 1737 con un hijo de Beatriz Alonso; la partida, de la que solo se ha podido leer el final, la llama moza soltera, hija de Luis Gaitán, ya difunto, y de Teresa Calvo.",
+        "Su madre es Teresa Calvo; los hijos de Isabel Rodríguez eran sus medios hermanos."
       ]
     },
     {
@@ -29856,7 +29889,10 @@
         "Calvo"
       ],
       "father": "luis-gaitan",
-      "mother": "teresa-calvo-mujer-de-luis-gaitan"
+      "mother": "teresa-calvo-mujer-de-luis-gaitan",
+      "observations": [
+        "Su madre es Teresa Calvo; los hijos de Isabel Rodríguez eran sus medios hermanos."
+      ]
     },
     {
       "id": "francisco-gaitan-calvo",
@@ -29867,7 +29903,10 @@
         "Calvo"
       ],
       "father": "luis-gaitan",
-      "mother": "teresa-calvo-mujer-de-luis-gaitan"
+      "mother": "teresa-calvo-mujer-de-luis-gaitan",
+      "observations": [
+        "Su madre es Teresa Calvo; los hijos de Isabel Rodríguez eran sus medios hermanos."
+      ]
     },
     {
       "id": "manuela-gaspar-hija-de-bernardo",
@@ -29921,7 +29960,8 @@
       ],
       "marriages": [
         {
-          "spouse": "francisco-gonzalez"
+          "spouse": "francisco-gonzalez",
+          "note": "Segundo matrimonio de Francisco González Pérez: la partida de entierro de él (26-03-1725) la llama su segunda mujer, ya difunta; no consta la boda."
         }
       ]
     },
@@ -29977,7 +30017,8 @@
       ],
       "observations": [
         "Era flebotomiano (sangrador) y vecino de Villardeciervos.",
-        "En 1794 demandó, junto con Pedro Pérez Junquera, a su convecino Jorge de Besa Polanco por la conducción de aguas de riego. El pleito llegó a la Real Chancillería de Valladolid, que despachó la ejecutoria en diciembre de 1799 a petición de Pedro Pérez Junquera y de María Junquera, ya viuda de Cristóbal."
+        "En 1794 demandó, junto con Pedro Pérez Junquera, a su convecino Jorge de Besa Polanco por la conducción de aguas de riego. El pleito llegó a la Real Chancillería de Valladolid, que despachó la ejecutoria en diciembre de 1799 a petición de Pedro Pérez Junquera y de María Junquera, ya viuda de Cristóbal.",
+        "Su madre es Isabel Romero; los hijos de Tomasa Bobillo eran sus medios hermanos."
       ],
       "baptism": {
         "date": "1746-06-01",
@@ -33151,7 +33192,7 @@
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medio hermanos."
+        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medios hermanos."
       ]
     },
     {
@@ -33167,7 +33208,7 @@
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medio hermanos."
+        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medios hermanos."
       ]
     },
     {
@@ -33183,7 +33224,7 @@
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medio hermanos."
+        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medios hermanos."
       ]
     },
     {
@@ -33199,7 +33240,7 @@
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medio hermanos."
+        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medios hermanos."
       ]
     },
     {
@@ -33215,7 +33256,7 @@
       "observations": [
         "Nombrado entre los hijos de Alonso de las Heras Pozo en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medio hermanos."
+        "Su madre es Lucía Velasco; los hijos de Mónica Domínguez eran sus medios hermanos."
       ]
     },
     {
@@ -33726,7 +33767,7 @@
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Úrsula Martín; los hijos de Teodora Alonso eran sus medio hermanos."
+        "Su madre es Úrsula Martín; los hijos de Teodora Alonso eran sus medios hermanos."
       ]
     },
     {
@@ -33742,7 +33783,7 @@
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medio hermanos."
+        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medios hermanos."
       ]
     },
     {
@@ -33758,7 +33799,7 @@
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medio hermanos."
+        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medios hermanos."
       ]
     },
     {
@@ -33774,7 +33815,7 @@
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medio hermanos."
+        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medios hermanos."
       ]
     },
     {
@@ -33790,7 +33831,7 @@
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medio hermanos."
+        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medios hermanos."
       ]
     },
     {
@@ -33806,7 +33847,7 @@
       "observations": [
         "Nombrado entre los hijos de Juan Rodríguez Pérez en la observación de su partida; el nombre aquí conservado es el que figura en esa lista.",
         "Apellidos deducidos por el parentesco familiar; la observación original recoge solo el nombre de pila.",
-        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medio hermanos."
+        "Su madre es Teodora Alonso; los hijos de Úrsula Martín eran sus medios hermanos."
       ]
     },
     {
@@ -34773,7 +34814,7 @@
       ],
       "baptism": {
         "place": "Tardobispo",
-        "note": "No se ve la fecha del bautismo: el asiento continúa en una página que no está fotografiada.",
+        "note": "No se ve la fecha del bautismo: el asiento continúa en una página que no se ha podido consultar.",
         "transcription": "Francisca Ronzero\n\nEn el día seis de Julio de mil setezientos y quaren[ta] i uno nació una niña hija lexítima de Lorenzo Ronzero, y de Dorotea hernandez naturales de este Lugar [...]"
       },
       "birth": {
@@ -35076,7 +35117,7 @@
       ],
       "baptism": {
         "place": "Tardobispo",
-        "note": "No se ve la fecha del bautismo: el asiento continúa en una página que no está fotografiada.",
+        "note": "No se ve la fecha del bautismo: el asiento continúa en una página que no se ha podido consultar.",
         "transcription": "Teresa María Ronzero\n\nEn ocho de Diziembre de mil, setezientos, i setenta, i ocho nazió una niña hija lexma de Lorenzo Ronzero, natural deeste Lugar de Tardeobpo, y de Micaela Pérez, nl deeste referido [...]"
       },
       "birth": {
@@ -37587,7 +37628,8 @@
       "mother": "micaela-hernandez-madre-de-teresa-hernandez-hernandez",
       "observations": [
         "Nombrado heredero, con sus hermanos, en la partida de fallecimiento de su madre, Micaela Hernández (Tardobispo, 09-02-1733); era hijo de su segundo marido, Miguel Gonzalo.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Miguel Gonzalo; Teresa Hernández, hija de Domingo Hernández, era su media hermana."
       ]
     },
     {
@@ -37602,7 +37644,8 @@
       "mother": "micaela-hernandez-madre-de-teresa-hernandez-hernandez",
       "observations": [
         "Nombrada heredera, con sus hermanos, en la partida de fallecimiento de su madre, Micaela Hernández (Tardobispo, 09-02-1733); era hija de su segundo marido, Miguel Gonzalo.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Miguel Gonzalo; Teresa Hernández, hija de Domingo Hernández, era su media hermana."
       ]
     },
     {
@@ -37617,7 +37660,8 @@
       "mother": "micaela-hernandez-madre-de-teresa-hernandez-hernandez",
       "observations": [
         "Nombrada heredera, con sus hermanos, en la partida de fallecimiento de su madre, Micaela Hernández (Tardobispo, 09-02-1733); era hija de su segundo marido, Miguel Gonzalo.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Miguel Gonzalo; Teresa Hernández, hija de Domingo Hernández, era su media hermana."
       ]
     },
     {
@@ -37632,7 +37676,8 @@
       "mother": "micaela-hernandez-madre-de-teresa-hernandez-hernandez",
       "observations": [
         "Nombrada heredera, con sus hermanos, en la partida de fallecimiento de su madre, Micaela Hernández (Tardobispo, 09-02-1733); era hija de su segundo marido, Miguel Gonzalo.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Miguel Gonzalo; Teresa Hernández, hija de Domingo Hernández, era su media hermana."
       ]
     },
     {
@@ -37647,7 +37692,8 @@
       "mother": "micaela-hernandez-madre-de-teresa-hernandez-hernandez",
       "observations": [
         "Nombrada heredera, con sus hermanos, en la partida de fallecimiento de su madre, Micaela Hernández (Tardobispo, 09-02-1733); era hija de su segundo marido, Miguel Gonzalo.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Miguel Gonzalo; Teresa Hernández, hija de Domingo Hernández, era su media hermana."
       ]
     },
     {
@@ -37742,12 +37788,12 @@
         "Vicente"
       ],
       "observations": [
-        "La partida de entierro de su hija Teresa (Abelón, 11-06-1714) la llama mujer de Martín Ortizo; fue su segunda mujer, tras Juana Benito, muerta en 1711."
+        "La partida de fallecimiento de su hija Teresa (Abelón, 11-06-1714) la llama mujer de Martín Ortizo; fue su segunda mujer, tras Juana Benito, muerta en 1711."
       ],
       "marriages": [
         {
           "spouse": "martin-ortizo",
-          "note": "La partida de entierro de su hija Teresa (11-06-1714) la llama su mujer; no consta la boda."
+          "note": "La partida de fallecimiento de su hija Teresa (11-06-1714) la llama su mujer; no consta la boda."
         }
       ]
     },
@@ -37762,7 +37808,8 @@
       "father": "martin-ortizo",
       "mother": "maria-vicente-mujer-de-martin-ortizo",
       "observations": [
-        "Apellidos deducidos de los de sus padres; la partida recoge solo el nombre de pila."
+        "Apellidos deducidos de los de sus padres, Martín Ortizo y María Vicente; la partida recoge solo el nombre de pila.",
+        "Su madre es María Vicente; los hijos de Juana Benito eran sus medios hermanos."
       ],
       "death": {
         "date": "1714-06-11",
@@ -38955,7 +39002,7 @@
       "marriages": [
         {
           "spouse": "balbina-perez-sanchez",
-          "note": "Primer matrimonio de Balbina Pérez Sánchez, anterior a 1868, cuando nació su primera hija, Manuela; en 1877 ella se casó, viuda, con Enrique Brioso de Mena."
+          "note": "Primer matrimonio de Balbina Pérez Sánchez, anterior a junio de 1868, cuando nació su primera hija, Manuela; no constan fecha ni lugar. En 1877 ella se casó, viuda, con Enrique Brioso de Mena."
         }
       ],
       "death": {
@@ -38979,7 +39026,7 @@
       "marriages": [
         {
           "spouse": "valeria-santamaria-ramos",
-          "note": "Primer matrimonio de Valeria Santamaría Ramos, anterior a noviembre de 1823, cuando nacieron sus hijos gemelos, Carlos y José; después ella se casó con Tomás de Mena."
+          "note": "Primer matrimonio de Valeria Santamaría Ramos, anterior a noviembre de 1823, cuando nacieron sus hijos gemelos, Carlos y José; no constan fecha ni lugar. Después ella se casó con Tomás de Mena."
         }
       ],
       "death": {
@@ -39414,7 +39461,10 @@
       "birth": {
         "date": "1871-03-03",
         "place": "Tardobispo"
-      }
+      },
+      "observations": [
+        "Su padre es Julián Garrote Lorenzo; los hijos de Enrique Brioso de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "manuela-hijo-de-julian-garrote-lorenzo",
@@ -39434,7 +39484,10 @@
       "birth": {
         "date": "1868-06-18",
         "place": "Tardobispo"
-      }
+      },
+      "observations": [
+        "Su padre es Julián Garrote Lorenzo; los hijos de Enrique Brioso de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "maria-felisa-hijo-de-julian-garrote-lorenzo",
@@ -39454,7 +39507,10 @@
       "birth": {
         "date": "1874-07-29",
         "place": "Tardobispo"
-      }
+      },
+      "observations": [
+        "Su padre es Julián Garrote Lorenzo; los hijos de Enrique Brioso de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "maria-hijo-de-julian-garrote-lorenzo",
@@ -39474,7 +39530,10 @@
       "birth": {
         "date": "1872-11-03",
         "place": "Tardobispo"
-      }
+      },
+      "observations": [
+        "Su padre es Julián Garrote Lorenzo; los hijos de Enrique Brioso de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "antonio-hijo-de-esteban-perez-giron",
@@ -40018,7 +40077,10 @@
       },
       "death": {
         "note": "La partida de bautismo lleva al margen la nota «murió», sin fecha."
-      }
+      },
+      "observations": [
+        "Su padre es Félix Alonso Roncero; los hijos de Tomás de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "carlos-hijo-de-felix-alonso-roncero",
@@ -40044,7 +40106,8 @@
         "note": "La partida de bautismo lleva al margen la nota «murió», sin fecha."
       },
       "observations": [
-        "Gemelo de su hermano José, nacido el mismo día."
+        "Gemelo de su hermano José, nacido el mismo día.",
+        "Su padre es Félix Alonso Roncero; los hijos de Tomás de Mena eran sus medios hermanos."
       ]
     },
     {
@@ -40065,7 +40128,10 @@
       "birth": {
         "date": "1826-11-19",
         "place": "Tardobispo"
-      }
+      },
+      "observations": [
+        "Su padre es Félix Alonso Roncero; los hijos de Tomás de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "jose-hijo-de-felix-alonso-roncero",
@@ -40091,7 +40157,8 @@
         "note": "La partida de bautismo lleva al margen la nota «murió», sin fecha."
       },
       "observations": [
-        "Gemelo de su hermano Carlos, nacido el mismo día."
+        "Gemelo de su hermano Carlos, nacido el mismo día.",
+        "Su padre es Félix Alonso Roncero; los hijos de Tomás de Mena eran sus medios hermanos."
       ]
     },
     {
@@ -40114,7 +40181,8 @@
         "place": "Tardobispo"
       },
       "observations": [
-        "Probablemente el «José Alonso, tío del bautizado», padrino de su sobrino Bernardo Brioso de Mena (Tardobispo, 15-03-1871)."
+        "Probablemente el «José Alonso, tío del bautizado», padrino de su sobrino Bernardo Brioso de Mena (Tardobispo, 15-03-1871).",
+        "Su padre es Félix Alonso Roncero; los hijos de Tomás de Mena eran sus medios hermanos."
       ]
     },
     {
@@ -40136,7 +40204,10 @@
         "date": "1824-12-11",
         "place": "Tardobispo",
         "note": "Por la noche."
-      }
+      },
+      "observations": [
+        "Su padre es Félix Alonso Roncero; los hijos de Tomás de Mena eran sus medios hermanos."
+      ]
     },
     {
       "id": "aquilino-hijo-de-florencio-brioso-alonso",
@@ -40925,7 +40996,7 @@
         }
       ],
       "observations": [
-        "Hija de Santiago Valladolid y de su segunda mujer, Gerónima Martín, y medio hermana de Francisco Valladolid Carbajal, con quien pleiteó su marido, Luis Fernández, por la partición de la herencia paterna. Sus hermanos enteros José y Blas murieron niños: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
+        "Hija de Santiago Valladolid y de su segunda mujer, Gerónima Martín, y media hermana de Francisco Valladolid Carbajal, con quien pleiteó su marido, Luis Fernández, por la partición de la herencia paterna. Sus hermanos enteros José y Blas murieron niños: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5814006"
       ],
       "mother": "jeronima-martin-rodriguez"
     },
@@ -41006,7 +41077,8 @@
       "mother": "rosa-izquierdo-terron",
       "observations": [
         "Nombrada, con su hermana Prudencia, entre las hijas que Rosa Izquierdo dejó de su segundo marido, Bernardo Martín, en su partida de entierro (1832).",
-        "Apellidos deducidos por el parentesco familiar; la partida recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la partida recoge solo el nombre de pila.",
+        "Su padre es Bernardo Martín; los hijos de Manuel Sánchez Durán eran sus medios hermanos."
       ]
     },
     {
@@ -41021,7 +41093,8 @@
       "mother": "rosa-izquierdo-terron",
       "observations": [
         "Nombrada, con su hermana Sebastiana, entre las hijas que Rosa Izquierdo dejó de su segundo marido, Bernardo Martín, en su partida de entierro (1832).",
-        "Apellidos deducidos por el parentesco familiar; la partida recoge solo el nombre de pila."
+        "Apellidos deducidos por el parentesco familiar; la partida recoge solo el nombre de pila.",
+        "Su padre es Bernardo Martín; los hijos de Manuel Sánchez Durán eran sus medios hermanos."
       ]
     },
     {
@@ -41095,7 +41168,8 @@
       "mother": "margarita-de-luelmo",
       "observations": [
         "La partida de fallecimiento de su madre (Moraleja del Vino, 31-05-1726) la nombra heredera, con su hermano Luis, como hija de su primer matrimonio, y la llama doña Margarita.",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Manuel de Almancaya; los hijos de Francisco Zamora eran sus medios hermanos."
       ]
     },
     {
@@ -41111,7 +41185,8 @@
       "observations": [
         "La partida de fallecimiento de su madre (Moraleja del Vino, 31-05-1726) lo nombra heredero, con su hermana Margarita, como hijo de su primer matrimonio.",
         "La partida de fallecimiento de su padrastro, Francisco Zamora (03-12-1723), lo nombra testamentario y lo llama «Dn Luis de Almancaya familiar del Sto Ofizio, su entenado».",
-        "Segundo apellido deducido del de su madre."
+        "Segundo apellido deducido del de su madre.",
+        "Su padre es Manuel de Almancaya; los hijos de Francisco Zamora eran sus medios hermanos."
       ]
     },
     {

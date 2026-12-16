@@ -211,7 +211,13 @@ async function build() {
     if (Array.isArray(person.siblings)) {
       if (new Set(person.siblings).size !== person.siblings.length) fail(`${person.id}.siblings: duplicate reference.`);
       for (const id of person.siblings) {
-        if (people.has(id) && !people.get(id).siblings?.includes(person.id)) fail(`${person.id}.siblings: ${id} must reference this person in return.`);
+        if (!people.has(id)) continue;
+        const sibling = people.get(id);
+        if (!sibling.siblings?.includes(person.id)) fail(`${person.id}.siblings: ${id} must reference this person in return.`);
+        // Siblings decide who is published as a blood relative, so two people
+        // with four different recorded parents cannot be listed as such.
+        const bothParents = [person, sibling].every(item => item.father && item.mother);
+        if (bothParents && person.father !== sibling.father && person.mother !== sibling.mother) fail(`${person.id}.siblings: ${id} shares no parent with this person.`);
       }
     }
   }
@@ -291,9 +297,25 @@ async function build() {
   // shared ancestor alone: the other parent stays in the research records.
   const publishedIds = bloodRelatives;
   const publishedPeople = new Map();
+  // Children of the same two parents stay full siblings when one parent is left
+  // out. Each such co-parent of a published parent gets a number: it tells the
+  // unions apart on the page and names nobody.
+  const unpublishedCoParents = new Map();
+  function unpublishedParentNumber(person) {
+    const parents = [person.father, person.mother].filter(Boolean);
+    const shown = parents.filter(id => publishedIds.has(id));
+    const hidden = parents.filter(id => !publishedIds.has(id));
+    if (shown.length !== 1 || hidden.length !== 1) return undefined;
+    if (!unpublishedCoParents.has(shown[0])) unpublishedCoParents.set(shown[0], new Map());
+    const numbers = unpublishedCoParents.get(shown[0]);
+    if (!numbers.has(hidden[0])) numbers.set(hidden[0], numbers.size + 1);
+    return numbers.get(hidden[0]);
+  }
   for (const person of source.people) {
     if (!publishedIds.has(person.id)) continue;
     const published = { ...person };
+    const unpublishedParent = unpublishedParentNumber(person);
+    if (unpublishedParent) published.unpublishedParent = unpublishedParent;
     for (const relation of ['father', 'mother']) {
       if (person[relation] && !publishedIds.has(person[relation])) delete published[relation];
     }
@@ -364,6 +386,7 @@ async function build() {
         ...relativeSummary(child),
         ...(child.father ? { father: child.father } : {}),
         ...(child.mother ? { mother: child.mother } : {}),
+        ...(child.unpublishedParent ? { unpublishedParent: child.unpublishedParent } : {}),
       };
     }).sort((a, b) => collator.compare(a.name, b.name));
     const siblingSummaries = (person.siblings || []).map(id => relativeSummary(people.get(id))).sort((a, b) => collator.compare(a.name, b.name));

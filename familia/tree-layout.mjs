@@ -10,14 +10,18 @@ const COMPACT = { cardWidth: 156, cardHeight: 142, leafSpacing: 172, coupleGap: 
 
 // Parent profiles contain their documented children, including half siblings.
 // Record only known shared parents; an unknown other parent proves nothing.
+// A parent who is not in the tree is known all the same: the build numbers the
+// co-parents it leaves out, and the same number under the same parent means the
+// same person.
 export function collectSiblings(person, parents) {
   const siblings = new Map();
   for (const parent of parents.filter(Boolean)) {
     for (const child of parent.children || []) {
       if (child.id === person.id) continue;
       if (!siblings.has(child.id)) siblings.set(child.id, { ...child, sharedParents: [] });
-      const sharedParents = siblings.get(child.id).sharedParents;
-      if (!sharedParents.includes(parent.id)) sharedParents.push(parent.id);
+      const sibling = siblings.get(child.id);
+      if (!sibling.sharedParents.includes(parent.id)) sibling.sharedParents.push(parent.id);
+      if (person.unpublishedParent && child.unpublishedParent === person.unpublishedParent) sibling.sharesUnpublishedParent = true;
     }
   }
   for (const sibling of person.siblingSummaries || []) {
@@ -166,13 +170,22 @@ export function layoutTree({ ancestors, partners = [], siblings = [], siblingLin
     ...partnerCards.map(card => ({ anchor: card.center / 2, fromY: coupleLineY, members: children.filter(child => card.sharedChildren.includes(child.id)) })),
     { anchor: 0, fromY: activeBottom, members: children.filter(child => !sharedWithShown.has(child.id)) },
   ].filter(group => group.members.length).sort((a, b) => a.anchor - b.anchor);
+  // A group pushed aside by the one before it would drop its line onto that
+  // group's line and read as one family, so it runs its own line above it.
   let nextFree = -Infinity;
+  let reached = -Infinity;
+  let busLevel = 0;
   for (const group of childGroups) {
     const groupWidth = group.members.length * (CIRCLE_SIZE + CIRCLE_GAP) - CIRCLE_GAP;
     const left = Math.max(group.anchor - groupWidth / 2, nextFree);
     group.centers = circleCenters(left + groupWidth / 2, group.members.length);
     nextFree = left + groupWidth + CIRCLE_GROUP_GAP;
+    busLevel = group.anchor <= reached + CIRCLE_GROUP_GAP / 2 ? busLevel + 1 : 0;
+    group.busLevel = busLevel;
+    reached = Math.max(group.anchor, group.centers.at(-1));
   }
+  const busLevels = Math.max(0, ...childGroups.map(group => group.busLevel)) + 1;
+  const busY = level => activeBottom + childGap * (busLevels - level) / (busLevels + 1);
   const childCircles = childGroups.flatMap(group => group.members.map((person, index) => ({ person, center: group.centers[index], y: childRowY, isChild: true })));
   const circles = [...parentCircles, ...childCircles];
 
@@ -228,7 +241,7 @@ export function layoutTree({ ancestors, partners = [], siblings = [], siblingLin
   }
   for (const group of childGroups) {
     for (const center of group.centers) {
-      connections.push(`M ${canvasX(group.anchor)} ${group.fromY} V ${activeBottom + childGap / 2} H ${canvasX(center)} V ${childRowY}`);
+      connections.push(`M ${canvasX(group.anchor)} ${group.fromY} V ${busY(group.busLevel)} H ${canvasX(center)} V ${childRowY}`);
     }
   }
 
