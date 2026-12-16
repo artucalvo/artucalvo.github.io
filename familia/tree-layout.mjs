@@ -30,6 +30,15 @@ export function collectSiblings(person, parents) {
   return [...siblings.values()].sort((a, b) => a.name.localeCompare(b.name, 'es', { sensitivity: 'base' }));
 }
 
+// What a profile says under each sibling. A parent who is not in the tree still
+// counts as a shared one, so full siblings are not shown as half siblings.
+export function siblingLabel(sibling, person) {
+  const shared = sibling.sharedParents.length + (sibling.sharesUnpublishedParent ? 1 : 0);
+  if (!shared) return 'Hermano/a';
+  if (shared > 1) return 'Padres en común';
+  return sibling.sharedParents[0] === person.father ? 'Padre en común' : 'Madre en común';
+}
+
 export async function collectTree(id, depth, getPerson) {
   const ancestors = [];
   async function visit(personId, level, slot, path) {

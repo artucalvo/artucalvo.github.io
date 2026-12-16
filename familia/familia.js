@@ -1,5 +1,5 @@
 import { lifespan } from './lifespan.mjs?v=2';
-import { collectTree, layoutTree, collectSiblings } from './tree-layout.mjs?v=8';
+import { collectTree, layoutTree, collectSiblings, siblingLabel } from './tree-layout.mjs?v=9';
 import { splitLinks } from './links.mjs?v=1';
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -8,6 +8,8 @@ const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PAGE_SIZE = 40;
 const MISSING_PERSON = 'Esta persona no está en el árbol.';
 const recordCache = new Map();
+// Addresses that named someone who is not published; «Volver» never leads back to them.
+const missingIds = new Set();
 let catalog;
 let directoryPromise;
 let directory;
@@ -16,6 +18,8 @@ let notes;
 let activeId;
 let treeWidth = 640;
 let treeHeight = 430;
+// A message is shown in place of the tree.
+let treeMessage = false;
 let activeCenterY = 0;
 let compactTree = matchMedia('(max-width: 600px)').matches;
 let zoom = 1;
@@ -93,7 +97,10 @@ function getPerson(id) {
   }).catch(error => {
     recordCache.delete(id);
     // Not everyone in the family records is published, and old links may name them.
-    if (error.status === 404) error.missingPerson = id;
+    if (error.status === 404) {
+      error.missingPerson = id;
+      missingIds.add(id);
+    }
     throw error;
   });
   recordCache.set(id, request);
@@ -143,7 +150,7 @@ function updateBackButton() {
 
 async function navigate(id, { writeURL = true, remember = true, focus = false, scrollToProfile = focus } = {}) {
   if (!ID_PATTERN.test(id || '')) return;
-  if (remember && activeId && activeId !== id) {
+  if (remember && activeId && activeId !== id && !missingIds.has(activeId)) {
     rootHistory.push(activeId);
     if (rootHistory.length > 30) rootHistory.shift();
   }
@@ -241,15 +248,19 @@ async function renderTree() {
       return label;
     });
     canvas.replaceChildren(lines, ...layout.cards.map(card => personCard(card, layout.cardWidth)), ...layout.circles.map(circle => personCircle(circle, layout.circleSize)), ...siblingCircles.map(circle => personCircle(circle, layout.circleSize)), ...labels);
+    treeMessage = false;
     applyZoom();
     centerTree();
   } catch (error) {
     if (request !== treeRequest) return;
+    treeMessage = true;
     if (error.missingPerson === activeId) {
       canvas.replaceChildren(missingPersonMessage());
+      applyZoom();
       return;
     }
     canvas.replaceChildren(errorMessage('No hemos podido cargar esta rama.', renderTree));
+    applyZoom();
     announce('No se ha podido cargar la rama. Puedes volver a intentarlo.');
   } finally {
     if (request === treeRequest) viewport.setAttribute('aria-busy', 'false');
@@ -258,15 +269,23 @@ async function renderTree() {
 
 function applyZoom() {
   const viewport = $('#tree-viewport');
-  $('#tree-sizer').style.width = `${treeWidth * zoom}px`;
-  $('#tree-sizer').style.height = `${treeHeight * zoom}px`;
-  $('#tree-canvas').style.width = `${treeWidth}px`;
-  $('#tree-canvas').style.height = `${treeHeight}px`;
-  $('#tree-canvas').style.transform = `scale(${zoom})`;
-  $('#tree-canvas').style.left = `${Math.max(0, (viewport.clientWidth - treeWidth * zoom) / 2)}px`;
-  $('#tree-canvas').style.top = `${Math.max(0, (viewport.clientHeight - treeHeight * zoom) / 2)}px`;
-  // On narrow screens the viewport shrinks to the tree, so no empty band sits above it.
-  viewport.style.setProperty('--tree-fit', `${Math.ceil(treeHeight * zoom)}px`);
+  if (treeMessage) {
+    // A message takes the visible width, whatever size the last tree had.
+    $('#tree-sizer').removeAttribute('style');
+    $('#tree-canvas').removeAttribute('style');
+    $('#tree-canvas').style.width = '100%';
+    viewport.style.removeProperty('--tree-fit');
+  } else {
+    $('#tree-sizer').style.width = `${treeWidth * zoom}px`;
+    $('#tree-sizer').style.height = `${treeHeight * zoom}px`;
+    $('#tree-canvas').style.width = `${treeWidth}px`;
+    $('#tree-canvas').style.height = `${treeHeight}px`;
+    $('#tree-canvas').style.transform = `scale(${zoom})`;
+    $('#tree-canvas').style.left = `${Math.max(0, (viewport.clientWidth - treeWidth * zoom) / 2)}px`;
+    $('#tree-canvas').style.top = `${Math.max(0, (viewport.clientHeight - treeHeight * zoom) / 2)}px`;
+    // On narrow screens the viewport shrinks to the tree, so no empty band sits above it.
+    viewport.style.setProperty('--tree-fit', `${Math.ceil(treeHeight * zoom)}px`);
+  }
   $('#zoom-level').textContent = `${Math.round(zoom * 100)} %`;
   $('#zoom-out').disabled = zoom <= 0.6;
   $('#zoom-in').disabled = zoom >= 1.4;
@@ -276,6 +295,7 @@ function applyZoom() {
 // fit, the browser stops the vertical scroll at the end of the tree.
 function centerTree() {
   const viewport = $('#tree-viewport');
+  if (treeMessage) return;
   viewport.scrollTo({ left: (treeWidth * zoom - viewport.clientWidth) / 2, top: activeCenterY * zoom - viewport.clientHeight / 2, behavior: 'instant' });
 }
 
@@ -288,7 +308,7 @@ function errorMessage(text, retry) {
 // Trying again cannot help when the address names someone who is not published.
 function missingPersonMessage() {
   const box = element('div', 'error-state');
-  box.append(element('p', '', MISSING_PERSON), button('Ir al inicio del árbol', 'button button-secondary retry-button', () => navigate(catalog.defaultPerson, { remember: false })));
+  box.append(element('p', '', MISSING_PERSON), button('Ir al inicio del árbol', 'button button-secondary retry-button', () => navigate(catalog.defaultPerson, { remember: false, focus: true, scrollToProfile: false })));
   return box;
 }
 
@@ -389,14 +409,7 @@ async function renderProfile(id, focus = false) {
     if (siblingList.length) {
       const siblings = element('section', 'profile-section');
       siblings.append(element('h3', '', 'Hermanos y hermanas'));
-      siblingList.forEach(sibling => {
-        // A parent who is not published still counts as a shared one.
-        const shared = sibling.sharedParents.length + (sibling.sharesUnpublishedParent ? 1 : 0);
-        const label = !shared ? 'Hermano/a'
-          : shared > 1 ? 'Padres en común'
-          : sibling.sharedParents[0] === person.father ? 'Padre en común' : 'Madre en común';
-        siblings.append(relationLink(sibling, label));
-      });
+      siblingList.forEach(sibling => siblings.append(relationLink(sibling, siblingLabel(sibling, person))));
       panel.append(siblings);
     }
     if (person.children?.length) {
