@@ -2302,6 +2302,10 @@
         {
           "spouse": "manuela-junquera",
           "place": "Villardeciervos"
+        },
+        {
+          "spouse": "francisca-rodriguez-mujer-de-manuel-unzueta",
+          "note": "Segundo matrimonio, con Francisca Rodríguez, madre de sus cinco hijos bautizados en Villardeciervos entre 1806 y 1820; no constan fecha ni lugar."
         }
       ],
       "father": "francisco-antonio-unzueta-ormacho",
@@ -2318,6 +2322,12 @@
       "givenNames": "Francisca",
       "surnames": [
         "Rodríguez"
+      ],
+      "marriages": [
+        {
+          "spouse": "manuel-unzueta",
+          "note": "Segundo matrimonio de Manuel Unzueta Bobillo; no constan fecha ni lugar."
+        }
       ]
     },
     {
@@ -3006,14 +3016,14 @@
       },
       "marriages": [
         {
+          "spouse": "julian-garrote-lorenzo",
+          "note": "Primer matrimonio, con Julián Garrote Lorenzo, natural de Luelmo, anterior a 1868, cuando nació su primera hija, Manuela; en 1877, ya viuda, se casó con Enrique Brioso de Mena."
+        },
+        {
           "spouse": "enrique-brioso-mena",
           "date": "1877-08-23",
           "place": "Tardobispo",
           "transcription": "N. 95. Enrique Brioso, soltero, con Balbina Pérez, viuda.\n\nEn el día veinte y tres de Agosto del año mil ochocientos setenta y siete, yo el infrascripto Cura párroco de Tardobispo y sus anejos, precedidas las moniciones canónicas en esta Yglesia, no habiendo resultado impedimento, ecsaminados en doctrina cristiana y recibido el Sacramento de la Penitencia, desposé in facie Eclesie con el consentimiento necesario y por palabra de presente a Enrique Brioso, soltero, hijo legítimo de Dn Florencio Brioso y Antonia Mena, con Balbina Pérez, viuda de Julián Garrote, vecinos todos de este pueblo. Fueron testigos Agustín Mena mayor y Manuel Salvador, de esta vecindad. Y para que conste lo firmo fecha ut supra. Manuel Temprano."
-        },
-        {
-          "spouse": "julian-garrote-lorenzo",
-          "note": "Primer matrimonio de Balbina Pérez Sánchez, anterior a 1868, cuando nació su primera hija, Manuela; en 1877 ella se casó, viuda, con Enrique Brioso de Mena."
         }
       ],
       "death": {
@@ -4127,7 +4137,7 @@
         },
         {
           "spouse": "aniceto-sevillano-marido-de-maria-morales-valladolid",
-          "note": "Segundo matrimonio, después de enviudar en 1821, según su partida de entierro; no constan fecha ni lugar."
+          "note": "Segundo matrimonio, con Aniceto Sevillano, después de enviudar en 1821, según su partida de entierro; no constan fecha ni lugar."
         }
       ],
       "death": {
@@ -4632,7 +4642,7 @@
       "marriages": [
         {
           "spouse": "felix-alonso-roncero",
-          "note": "Primer matrimonio de Valeria Santamaría Ramos, anterior a noviembre de 1823, cuando nacieron sus hijos gemelos, Carlos y José; después ella se casó con Tomás de Mena."
+          "note": "Primer matrimonio, con Félix Alonso Roncero, natural de Tardobispo, anterior a noviembre de 1823, cuando nacieron sus hijos gemelos, Carlos y José; después se casó con Tomás de Mena."
         }
       ]
     },
@@ -7151,7 +7161,7 @@
         },
         {
           "spouse": "lucia-velasco-mujer-de-alonso-de-las-heras-pozo",
-          "note": "Terceras nupcias, según su partida de entierro; no constan fecha ni lugar."
+          "note": "Terceras nupcias, con Lucía Velasco, natural de Villadepera, según su partida de entierro; no constan fecha ni lugar."
         }
       ],
       "burial": {
@@ -7522,7 +7532,7 @@
         },
         {
           "spouse": "maria-alonso-mujer-de-fernando-giron",
-          "note": "Segundas nupcias de Fernando Girón Fernández, después de 1806; la partida de entierro de él (27-03-1832) lo llama marido de María Alonso."
+          "note": "Segundas nupcias, con María Alonso, después de enviudar en 1806; su partida de entierro (27-03-1832) lo llama marido de ella."
         }
       ],
       "burial": {
@@ -13190,7 +13200,7 @@
       "marriages": [
         {
           "spouse": "manuel-de-almancaya-marido-de-margarita-de-luelmo",
-          "note": "Primer matrimonio, anterior a 1695; no constan fecha ni lugar."
+          "note": "Primer matrimonio, con Manuel de Almancaya, anterior a 1695; no constan fecha ni lugar."
         },
         {
           "spouse": "francisco-zamora",
@@ -13635,7 +13645,8 @@
           "transcription": "Luis Gaytán y Ysabel Rodríguez.\n\nEn seis de nobiembre de dicho año yo Dn Joseph de Miranda cura propio deste dicho lugar, después de aber precedido las tres admonestaciones que manda el Santo Concilio de Tridento y nuestra Santa Madre Yglesia tiene determinado, y siendo parientes en tercer grado de consanguinidad y siendo dispensados por nuestro mui santo padre Clemente papa undézimo como consta por tres bulas que pasaron en el oficio de Alonso Gómez notario de número de Zamora, su fecha en el mes de septiembre a diez y seis del dicho mes, y con licencia que para ello tube del señor Dn Joseph Núñez de Castro provisor deste obispado, desposé y belé por palabras de presente que acen berdadero matrimonio a Luis Gaytán hijo lejítimo de Domingo Gaytán y Theresa Delgado y a Ysabel Rodríguez hija lejítima de Juº Rodríguez Pérez y de Theodora Alonso Delgado, no abiendo resultado otro alguno ympedimento más del referido en que ban dispensados, y para que conste lo firmé en Casaseca de las Chanas, siendo testigos Alonso Delgado, Pedro Alonso Pérez y Antonio Moreno vecinos de este dicho lugar. Dn Joseph de Miranda."
         },
         {
-          "spouse": "teresa-calvo-mujer-de-luis-gaitan"
+          "spouse": "teresa-calvo-mujer-de-luis-gaitan",
+          "note": "Con Teresa Calvo, a quien su partida de entierro llama su última mujer; no constan fecha ni lugar."
         }
       ],
       "father": "domingo-gaitan",
@@ -26224,12 +26235,12 @@
       "mother": "catalina-luengo-madre-de-martin-ortizo",
       "marriages": [
         {
-          "spouse": "maria-vicente-mujer-de-martin-ortizo",
-          "note": "La partida de entierro de su hija Teresa (11-06-1714) la llama su mujer; no consta la boda."
-        },
-        {
           "spouse": "juana-benito",
           "note": "La partida de fallecimiento de ella (21-06-1711) lo llama su marido y lo nombra heredero y testamentario; no consta la boda."
+        },
+        {
+          "spouse": "maria-vicente-mujer-de-martin-ortizo",
+          "note": "Segundo matrimonio, con María Vicente, después de enviudar en 1711: la partida de entierro de su hija Teresa (11-06-1714) la llama su mujer; no consta la boda."
         }
       ],
       "baptism": {
@@ -29205,7 +29216,7 @@
         },
         {
           "spouse": "miguel-gonzalo-marido-de-micaela-hernandez",
-          "note": "La partida de fallecimiento de ella (09-02-1733) lo llama su marido; no consta la boda."
+          "note": "Segundo matrimonio, con Miguel Gonzalo, a quien su partida de fallecimiento (09-02-1733) llama su marido; no consta la boda."
         }
       ],
       "birth": {
@@ -30296,7 +30307,13 @@
         "date": "1721-01-20",
         "place": "Arrasate",
         "note": "Parroquia de San Juan Bautista."
-      }
+      },
+      "marriages": [
+        {
+          "spouse": "isabel-romero",
+          "note": "Primer matrimonio, con Isabel Romero, madre de su hijo Cristóbal, nacido en Villardeciervos en 1746; no constan fecha ni lugar."
+        }
+      ]
     },
     {
       "id": "tomasa-bobillo",
@@ -30342,6 +30359,12 @@
       "givenNames": "Isabel",
       "surnames": [
         "Romero"
+      ],
+      "marriages": [
+        {
+          "spouse": "francisco-antonio-unzueta-ormacho",
+          "note": "Primer matrimonio de Francisco Antonio Unzueta Ormacho; no constan fecha ni lugar."
+        }
       ]
     },
     {

@@ -287,14 +287,9 @@ async function build() {
     markDescendants(id);
     for (const sibling of people.get(id).siblings || []) markDescendants(sibling);
   }
-  const publishedIds = new Set(bloodRelatives);
-  // An ancestor's other co-parent can connect a half-sibling branch, but their
-  // own parents, siblings and unrelated children are not part of this tree.
-  for (const id of directAncestors) {
-    for (const [partnerId, sharedChildren] of partnersByPerson.get(id) || []) {
-      if (sharedChildren.size) publishedIds.add(partnerId);
-    }
-  }
+  // Only blood relatives are published. A half-sibling branch hangs from the
+  // shared ancestor alone: the other parent stays in the research records.
+  const publishedIds = bloodRelatives;
   const publishedPeople = new Map();
   for (const person of source.people) {
     if (!publishedIds.has(person.id)) continue;

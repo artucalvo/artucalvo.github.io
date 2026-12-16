@@ -85,7 +85,7 @@ test('indexes include only direct ancestors while the tree excludes spouses with
   assert.deepEqual(source.people.slice(1), others);
 });
 
-test('another co-parent of a direct ancestor stays without bringing in their unrelated family', async t => {
+test('another co-parent of a direct ancestor is left out while the shared children stay', async t => {
   const others = [
     {
       id: 'padre', name: 'Pedro Ruiz', givenNames: 'Pedro', surnames: ['Ruiz'],
@@ -107,27 +107,28 @@ test('another co-parent of a direct ancestor stays without bringing in their unr
   ];
   const { directory, result } = await buildFixture(t, { father: 'padre', mother: 'madre' }, others);
   assert.equal(result.status, 0, result.stderr);
-  const segunda = JSON.parse(await readFile(path.join(directory, 'data/people/segunda.json'), 'utf8'));
   const padre = JSON.parse(await readFile(path.join(directory, 'data/people/padre.json'), 'utf8'));
   const medio = JSON.parse(await readFile(path.join(directory, 'data/people/medio.json'), 'utf8'));
   const nieta = JSON.parse(await readFile(path.join(directory, 'data/people/nieta.json'), 'utf8'));
   const index = JSON.parse(await readFile(path.join(directory, 'data/index.json'), 'utf8'));
-  assert.deepEqual(index.people.map(person => person.id).sort(), ['ana', 'madre', 'medio', 'nieta', 'padre', 'segunda']);
-  assert.deepEqual((await readdir(path.join(directory, 'data/people'))).sort(), ['ana.json', 'madre.json', 'medio.json', 'nieta.json', 'padre.json', 'segunda.json']);
-  assert.deepEqual(padre.partners.map(person => person.id).sort(), ['madre', 'segunda']);
-  assert.deepEqual(segunda.partners.map(person => person.id), ['padre']);
-  assert.deepEqual(segunda.partners[0].sharedChildren, ['medio']);
-  assert.deepEqual(segunda.children.map(person => person.id), ['medio']);
-  assert.equal(segunda.isDirectAncestor, undefined);
-  assert.equal(segunda.father, undefined);
-  assert.equal(segunda.parentSummaries, undefined);
-  assert.equal(segunda.siblings, undefined);
-  assert.equal(segunda.siblingSummaries, undefined);
-  assert.equal(medio.mother, 'segunda');
+  assert.deepEqual(index.people.map(person => person.id).sort(), ['ana', 'madre', 'medio', 'nieta', 'padre']);
+  assert.deepEqual((await readdir(path.join(directory, 'data/people'))).sort(), ['ana.json', 'madre.json', 'medio.json', 'nieta.json', 'padre.json']);
+  assert.deepEqual(padre.partners.map(person => person.id), ['madre']);
+  assert.deepEqual(padre.marriages, [{ date: '1900' }, { spouse: 'madre' }]);
+  assert.deepEqual(padre.children.map(person => person.id).sort(), ['ana', 'medio']);
+  assert.equal(padre.children.find(person => person.id === 'medio').mother, undefined);
+  assert.equal(medio.father, 'padre');
+  assert.equal(medio.mother, undefined);
+  assert.deepEqual(medio.parentSummaries.map(person => person.id), ['padre']);
+  assert.deepEqual(medio.children.map(person => person.id), ['nieta']);
   assert.equal(medio.partners, undefined);
+  assert.equal(nieta.father, 'medio');
   assert.equal(nieta.mother, undefined);
+  assert.equal(JSON.stringify([index, padre, medio, nieta]).includes('segunda'), false);
   assert.deepEqual(index.surnames.map(group => group.name), ['López', 'Martín', 'Ruiz']);
   assert.deepEqual(index.places, []);
+  const source = JSON.parse(await readFile(path.join(directory, 'records.json'), 'utf8'));
+  assert.deepEqual(source.people.slice(1), others);
 });
 
 test('rebuilding deletes obsolete in-law profiles without deleting the research records', async t => {
