@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
-import { collectTree, layoutTree, collectSiblings } from './tree-layout.mjs';
+import { collectTree, layoutTree, collectSiblings, siblingLabel } from './tree-layout.mjs';
 
 const peopleDirectory = new URL('data/people/', import.meta.url);
 const records = new Map();
@@ -45,6 +45,32 @@ test('children of the same parent who is not in the tree still count as sharing 
   assert.deepEqual(shares(ines, [null, mother]), { elena: false, felix: false, gloria: false, hugo: false });
   assert.deepEqual(collectSiblings(elena, [null, mother]).find(sibling => sibling.id === 'felix').sharedParents, ['madre']);
 });
+
+test('a profile says which parents each sibling shares, counting one who is not in the tree', () => {
+  const ana = { ...summary('ana'), father: 'padre', mother: 'madre' };
+  const full = { ...summary('belen'), father: 'padre', mother: 'madre' };
+  const paternal = { ...summary('carlos'), father: 'padre' };
+  const maternal = { ...summary('diana'), mother: 'madre' };
+  const declared = summary('eva');
+  const father = { id: 'padre', children: [ana, full, paternal] };
+  const mother = { id: 'madre', children: [ana, full, maternal] };
+  const labels = (person, parents) => Object.fromEntries(collectSiblings(person, parents).map(sibling => [sibling.id, siblingLabel(sibling, person)]));
+  assert.deepEqual(labels({ ...ana, siblingSummaries: [declared] }, [father, mother]), {
+    belen: 'Padres en común', carlos: 'Padre en común', diana: 'Madre en común', eva: 'Hermano/a',
+  });
+  // Only the mother is in the tree: the same number means the same father.
+  const felix = { ...summary('felix'), mother: 'madre', unpublishedParent: 1 };
+  const gloria = { ...summary('gloria'), mother: 'madre', unpublishedParent: 1 };
+  const hugo = { ...summary('hugo'), mother: 'madre', unpublishedParent: 2 };
+  const widow = { id: 'madre', children: [felix, gloria, hugo, maternal] };
+  assert.deepEqual(labels(felix, [null, widow]), { gloria: 'Padres en común', hugo: 'Madre en común', diana: 'Madre en común' });
+  // Only the father is in the tree.
+  const ivan = { ...summary('ivan'), father: 'padre', unpublishedParent: 1 };
+  const julia = { ...summary('julia'), father: 'padre', unpublishedParent: 1 };
+  const widower = { id: 'padre', children: [ivan, julia, paternal] };
+  assert.deepEqual(labels(ivan, [widower, null]), { julia: 'Padres en común', carlos: 'Padre en común' });
+});
+
 const child = (id, father) => ({ ...summary(id), mother: 'anna', ...(father ? { father } : {}) });
 const parents = (father, mother) => ({
   father,
@@ -248,6 +274,16 @@ test('person data, the catalog and the notes contain no file attribution or file
   check(notes, 'notes');
   check(publishedNotes, 'published notes');
   for (const person of records.values()) check(person, person.id);
+});
+
+test('a marriage note that relies on a burial or death entry says whose entry it is', async () => {
+  // After naming the spouse, «su partida de entierro» could be read as the spouse's entry.
+  const canonical = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
+  for (const person of canonical.people) {
+    (person.marriages || []).forEach((marriage, index) => {
+      assert.doesNotMatch(marriage.note || '', /según su partida de (?:entierro|fallecimiento|defunción)/iu, `${person.id}.marriages[${index}].note`);
+    });
+  }
 });
 
 test('the notes are at most sixty short paragraphs about people in the published tree', async () => {
