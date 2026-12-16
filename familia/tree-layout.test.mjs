@@ -29,6 +29,22 @@ test('siblings appear once with only their known shared parents', () => {
   assert.deepEqual(collectSiblings(motherOnly, [null, mother]).map(sibling => sibling.id), ['ana', 'belen']);
   assert.deepEqual(collectSiblings(summary('unrelated'), [null, null]), []);
 });
+
+test('children of the same parent who is not in the tree still count as sharing that parent', () => {
+  // The build numbers the co-parents it leaves out, one series for each parent in the tree.
+  const elena = { ...summary('elena'), mother: 'madre', unpublishedParent: 1 };
+  const felix = { ...summary('felix'), mother: 'madre', unpublishedParent: 1 };
+  const gloria = { ...summary('gloria'), mother: 'madre', unpublishedParent: 2 };
+  const hugo = { ...summary('hugo'), mother: 'madre', father: 'padre' };
+  const ines = { ...summary('ines'), mother: 'madre' };
+  const mother = { id: 'madre', children: [elena, felix, gloria, hugo, ines] };
+  const shares = (person, parents) => Object.fromEntries(collectSiblings(person, parents).map(sibling => [sibling.id, Boolean(sibling.sharesUnpublishedParent)]));
+  assert.deepEqual(shares(elena, [null, mother]), { felix: true, gloria: false, hugo: false, ines: false });
+  assert.deepEqual(shares(gloria, [null, mother]), { elena: false, felix: false, hugo: false, ines: false });
+  // An unknown other parent proves nothing, with or without a number on the sibling.
+  assert.deepEqual(shares(ines, [null, mother]), { elena: false, felix: false, gloria: false, hugo: false });
+  assert.deepEqual(collectSiblings(elena, [null, mother]).find(sibling => sibling.id === 'felix').sharedParents, ['madre']);
+});
 const child = (id, father) => ({ ...summary(id), mother: 'anna', ...(father ? { father } : {}) });
 const parents = (father, mother) => ({
   father,
@@ -37,8 +53,7 @@ const parents = (father, mother) => ({
 });
 
 // Anna has three partners, children with two of those she can show, a child with
-// the third and a child whose other parent is unknown. Nobody in the real data
-// has more than one partner or child yet.
+// the third and a child whose other parent is unknown.
 const anna = {
   ...summary('anna'),
   ...parents('abel', 'alba'),
@@ -212,7 +227,7 @@ test('person data, the catalog and the notes contain no file attribution or file
   const catalog = JSON.parse(await readFile(new URL('data/catalog.json', import.meta.url), 'utf8'));
   const notes = JSON.parse(await readFile(new URL('notes.json', import.meta.url), 'utf8'));
   const publishedNotes = JSON.parse(await readFile(new URL('data/notes.json', import.meta.url), 'utf8'));
-  const fileReference = /\.(?:docx?|pdf|jpe?g|png|tiff?)\b|\bfotograf[íi]as?\b|\bdocumentos?\b|\bfuente\s*:/iu;
+  const fileReference = /\.(?:docx?|pdf|jpe?g|png|tiff?)\b|\bfotograf[íi]\p{L}*|\bdocumentos?\b|\bfuente\s*:/iu;
   function check(value, context) {
     if (typeof value === 'string') {
       // Observations may link to online historical sources, including PDFs.
@@ -347,6 +362,32 @@ test('each partner\'s children hang from that couple', async () => {
   };
   for (const id of ['c1', 'c2', 'c3', 'c4', 'c5']) assert.ok(startsFrom(id, rightUnion), `${id} hangs from Anna and Bruno`);
   for (const id of ['c6', 'c7']) assert.ok(startsFrom(id, leftUnion), `${id} hangs from Anna and Carlos`);
+});
+
+test('the lines to the children of different unions never touch', async () => {
+  // Drawn on one level, the line of a group pushed aside by its neighbour ran
+  // into the neighbour's line, and the two unions read as a single family.
+  const touch = (a, b) => Math.max(Math.min(a.from.x, a.to.x), Math.min(b.from.x, b.to.x)) <= Math.min(Math.max(a.from.x, a.to.x), Math.max(b.from.x, b.to.x)) + 0.01
+    && Math.max(Math.min(a.from.y, a.to.y), Math.min(b.from.y, b.to.y)) <= Math.min(Math.max(a.from.y, a.to.y), Math.max(b.from.y, b.to.y)) + 0.01;
+  let separated = 0;
+  await everyLayout((layout, context) => {
+    const lines = layout.circles.filter(item => item.isChild)
+      .map(item => points(layout.connections.find(path => endsAt(path, item.x + layout.circleSize / 2, item.y))));
+    const segments = lines.map(line => line.slice(0, -1).map((from, index) => ({ from, to: line[index + 1] })));
+    const levels = new Set(lines.map(line => line[1].y));
+    if (levels.size > 1) separated += 1;
+    for (const [index, line] of lines.entries()) {
+      // The line leaves the union, runs level and drops onto the child.
+      assert.equal(line.length, 4, `${context}: unexpected line`);
+      assert.ok(line[1].y > line[0].y && line[1].y < line[3].y, `${context}: the level run is not between the union and the child`);
+      for (const [other, otherLine] of lines.entries()) {
+        if (other <= index || isAt(otherLine[0], line[0].x, line[0].y)) continue;
+        const crossing = segments[index].some(a => segments[other].some(b => touch(a, b)));
+        assert.ok(!crossing, `${context}: the children of two unions share a line`);
+      }
+    }
+  });
+  assert.ok(separated > 0, 'no layout needed a second level, so the check proved nothing');
 });
 
 test('the active card is at the exact center of the canvas, whatever surrounds it', async () => {
