@@ -15,7 +15,7 @@
     "peopleBefore": 1884,
     "peopleAfter": 1884,
     "publishedPeople": 1858,
-    "recordsChanged": 33,
+    "recordsChanged": 34,
     "newObservations": 31,
     "rewrittenTexts": 6
   },
@@ -39,6 +39,13 @@
       "person": "amelia-hijo-de-benito-de-las-heras-rabanal",
       "change": "Cuatro notas de matrimonio que se apoyaban en «su partida de bautismo» dicen de quién es la partida: las de Manuel Prada Carretero (1927), Amelia de las Heras Prada (1915 y 1923) y Evaristo de las Heras Prada (1910).",
       "evidence": "La nota al margen está en la partida de bautismo de cada uno: «Se casó en esta parroquia el día 14 de Febrero de 1927 con Dª Josefa García Saucedio» (Manuel); «Se casó con D. Constantino Nieto Salgado, en la parroquia de Santa María de la Horta de Zamora, el día 10 de Febrero de 1915 … Se casó en segundas nupcias con D. Juan López Martín, en esta parroquia el día 23 de Noviembre de 1923» (Amelia); «Se casó con Marcelina Juanes Campos en la Parroquia de Rosario de Santa Fe (República Argentina) el día 24 de Septiembre de 1910» (Evaristo).",
+      "urls": []
+    },
+    {
+      "part": "revisión",
+      "person": "juan-perez-miguel-hermano-de-juan-perez-miguel",
+      "change": "El 17-12-2026, el «Pérez Miguel» que figuraba como un solo apellido pasa a ser dos apellidos, «Pérez» y «Miguel».",
+      "evidence": "Su hermano menor, Juan Pérez Miguel (1746), hijo de Manuel Pérez y de Ángela Miguel, tiene los apellidos «Pérez» y «Miguel»; la relación de hermandad está en las observaciones de este. Es el único apellido doble de records.json sin partícula que no es un apellido real («San Juan» sí lo es).",
       "urls": []
     },
     {
