@@ -93,6 +93,8 @@ function getPerson(id) {
   }
   const request = readJSON(`data/people/${id}.json`).then(person => {
     if (person.id !== id || !person.name) throw new Error('La ficha no es válida.');
+    // A file that failed once, during a deploy for instance, is not missing once it loads.
+    missingIds.delete(id);
     return person;
   }).catch(error => {
     recordCache.delete(id);
@@ -274,7 +276,8 @@ function applyZoom() {
     $('#tree-sizer').removeAttribute('style');
     $('#tree-canvas').removeAttribute('style');
     $('#tree-canvas').style.width = '100%';
-    viewport.style.removeProperty('--tree-fit');
+    // On narrow screens the viewport then keeps its minimum height, enough for the message.
+    viewport.style.setProperty('--tree-fit', '0px');
   } else {
     $('#tree-sizer').style.width = `${treeWidth * zoom}px`;
     $('#tree-sizer').style.height = `${treeHeight * zoom}px`;
@@ -287,8 +290,10 @@ function applyZoom() {
     viewport.style.setProperty('--tree-fit', `${Math.ceil(treeHeight * zoom)}px`);
   }
   $('#zoom-level').textContent = `${Math.round(zoom * 100)} %`;
-  $('#zoom-out').disabled = zoom <= 0.6;
-  $('#zoom-in').disabled = zoom >= 1.4;
+  // With a message in place of the tree, zooming or centering would change nothing visible.
+  $('#zoom-out').disabled = treeMessage || zoom <= 0.6;
+  $('#zoom-in').disabled = treeMessage || zoom >= 1.4;
+  $('#center-tree').disabled = treeMessage;
 }
 
 // The canvas is symmetric around the active person. When a tall tree does not
@@ -706,7 +711,8 @@ function bindControls() {
   $('#center-tree').addEventListener('click', centerTree);
   $('#tree-back').addEventListener('click', () => {
     const previous = rootHistory.pop();
-    if (previous) navigate(previous, { remember: false });
+    // The button hides itself when the history runs out, so the focus moves to the profile.
+    if (previous) navigate(previous, { remember: false, focus: rootHistory.length === 0, scrollToProfile: false });
   });
   document.addEventListener('keydown', event => {
     if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName) && !document.activeElement.isContentEditable && !document.querySelector('dialog[open]')) {
