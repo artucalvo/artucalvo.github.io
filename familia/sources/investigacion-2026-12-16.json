@@ -9,15 +9,15 @@
     "Las frases que se citan de la Gaceta de 1764 y 1784, del Heraldo de 1928, de la Hierarchia Catholica, de Gams y del catálogo de colegiales de 1768 se releyeron después una a una en el texto de cada obra.",
     "Límites. No se vio ninguna página en imagen: las lecturas de las partidas son las transcripciones del árbol y las de los impresos, su texto reconocido. PARES, la Biblioteca Virtual de Prensa Histórica, la Hemeroteca Digital de la BNE, la Biblioteca Digital de Castilla y León, FamilySearch y la Universidad de Salamanca no se pudieron consultar desde esta sesión. No se buscó en línea a la persona de partida, a sus padres ni a parientes que puedan vivir.",
     "Antes de publicarse se corrigieron cuatro afirmaciones propias: la fecha del nombramiento (la Gaceta lo publicó el 23 de octubre de 1764, pero la carta del obispo que lo comunica es del 16, así que se escribe solo el año), que solo Erro hablara de la capilla (también la menciona Fernández Duro, que lo resume), una corrección de un borrador que nunca se publicó y que los testigos de 1737 fueran solo dos.",
-    "Tercera revisión, antes de publicar en la web: un revisor releyó los textos de este día contra las transcripciones y los impresos, y otro probó la página y los datos generados. Se corrigió a qué fuente se atribuye cada dato del obispo (el año 1741 es del biógrafo, no de la Gaceta) y a qué afirmación remite cada enlace; la lista de colegiales con cargo es de hacia 1764-1766 y solo la de residentes está fechada en 1764; la ficha de María Luelmo Martín dice ahora «su hijo Francisco» y «su otro hijo, Manuel»; y en la pregunta 18 el entierro de Juan de Luelmo Pérez pasa a ser de 1713 o después, porque el testamento hecho ante él nombra a un hijo nacido en enero de 1713. En la página, una ficha que falló una vez y se carga después vuelve a entrar en el historial, y mientras se muestra un aviso el zoom y el centrado se desactivan."
+    "Tercera y cuarta revisión, antes de publicar en la web: en cada una, un revisor releyó los textos de este día contra las transcripciones y los impresos, y otro probó la página y los datos generados. Se corrigió a qué fuente se atribuye cada dato del obispo (el año 1741 es del biógrafo, no de la Gaceta) y a qué afirmación remite cada enlace; la lista de colegiales con cargo es de hacia 1764-1766 y solo la de residentes está fechada en 1764; la ficha de María Luelmo Martín dice ahora «Francisco Cabrero Luelmo, hijo de María» y «Manuel, otro hijo de María»; en la pregunta 18, el entierro de Juan de Luelmo Pérez pasa a ser de 1713 o después, porque Manuel Alonso Pérez testó ante él y dejó por heredero a un hijo Francisco, que en el árbol es el nacido en enero de 1713; y cuatro notas de matrimonio dicen de quién es la partida de bautismo en que se apoyan. En la página, una ficha que falló una vez y se carga después vuelve a entrar en el historial; mientras un aviso ocupa el lugar del árbol, el zoom y el centrado se desactivan y el foco, si estaba en ellos, pasa al botón del aviso; el foco pasa a la ficha cuando se agota el historial, también si la ficha no se puede cargar; y la ficha, en pantallas anchas, empieza siempre por arriba."
   ],
   "summary": {
     "peopleBefore": 1884,
     "peopleAfter": 1884,
     "publishedPeople": 1858,
-    "recordsChanged": 30,
+    "recordsChanged": 33,
     "newObservations": 31,
-    "rewrittenTexts": 2
+    "rewrittenTexts": 6
   },
   "coverage": [
     "Partidas del árbol: todas las menciones de Luelmo y de Pinto entre 1600 y 1750 en las transcripciones de records.json (bautismos, matrimonios y entierros de Morales del Vino, Moraleja del Vino, Casaseca de las Chanas y Tardobispo).",
@@ -32,6 +32,13 @@
       "person": "rosa-izquierdo-terron",
       "change": "La nota de su segundo matrimonio dice de quién es la partida de entierro en que se apoya.",
       "evidence": "Segundo matrimonio, después de enviudar en 1814, con Bernardo Martín, del que dejó dos hijas, Sebastiana y Prudencia, según la partida de entierro de Rosa (01-12-1832); no constan fecha ni lugar.",
+      "urls": []
+    },
+    {
+      "part": "revisión",
+      "person": "amelia-hijo-de-benito-de-las-heras-rabanal",
+      "change": "Cuatro notas de matrimonio que se apoyaban en «su partida de bautismo» dicen de quién es la partida: las de Manuel Prada Carretero (1927), Amelia de las Heras Prada (1915 y 1923) y Evaristo de las Heras Prada (1910).",
+      "evidence": "La nota al margen está en la partida de bautismo de cada uno: «Se casó en esta parroquia el día 14 de Febrero de 1927 con Dª Josefa García Saucedio» (Manuel); «Se casó con D. Constantino Nieto Salgado, en la parroquia de Santa María de la Horta de Zamora, el día 10 de Febrero de 1915 … Se casó en segundas nupcias con D. Juan López Martín, en esta parroquia el día 23 de Noviembre de 1923» (Amelia); «Se casó con Marcelina Juanes Campos en la Parroquia de Rosario de Santa Fe (República Argentina) el día 24 de Septiembre de 1910» (Evaristo).",
       "urls": []
     },
     {
@@ -119,7 +126,7 @@
       "part": "obispo",
       "person": "maria-luelmo-madre-de-manuel-cabrero",
       "change": "Observación nueva sobre los apellidos Luelmo Pérez.",
-      "evidence": "Los apellidos Luelmo Pérez con que la nombran esas partidas son los de Juan de Luelmo Pérez, vecino de Morales, primer testigo de la boda de su hijo Francisco Cabrero Luelmo el 27 de febrero de 1710; un Juan de Luelmo lo fue también de la de su otro hijo, Manuel, el 23 de mayo de 1717. Juan de Luelmo y Pérez llama su biógrafo al padre del obispo Juan de Luelmo y Pinto, nacido en Morales en 1706; un «Dn Juan de Luelmo, Colexial en el Maior de Obiedo», que debe de ser el futuro obispo, fue testigo el 14 de agosto de 1737 de un bautismo que celebró el cura Antonio Cabrero Luelmo, hijo de Juan Cabrero, marido de María. Ella y aquel Juan pudieron ser hermanos o parientes cercanos, pero ninguna partida lo dice.",
+      "evidence": "Los apellidos Luelmo Pérez con que la nombran esas partidas son los de Juan de Luelmo Pérez, vecino de Morales, primer testigo de la boda de Francisco Cabrero Luelmo, hijo de María, el 27 de febrero de 1710; un Juan de Luelmo lo fue también de la de Manuel, otro hijo de María, el 23 de mayo de 1717. Juan de Luelmo y Pérez llama su biógrafo al padre del obispo Juan de Luelmo y Pinto, nacido en Morales en 1706; un «Dn Juan de Luelmo, Colexial en el Maior de Obiedo», que debe de ser el futuro obispo, fue testigo el 14 de agosto de 1737 de un bautismo que celebró el cura Antonio Cabrero Luelmo, hijo de Juan Cabrero, marido de María. Ella y aquel Juan pudieron ser hermanos o parientes cercanos, pero ninguna partida lo dice.",
       "urls": []
     },
     {
@@ -132,8 +139,8 @@
     {
       "part": "obispo",
       "person": "esteban-hijo-de-luis-martin",
-      "change": "Observación nueva: probable colegial del Mayor de Oviedo y canónigo de Toledo hacia 1764.",
-      "evidence": "Probablemente es él el «Don Estevan Martin Brioso, Canónigo» de Toledo que el catálogo de colegiales del Colegio Mayor de San Salvador de Oviedo, en Salamanca, cuenta, hacia 1764, entre los que servían en las catedrales. En la misma lista está don Juan Luelmo Pinto, penitenciario de Palencia, natural de Morales del Vino y nombrado obispo de Calahorra en 1764, y en la de los que residían ese año en el colegio, un don Bernardo Martín Brioso. El catálogo se imprimió en 1768 en la segunda parte de la Historia del Colegio Viejo de San Bartolomé, del marqués de Alventos; leído en el texto reconocido del Internet Archive, sin comprobar en la imagen: https://archive.org/details/bub_gb_FqNLAAAAcAAJ",
+      "change": "Observación nueva: probable colegial del Mayor de Oviedo y canónigo de Toledo hacia 1764-1766.",
+      "evidence": "Probablemente es él el «Don Estevan Martin Brioso, Canónigo» de Toledo que el catálogo de colegiales del Colegio Mayor de San Salvador de Oviedo, en Salamanca, cuenta entre los que servían en las catedrales hacia 1764-1766. En la misma lista está don Juan Luelmo Pinto, penitenciario de Palencia, natural de Morales del Vino y nombrado obispo de Calahorra en 1764, y en la de los que residían ese año en el colegio, un don Bernardo Martín Brioso. El catálogo se imprimió en 1768 en la segunda parte de la Historia del Colegio Viejo de San Bartolomé, del marqués de Alventos; leído en el texto reconocido del Internet Archive, sin comprobar en la imagen: https://archive.org/details/bub_gb_FqNLAAAAcAAJ",
       "urls": [
         "https://archive.org/details/bub_gb_FqNLAAAAcAAJ"
       ]

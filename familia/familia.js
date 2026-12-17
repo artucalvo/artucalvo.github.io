@@ -271,6 +271,8 @@ async function renderTree() {
 
 function applyZoom() {
   const viewport = $('#tree-viewport');
+  // Disabling the control that has the keyboard focus would drop the focus to the page.
+  const focusedControl = treeMessage && document.activeElement?.closest('.tree-controls');
   if (treeMessage) {
     // A message takes the visible width, whatever size the last tree had.
     $('#tree-sizer').removeAttribute('style');
@@ -294,6 +296,7 @@ function applyZoom() {
   $('#zoom-out').disabled = treeMessage || zoom <= 0.6;
   $('#zoom-in').disabled = treeMessage || zoom >= 1.4;
   $('#center-tree').disabled = treeMessage;
+  if (focusedControl) $('#tree-canvas .retry-button')?.focus({ preventScroll: true });
 }
 
 // The canvas is symmetric around the active person. When a tall tree does not
@@ -390,6 +393,8 @@ async function renderProfile(id, focus = false) {
     header.append(avatar, heading);
     if (lifespan(person)) header.append(element('p', 'profile-years', lifespan(person)));
     panel.replaceChildren(header);
+    // On wide screens the panel scrolls on its own; a new card starts at its top.
+    panel.scrollTop = 0;
     // First, so that a job is seen without scrolling down a long card.
     if (person.occupations?.length) {
       const work = element('section', 'profile-section');
@@ -471,10 +476,13 @@ async function renderProfile(id, focus = false) {
     if (error.missingPerson === id) {
       panel.replaceChildren(missingPersonMessage());
       announce(MISSING_PERSON);
+      if (focus) $('.retry-button', panel)?.focus({ preventScroll: true });
       return;
     }
     panel.replaceChildren(errorMessage('No hemos podido cargar esta ficha.', () => renderProfile(id, focus)));
     announce('No se ha podido cargar la ficha. Puedes volver a intentarlo.');
+    // With no heading to receive it, the focus goes to the way out.
+    if (focus) $('.retry-button', panel)?.focus({ preventScroll: true });
   } finally {
     if (request === profileRequest) panel.setAttribute('aria-busy', 'false');
   }

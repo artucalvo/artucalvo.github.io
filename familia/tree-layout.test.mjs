@@ -276,12 +276,12 @@ test('person data, the catalog and the notes contain no file attribution or file
   for (const person of records.values()) check(person, person.id);
 });
 
-test('a marriage note never calls a burial or death entry «su partida», which could be the spouse\'s', async () => {
-  // After naming the spouse, «su partida de entierro» could be read as the spouse's entry, so the note says whose it is.
+test('a marriage note never relies on «su partida», which could be the spouse\'s', async () => {
+  // After naming the spouse, «su partida de entierro» or «de bautismo» could be read as the spouse's entry, so the note says whose it is.
   const canonical = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
   for (const person of canonical.people) {
     (person.marriages || []).forEach((marriage, index) => {
-      assert.doesNotMatch(marriage.note || '', /\bsu partida de (?:entierro|fallecimiento|defunción)/iu, `${person.id}.marriages[${index}].note`);
+      assert.doesNotMatch(marriage.note || '', /\bsu partida de (?:entierro|fallecimiento|defunción|bautismo)/iu, `${person.id}.marriages[${index}].note`);
     });
   }
 });
