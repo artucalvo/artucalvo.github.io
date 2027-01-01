@@ -1,3 +1,6 @@
+import { existsSync } from 'node:fs';
+const inputs = new URL('../../familia-private/familia/', import.meta.url);
+const researchTest = existsSync(new URL('records.json', inputs)) ? test : test.skip;
 // Run from the repository root with: node --test familia/tree-layout.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -227,8 +230,8 @@ test('a marriage assumed from a common child invents no details', () => {
   assert.deepEqual(records.get('maria-angeles-devesa-herrero').marriages, [{ spouse: 'bernardo-calvo-brioso' }]);
 });
 
-test('a documented marriage keeps its details and is not repeated', async () => {
-  const source = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
+researchTest('a documented marriage keeps its details and is not repeated', async () => {
+  const source = JSON.parse(await readFile(new URL('records.json', inputs), 'utf8'));
   for (const id of ['miguel-calvo-mendez', 'lucia-piorno-santiago']) {
     const person = source.people.find(person => person.id === id);
     assert.equal(person.marriages.length, 1);
@@ -248,10 +251,10 @@ test('the published tree and ancestor indexes exclude in-laws such as Bellina', 
   }
 });
 
-test('person data, the catalog and the notes contain no file attribution or file references', async () => {
-  const canonical = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
+researchTest('person data, the catalog and the notes contain no file attribution or file references', async () => {
+  const canonical = JSON.parse(await readFile(new URL('records.json', inputs), 'utf8'));
   const catalog = JSON.parse(await readFile(new URL('data/catalog.json', import.meta.url), 'utf8'));
-  const notes = JSON.parse(await readFile(new URL('notes.json', import.meta.url), 'utf8'));
+  const notes = JSON.parse(await readFile(new URL('notes.json', inputs), 'utf8'));
   const publishedNotes = JSON.parse(await readFile(new URL('data/notes.json', import.meta.url), 'utf8'));
   const fileReference = /\.(?:docx?|pdf|jpe?g|png|tiff?)\b|\bfotograf[íi]\p{L}*|\bdocumentos?\b|\bfuente\s*:/iu;
   function check(value, context) {
@@ -276,9 +279,9 @@ test('person data, the catalog and the notes contain no file attribution or file
   for (const person of records.values()) check(person, person.id);
 });
 
-test('a marriage note never relies on «su partida», which could be the spouse\'s', async () => {
+researchTest('a marriage note never relies on «su partida», which could be the spouse\'s', async () => {
   // After naming the spouse, «su partida de entierro» or «de bautismo» could be read as the spouse's entry, so the note says whose it is.
-  const canonical = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
+  const canonical = JSON.parse(await readFile(new URL('records.json', inputs), 'utf8'));
   for (const person of canonical.people) {
     (person.marriages || []).forEach((marriage, index) => {
       assert.doesNotMatch(marriage.note || '', /\bsu partida de (?:entierro|fallecimiento|defunción|bautismo)/iu, `${person.id}.marriages[${index}].note`);
@@ -313,8 +316,8 @@ test('nothing behind the index drawer is blurred, because the blur flickers whil
   assert.doesNotMatch(css, /backdrop-filter/u);
 });
 
-test('a surname is written the same way for everyone, never both with and without «de»', async () => {
-  const source = JSON.parse(await readFile(new URL('records.json', import.meta.url), 'utf8'));
+researchTest('a surname is written the same way for everyone, never both with and without «de»', async () => {
+  const source = JSON.parse(await readFile(new URL('records.json', inputs), 'utf8'));
   const particle = /^(?:de las|de los|de la|del|de) /iu;
   const forms = new Map();
   for (const person of source.people) {

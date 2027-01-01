@@ -5,6 +5,7 @@ import path from 'node:path';
 import { lifespan } from './lifespan.mjs';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
+const inputs = process.env.FAMILIA_INPUT_DIR || path.resolve(directory, '../../familia-private/familia');
 const output = path.join(directory, 'data');
 const peopleDirectory = path.join(output, 'people');
 const collator = new Intl.Collator('es', { sensitivity: 'base' });
@@ -21,7 +22,7 @@ const placeKey = (name) => name.trim().normalize('NFC').toLocaleLowerCase('es');
 async function readPlaceLocations() {
   let data;
   try {
-    data = JSON.parse(await readFile(path.join(directory, 'places.json'), 'utf8'));
+    data = JSON.parse(await readFile(path.join(inputs, 'places.json'), 'utf8'));
   } catch (error) {
     if (error.code === 'ENOENT') return new Map();
     throw error;
@@ -74,7 +75,7 @@ function validateEvent(event, context) {
     fail(`${context}.transcription: use paragraphs separated by blank lines, without source line breaks.`);
   }
   if (event.documents !== undefined) {
-    fail(`${context}.documents: this repository does not store images, so events cannot have documents. Remove the field (see familia/README.md).`);
+    fail(`${context}.documents: this repository does not store images, so events cannot have documents. Remove the field (see familia/BUILD.md).`);
   }
 }
 
@@ -121,7 +122,7 @@ async function rejectSymlink(target) {
 async function readNotes(publishedPeople) {
   let data;
   try {
-    data = JSON.parse(await readFile(path.join(directory, 'notes.json'), 'utf8'));
+    data = JSON.parse(await readFile(path.join(inputs, 'notes.json'), 'utf8'));
   } catch (error) {
     if (error.code === 'ENOENT') return [];
     throw error;
@@ -163,7 +164,7 @@ async function writeJson(filename, value) {
 }
 
 async function build() {
-  const source = JSON.parse(await readFile(path.join(directory, 'records.json'), 'utf8'));
+  const source = JSON.parse(await readFile(path.join(inputs, 'records.json'), 'utf8'));
   if (Object.hasOwn(source, 'source')) fail('source: file attribution is not supported.');
   if (!Array.isArray(source.people) || !source.people.length) throw new Error('people: expected a nonempty array.');
   if (!Array.isArray(source.branches) || !source.branches.length) throw new Error('branches: expected a nonempty array.');

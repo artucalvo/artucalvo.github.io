@@ -1,0 +1,12 @@
+# Publish the generated tree only, even if a local input is added by mistake.
+exclude:
+  - "familia/Register Data"
+  - familia/sources
+  - familia/records.json
+  - familia/places.json
+  - familia/notes.json
+  - familia/README.md
+  - familia/build-data.mjs
+  - familia/build-data.test.mjs
+  - familia/links.test.mjs
+  - familia/tree-layout.test.mjs

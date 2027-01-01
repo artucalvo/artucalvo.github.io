@@ -1,2 +1,12 @@
 # Local family research material is kept out of the published repository.
 /familia/Register Data/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+/familia/records.json
+/familia/notes.json
+/familia/places.json
+/familia/sources/
+/familia/README.md

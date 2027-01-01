@@ -17,7 +17,7 @@ async function buildFixture(t, fields, others = [], sourceFields = {}, notes) {
     branches: [{ id: 'familia', label: 'Familia', roots: ['ana'] }], people: [person, ...others], ...sourceFields,
   }));
   if (notes !== undefined) await writeFile(path.join(directory, 'notes.json'), JSON.stringify(notes));
-  const result = spawnSync(process.execPath, [path.join(directory, 'build-data.mjs')], { encoding: 'utf8' });
+  const result = spawnSync(process.execPath, [path.join(directory, 'build-data.mjs')], { encoding: 'utf8', env: { ...process.env, FAMILIA_INPUT_DIR: directory } });
   return { directory, result };
 }
 
@@ -149,7 +149,7 @@ test('rebuilding deletes obsolete in-law profiles without deleting the research 
   const { directory, result } = await buildFixture(t, { marriages: [{ spouse: 'bellina' }] }, [spouse]);
   assert.equal(result.status, 0, result.stderr);
   await writeFile(path.join(directory, 'data/people/bellina.json'), JSON.stringify(spouse));
-  const rebuilt = spawnSync(process.execPath, [path.join(directory, 'build-data.mjs')], { encoding: 'utf8' });
+  const rebuilt = spawnSync(process.execPath, [path.join(directory, 'build-data.mjs')], { encoding: 'utf8', env: { ...process.env, FAMILIA_INPUT_DIR: directory } });
   assert.equal(rebuilt.status, 0, rebuilt.stderr);
   assert.deepEqual(await readdir(path.join(directory, 'data/people')), ['ana.json']);
   const source = JSON.parse(await readFile(path.join(directory, 'records.json'), 'utf8'));
