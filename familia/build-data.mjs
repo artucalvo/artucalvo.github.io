@@ -119,7 +119,7 @@ async function rejectSymlink(target) {
 // The notes are short paragraphs about the family, published in the order they
 // are written. Each one names the published people it mentions, so the page can
 // link to them without loading every person.
-async function readNotes(publishedPeople) {
+async function readNotes(publishedPeople, people) {
   let data;
   try {
     data = JSON.parse(await readFile(path.join(inputs, 'notes.json'), 'utf8'));
@@ -147,11 +147,13 @@ async function readNotes(publishedPeople) {
     const mentioned = new Set();
     for (const id of ids) {
       if (mentioned.has(id)) fail(`${context}.people: duplicate reference to ${id}.`);
-      else if (!publishedPeople.has(id)) fail(`${context}.people: ${id} is not in the published tree.`);
+      else if (!people.has(id)) fail(`${context}.people: unknown person ${id}.`);
       mentioned.add(id);
     }
-    return { text: note.text, people: [...mentioned].filter((id) => publishedPeople.has(id)).map((id) => ({ id, name: publishedPeople.get(id).name })) };
-  });
+    // Keep the whole note private when it mentions an excluded relative.
+    if (ids.some(id => !publishedPeople.has(id))) return null;
+    return { text: note.text, people: [...mentioned].map((id) => ({ id, name: publishedPeople.get(id).name })) };
+  }).filter(Boolean);
 }
 
 async function writeJson(filename, value) {
@@ -284,19 +286,16 @@ async function build() {
       addPartner(person.mother, person.father, person.id);
     }
   }
-  const bloodRelatives = new Set();
-  function markDescendants(id) {
-    if (bloodRelatives.has(id)) return;
-    bloodRelatives.add(id);
-    for (const child of childrenByParent.get(id) || []) markDescendants(child);
-  }
+  // Stop at siblings of ancestors. Never expand the siblings' own families.
+  const publishedIds = new Set(directAncestors);
   for (const id of directAncestors) {
-    markDescendants(id);
-    for (const sibling of people.get(id).siblings || []) markDescendants(sibling);
+    if (id === defaultPerson) continue;
+    const ancestor = people.get(id);
+    for (const sibling of ancestor.siblings || []) publishedIds.add(sibling);
+    for (const parent of [ancestor.father, ancestor.mother]) {
+      for (const child of childrenByParent.get(parent) || []) publishedIds.add(child);
+    }
   }
-  // Only blood relatives are published. A half-sibling branch hangs from the
-  // shared ancestor alone: the other parent stays in the research records.
-  const publishedIds = bloodRelatives;
   const publishedPeople = new Map();
   // Children of the same two parents stay full siblings when one parent is left
   // out. Each such co-parent of a published parent gets a number: it tells the
@@ -365,7 +364,7 @@ async function build() {
     const location = locations.get(placeKey(place.name));
     return { ...place, ...(location ? { location } : {}) };
   });
-  const notes = await readNotes(publishedPeople);
+  const notes = await readNotes(publishedPeople, people);
   throwIfInvalid();
   const catalog = {
     version: 1,

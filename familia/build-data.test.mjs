@@ -33,7 +33,7 @@ test('explicit siblings and direct ancestors reach generated profiles without in
   assert.deepEqual(index.surnames.map(entry => entry.name), ['Martín']);
 });
 
-test('indexes include only direct ancestors while the tree excludes spouses without a blood connection', async t => {
+test('only ancestors and their siblings appear, with no cousins, nieces or siblings of the root', async t => {
   const others = [
     { id: 'padre', name: 'Pedro Ruiz', givenNames: 'Pedro', surnames: ['Ruiz'], origins: ['Lugar ancestral'], siblings: ['tio'] },
     { id: 'tio', name: 'Tomás Ruiz', givenNames: 'Tomás', surnames: ['Ruiz'], siblings: ['padre'] },
@@ -58,10 +58,8 @@ test('indexes include only direct ancestors while the tree excludes spouses with
   assert.equal(result.status, 0, result.stderr);
   const index = JSON.parse(await readFile(path.join(directory, 'data/index.json'), 'utf8'));
   const catalog = JSON.parse(await readFile(path.join(directory, 'data/catalog.json'), 'utf8'));
-  const luis = JSON.parse(await readFile(path.join(directory, 'data/people/luis.json'), 'utf8'));
-  const sobrina = JSON.parse(await readFile(path.join(directory, 'data/people/sobrina.json'), 'utf8'));
   const padre = JSON.parse(await readFile(path.join(directory, 'data/people/padre.json'), 'utf8'));
-  const expected = ['ana', 'luis', 'padre', 'prima', 'sobrina', 'tio'];
+  const expected = ['ana', 'padre', 'tio'];
   assert.deepEqual(index.people.map(person => person.id).sort(), expected);
   assert.deepEqual((await readdir(path.join(directory, 'data/people'))).sort(), expected.map(id => `${id}.json`));
   assert.deepEqual(index.surnames, [
@@ -72,14 +70,10 @@ test('indexes include only direct ancestors while the tree excludes spouses with
     { name: 'Lugar ancestral', people: ['ana', 'padre'] },
     { name: 'Lugar propio', people: ['ana'] },
   ]);
-  assert.deepEqual(catalog.stats, { people: 6, surnames: 2, places: 2, notes: 0 });
+  assert.deepEqual(catalog.stats, { people: 3, surnames: 2, places: 2, notes: 0 });
   assert.equal(catalog.defaultPerson, 'ana');
   assert.deepEqual(catalog.branches, [{ id: 'familia', label: 'Familia', roots: [{ id: 'ana', name: 'Ana Martín' }] }]);
-  assert.deepEqual(luis.partners.map(person => person.id), ['prima']);
-  assert.deepEqual(luis.marriages, [{ date: '1900', place: 'Lugar lateral' }, { spouse: 'prima', date: '1910' }]);
-  assert.equal(sobrina.father, 'luis');
-  assert.equal(sobrina.mother, undefined);
-  assert.equal(luis.children[0].mother, undefined);
+  assert.deepEqual(padre.children.map(child => child.id), ['ana']);
   assert.deepEqual(padre.siblingSummaries.map(person => person.id), ['tio']);
   const source = JSON.parse(await readFile(path.join(directory, 'records.json'), 'utf8'));
   assert.deepEqual(source.people.slice(1), others);
@@ -87,6 +81,7 @@ test('indexes include only direct ancestors while the tree excludes spouses with
 
 test('another co-parent of a direct ancestor is left out while the shared children stay', async t => {
   const others = [
+    { id: 'raiz', name: 'Raíz', givenNames: 'Raíz', surnames: [], mother: 'ana' },
     {
       id: 'padre', name: 'Pedro Ruiz', givenNames: 'Pedro', surnames: ['Ruiz'],
       marriages: [{ spouse: 'segunda' }, { spouse: 'sin-hijos', date: '1900' }],
@@ -109,13 +104,12 @@ test('another co-parent of a direct ancestor is left out while the shared childr
     { id: 'ajeno', name: 'José Fuera', givenNames: 'José', surnames: ['Fuera'], father: 'otro', mother: 'segunda' },
     { id: 'sin-hijos', name: 'Sol Fuera', givenNames: 'Sol', surnames: ['Fuera'] },
   ];
-  const { directory, result } = await buildFixture(t, { father: 'padre', mother: 'madre' }, others);
+  const { directory, result } = await buildFixture(t, { father: 'padre', mother: 'madre' }, others, { defaultPerson: 'raiz' });
   assert.equal(result.status, 0, result.stderr);
   const padre = JSON.parse(await readFile(path.join(directory, 'data/people/padre.json'), 'utf8'));
   const medio = JSON.parse(await readFile(path.join(directory, 'data/people/medio.json'), 'utf8'));
-  const nieta = JSON.parse(await readFile(path.join(directory, 'data/people/nieta.json'), 'utf8'));
   const index = JSON.parse(await readFile(path.join(directory, 'data/index.json'), 'utf8'));
-  const published = ['ana', 'madre', 'media', 'medio', 'nieta', 'padre', 'suelto', 'tercero'];
+  const published = ['ana', 'madre', 'media', 'medio', 'padre', 'raiz', 'suelto', 'tercero'];
   assert.deepEqual(index.people.map(person => person.id).sort(), published);
   assert.deepEqual((await readdir(path.join(directory, 'data/people'))).sort(), published.map(id => `${id}.json`));
   assert.deepEqual(padre.partners.map(person => person.id), ['madre']);
@@ -127,16 +121,12 @@ test('another co-parent of a direct ancestor is left out while the shared childr
   const numbers = Object.fromEntries(padre.children.map(child => [child.id, child.unpublishedParent]));
   assert.deepEqual(numbers, { ana: undefined, medio: 1, media: 1, tercero: 2, suelto: undefined });
   assert.equal(medio.unpublishedParent, 1);
-  assert.equal(nieta.unpublishedParent, 1);
-  assert.equal(medio.children[0].unpublishedParent, 1);
   assert.equal(medio.father, 'padre');
   assert.equal(medio.mother, undefined);
   assert.deepEqual(medio.parentSummaries.map(person => person.id), ['padre']);
-  assert.deepEqual(medio.children.map(person => person.id), ['nieta']);
+  assert.equal(medio.children, undefined);
   assert.equal(medio.partners, undefined);
-  assert.equal(nieta.father, 'medio');
-  assert.equal(nieta.mother, undefined);
-  assert.equal(JSON.stringify([index, padre, medio, nieta]).includes('segunda'), false);
+  assert.equal(JSON.stringify([index, padre, medio]).includes('segunda'), false);
   assert.equal(JSON.stringify(index).includes('unpublishedParent'), false);
   assert.deepEqual(index.surnames.map(group => group.name), ['López', 'Martín', 'Ruiz']);
   assert.deepEqual(index.places, []);
@@ -266,8 +256,9 @@ test('notes keep their order and carry the names of the people they mention', as
   const notes = { notes: [
     { text: 'Ana y su padre nacieron el mismo día.', people: ['ana', 'padre'] },
     { text: 'Una nota general, sin personas.' },
+    { text: 'Nota privada.', people: ['ana', 'hija'] },
   ] };
-  const others = [{ id: 'padre', name: 'Pedro Ruiz', givenNames: 'Pedro', surnames: ['Ruiz'] }];
+  const others = [{ id: 'hija', name: 'Eva', givenNames: 'Eva', surnames: [], mother: 'ana' }, { id: 'padre', name: 'Pedro Ruiz', givenNames: 'Pedro', surnames: ['Ruiz'] }];
   const { directory, result } = await buildFixture(t, { father: 'padre' }, others, {}, notes);
   assert.equal(result.status, 0, result.stderr);
   const published = JSON.parse(await readFile(path.join(directory, 'data/notes.json'), 'utf8'));
@@ -286,20 +277,17 @@ test('without a notes file the archive publishes an empty list of notes', async 
   assert.deepEqual(published, { notes: [] });
 });
 
-test('a malformed note, or one about someone outside the published tree, stops the build and says which', async t => {
-  // A spouse without a blood link is kept in the records but not published.
-  const outsider = { id: 'bellina', name: 'Juana Bellina', givenNames: 'Juana', surnames: ['Bellina'] };
+test('a malformed note or unknown person stops the build and says which', async t => {
   for (const [notes, expected] of [
     [{ notes: 'texto' }, /notes: expected a list of notes/],
     [{ notes: ['texto'] }, /notes\[0\]: expected a note object/],
     [{ notes: [{ text: '' }] }, /notes\[0\]\.text: expected nonempty text/],
     [{ notes: [{ text: 'Una línea\notra' }] }, /notes\[0\]\.text: write each note as a single paragraph/],
     [{ notes: [{ text: 'Nota', people: 'ana' }] }, /notes\[0\]\.people: expected a list of person IDs/],
-    [{ notes: [{ text: 'Nota', people: ['nadie'] }] }, /notes\[0\]\.people: nadie is not in the published tree/],
-    [{ notes: [{ text: 'Nota', people: ['bellina'] }] }, /notes\[0\]\.people: bellina is not in the published tree/],
+    [{ notes: [{ text: 'Nota', people: ['nadie'] }] }, /notes\[0\]\.people: unknown person nadie/],
     [{ notes: [{ text: 'Nota', people: ['ana', 'ana'] }] }, /notes\[0\]\.people: duplicate reference to ana/],
   ]) {
-    const { result } = await buildFixture(t, { marriages: [{ spouse: 'bellina' }] }, [outsider], {}, notes);
+    const { result } = await buildFixture(t, {}, [], {}, notes);
     assert.notEqual(result.status, 0, `accepted ${JSON.stringify(notes)}`);
     assert.match(result.stderr, expected);
   }
